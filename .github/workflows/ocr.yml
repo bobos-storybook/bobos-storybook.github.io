@@ -1,0 +1,50 @@
+name: 辨識攻略圖片文字
+
+on:
+  schedule:
+    - cron: '15 */3 * * *'  # 每 3 小時檢查一次有沒有新圖片
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'tools/ocr.py'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: story-helper-data
+  cancel-in-progress: false
+
+jobs:
+  ocr:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: pip
+      - name: 安裝免費 OCR 工具（RapidOCR）
+        run: pip install rapidocr_onnxruntime opencc-python-reimplemented pillow
+      - name: 辨識新圖片（只處理新的或換過的圖）
+        run: python tools/ocr.py 200
+        env:
+          APPS_SCRIPT_URL: ${{ secrets.BOBOS_APPS_SCRIPT_URL }}
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: 重新產生搜尋資料
+        run: node tools/build.mjs
+        env:
+          APPS_SCRIPT_URL: ${{ secrets.BOBOS_APPS_SCRIPT_URL }}
+      - name: 有變動就提交
+        run: |
+          git add -A data/ocr.json data/images.json data/guide.json img/ocr
+          if git diff --cached --quiet; then echo "沒有新圖片"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "更新攻略圖片文字"
+          git pull --rebase origin main
+          git push

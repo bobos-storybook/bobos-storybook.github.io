@@ -206,6 +206,29 @@ async function main() {
     const src = sources.find((s) => s.name === sec.doc);
     if (src && !(sec.link && sec.link.includes('tab='))) sec.link = linkFor(sec, src.id);
   }
+  // 圖片 OCR 的文字（tools/ocr.py 產生）也加進搜尋，每張圖一段，連到圖片所在分頁
+  try {
+    const placements = JSON.parse(fs.readFileSync(path.join(root, 'data/images.json'), 'utf8'));
+    const ocr = JSON.parse(fs.readFileSync(path.join(root, 'data/ocr.json'), 'utf8'));
+    let n = 0;
+    for (const p of placements) {
+      const o = ocr[p.hash];
+      if (!o || Array.from(o.text.replace(/\s/g, '')).length < 2) continue;
+      all.push({
+        doc: p.doc,
+        url: `https://docs.google.com/document/d/${p.docId}/edit`,
+        book: '',
+        quest: p.title,
+        place: '',
+        before: p.before,
+        text: o.text,
+        image: `img/ocr/${p.hash}.webp`,
+        link: `https://docs.google.com/document/d/${p.docId}/edit?tab=${p.tab}`,
+      });
+      n++;
+    }
+    report.push(`圖片文字: ${n} 張`);
+  } catch {}
   const out = {
     updated: new Date().toISOString(),
     sources: sources.map(({ name, url }) => ({ name, url })),

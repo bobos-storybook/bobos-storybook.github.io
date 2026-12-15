@@ -65,6 +65,14 @@ form{position:fixed;left:0;right:0;bottom:0;padding:10px 16px 12px;background:li
 .pin .docs a{font-size:13px;font-weight:700;padding:4px 14px;border-radius:999px;border:2px solid var(--pink);background:var(--pink-l);color:var(--pink-d);text-decoration:none;transition:transform .15s}
 .pin .docs a:hover{transform:translateY(-2px)}
 #rewards{padding:0;border:3px solid var(--pink);border-radius:20px;max-width:96vw;max-height:96vh;overflow:hidden;background:#fff}
+.shot{display:block;margin:8px 0 4px;padding:0;border:2px solid var(--line);border-radius:12px;background:#fff;cursor:zoom-in;overflow:hidden;max-width:100%}
+.shot img{display:block;max-width:100%;max-height:320px;height:auto}
+.ocr summary{font-size:12px}
+.ocr .body{font-size:13px;color:var(--muted);margin-top:4px}
+#imgview{padding:0;border:3px solid var(--pink);border-radius:20px;max-width:96vw;max-height:96vh;overflow:hidden;background:#fff}
+#imgview::backdrop{background:rgba(91,65,72,.45)}
+#imgview img{display:block;width:auto;height:auto;max-width:calc(96vw - 6px);max-height:calc(96vh - 6px)}
+#imgview .close{position:absolute;top:8px;right:8px;width:32px;height:32px;border-radius:50%;border:2px solid var(--pink);background:#fff;color:var(--pink-d);font-weight:700;cursor:pointer;z-index:1}
 #rewards::backdrop{background:rgba(91,65,72,.45)}
 #rewards img{display:block;width:auto;height:auto;max-width:calc(96vw - 6px);max-height:calc(96vh - 6px)}
 #rewards .close{position:absolute;top:8px;right:8px;width:32px;height:32px;border-radius:50%;border:2px solid var(--pink);background:#fff;color:var(--pink-d);font-weight:700;cursor:pointer;z-index:1}
@@ -109,6 +117,10 @@ form{position:fixed;left:0;right:0;bottom:0;padding:10px 16px 12px;background:li
       <a href="img/rewards.png" id="rewardsBtn" target="_blank" rel="noopener">🎁 故事書獎勵</a>
     </div>
   </section>
+  <dialog id="imgview" aria-label="攻略圖片">
+    <button type="button" class="close" aria-label="關閉">✕</button>
+    <img alt="攻略圖片">
+  </dialog>
   <dialog id="rewards" aria-label="各冒險故事書獎勵列表">
     <button type="button" class="close" aria-label="關閉">✕</button>
     <img src="img/rewards.png" alt="各冒險故事書獎勵列表：每本故事書進度 30%、60%、100% 的獎勵">
@@ -193,6 +205,12 @@ form{position:fixed;left:0;right:0;bottom:0;padding:10px 16px 12px;background:li
       .map((x) => `<b>${esc(x)}</b>`).join(' › ');
     const href = sec.link || sec.url;
     const src = href ? `<div class="src">📖 <a href="${esc(href)}" target="_blank" rel="noopener">${sec.link && sec.link.includes('tab=') ? '打開這個任務的攻略' : '打開攻略'}</a>（${esc(sec.doc)}）</div>` : '';
+    if (sec.image) {
+      const before = sec.before ? `<div class="crumb">📍 ${esc(sec.before)}</div>` : '';
+      return (crumb ? `<div class="crumb">${crumb}</div>` : '') + before +
+        `<button type="button" class="shot" data-src="${esc(sec.image)}" aria-label="放大圖片"><img src="${esc(sec.image)}" loading="lazy" alt="攻略圖片"></button>` +
+        `<details class="ocr"><summary>🖼 圖片裡辨識出的文字（自動辨識，可能有錯字）</summary><div class="body">${html}</div></details>` + src;
+    }
     return (crumb ? `<div class="crumb">${crumb}</div>` : '') + `<div class="body">${html}</div>` + src;
   }
 
@@ -232,6 +250,15 @@ form{position:fixed;left:0;right:0;bottom:0;padding:10px 16px 12px;background:li
   }
 
   document.querySelectorAll('.pin .try').forEach((b) => b.addEventListener('click', () => ask(b.dataset.q)));
+  const iv = $('#imgview');
+  chat.addEventListener('click', (e) => {
+    const b = e.target.closest('.shot');
+    if (!b || !iv.showModal) return;
+    iv.querySelector('img').src = b.dataset.src;
+    iv.showModal();
+  });
+  iv.querySelector('.close').onclick = () => iv.close();
+  iv.addEventListener('click', (e) => { if (e.target === iv) iv.close(); });
   const dlg = $('#rewards');
   $('#rewardsBtn').addEventListener('click', (e) => { if (dlg.showModal) { e.preventDefault(); dlg.showModal(); } });
   dlg.querySelector('.close').onclick = () => dlg.close();
