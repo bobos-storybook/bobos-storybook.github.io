@@ -145,10 +145,10 @@ form{position:fixed;left:0;right:0;bottom:0;padding:10px 16px 12px;background:li
   }
 
   try {
-    const bust = '?v=' + Date.now().toString(36).slice(0, -4); // 大約每半小時換一次，避免讀到舊快取
+    // no-cache：每次都向伺服器確認有沒有新版，沒變就直接用快取（很快），有更新馬上拿新的
     const [guide, faq] = await Promise.all([
-      fetch('data/guide.json' + bust).then((r) => r.json()),
-      fetch('data/faq.json' + bust).then((r) => r.json()).catch(() => []),
+      fetch('data/guide.json', { cache: 'no-cache' }).then((r) => r.json()),
+      fetch('data/faq.json', { cache: 'no-cache' }).then((r) => r.json()).catch(() => []),
     ]);
     sources = guide.sources || [];
     const faqSecs = faq.map((f) => ({ doc: '常見問題', book: '常見問題', quest: f.title, text: f.text, url: f.url || '', link: f.link || '' }));
