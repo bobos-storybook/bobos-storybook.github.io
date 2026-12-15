@@ -20,14 +20,14 @@ small{display:block;margin-top:12px;font-size:11px;color:#a3838b}
 <div class="card">
   <h1>♡ 故事書小幫手到訪統計 ♡</h1>
   <div class="row"><div class="n" id="visitors">…</div><div class="lbl">到訪人次</div></div>
-  <p class="lbl"><a href="https://bobos-storybook.goatcounter.com/" target="_blank" rel="noopener">看詳細統計（每天人數、從哪裡來）</a></p>
+  <p class="lbl"><a href="https://yenchic.goatcounter.com/" target="_blank" rel="noopener">看詳細統計（每天人數、從哪裡來）</a></p>
   <small>統計服務：GoatCounter</small>
 </div>
 <script>
 const el = document.getElementById('visitors');
 const ctl = new AbortController();
 setTimeout(() => ctl.abort(), 8000); // 最多等 8 秒，不會一直轉圈
-fetch('https://bobos-storybook.goatcounter.com/counter/TOTAL.json', { signal: ctl.signal })
+fetch('https://yenchic.goatcounter.com/counter/TOTAL.json', { signal: ctl.signal })
   .then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); })
   .then((d) => { el.textContent = d.count || '0'; })
   .catch(() => { el.textContent = '讀取失敗'; el.style.fontSize = '20px'; });
