@@ -29,10 +29,12 @@ function doGet(e) {
     return json({ mime: blob.getContentType(), b64: Utilities.base64Encode(blob.getBytes()) });
   }
 
-  // ?images=1：列出每個分頁的圖片（內容雜湊＋圖片前面那行文字）
+  // ?images=1（可加 &tab=分頁）：列出圖片（內容雜湊＋圖片前面那行文字）。
+  // 圖片很多的文件請一個分頁一個分頁問，避免超過執行時間。
   if (p.images) {
+    const list = p.tab ? tabs.filter((t) => t.getId() === p.tab) : tabs;
     return json({
-      tabs: tabs.map((t) => ({
+      tabs: list.map((t) => ({
         id: t.getId(),
         title: t.getTitle(),
         images: t.asDocumentTab().getBody().getImages().map((img, i) => ({

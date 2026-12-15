@@ -14,7 +14,7 @@ LIMIT = int(sys.argv[1]) if len(sys.argv) > 1 else 200
 
 
 def call(**params):
-    with urllib.request.urlopen(URL + '?' + urllib.parse.urlencode(params), timeout=300) as r:
+    with urllib.request.urlopen(URL + '?' + urllib.parse.urlencode(params), timeout=330) as r:
         data = json.loads(r.read().decode('utf-8'))
     if 'error' in data:
         raise RuntimeError(data['error'])
@@ -39,18 +39,28 @@ def main():
 
     placements, done, failed = [], 0, 0
     for src in sources:
+        old_path = ROOT / 'data/images.json'
+        old = json.loads(old_path.read_text('utf-8')) if old_path.exists() else []
         try:
-            listing = call(id=src['id'], images=1)
-            if listing.get('tabs') and 'images' not in listing['tabs'][0]:
-                raise RuntimeError('Apps Script 還是舊版（沒有圖片功能），請更新並部署新版本')
+            tab_ids = [t['id'] for t in call(id=src['id'])['tabs']]
         except Exception as e:  # 一份失敗就沿用舊的位置資料
-            print(f"{src['name']}: 列圖片失敗 {e}")
-            old = ROOT / 'data/images.json'
-            if old.exists():
-                placements += [p for p in json.loads(old.read_text('utf-8')) if p['doc'] == src['name']]
+            print(f"{src['name']}: 讀分頁失敗 {e}")
+            placements += [p for p in old if p['doc'] == src['name']]
             continue
+        # 一個分頁一個分頁列圖片，避免整份文件一次列太久而逾時
+        tabs = []
+        for tid in tab_ids:
+            try:
+                got = call(id=src['id'], images=1, tab=tid).get('tabs', [])
+                got = [t for t in got if t['id'] == tid]
+                if got and 'images' not in got[0]:
+                    raise RuntimeError('Apps Script 還是舊版（沒有圖片功能），請更新並部署新版本')
+                tabs += got
+            except Exception as e:  # 這個分頁失敗就沿用它舊的位置資料
+                print(f"  分頁 {tid} 列圖片失敗 {e}")
+                placements += [p for p in old if p['doc'] == src['name'] and p['tab'] == tid]
         n = 0
-        for tab in listing.get('tabs', []):
+        for tab in tabs:
             for img in tab['images']:
                 h = img['hash']
                 placements.append({'doc': src['name'], 'docId': src['id'], 'tab': tab['id'], 'title': tab['title'],
