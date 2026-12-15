@@ -2,7 +2,8 @@
 // 用法：
 //   node story_helper/tools/build.mjs                  （從網路下載公開文件）
 //   node story_helper/tools/build.mjs --local a.txt=名稱  （用本機的 txt 測試）
-// 文件必須設成「知道連結的任何人都能檢視」，GitHub Actions 才抓得到。
+// 優先透過 data/config.json 的 appsScriptUrl（tools/apps-script.gs，用編輯權讀文件、含分頁）抓；
+// 沒設定時才用公開的純文字匯出（文件要允許檢視者下載）。
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -10,6 +11,11 @@ import { fileURLToPath } from 'node:url';
 const here = path.dirname(fileURLToPath(import.meta.url));
 const root = path.resolve(here, '..');
 const sources = JSON.parse(fs.readFileSync(path.join(root, 'data/sources.json'), 'utf8'));
+
+let config = {};
+try {
+  config = JSON.parse(fs.readFileSync(path.join(root, 'data/config.json'), 'utf8'));
+} catch {}
 
 const MAX_LINES = 14; // 每段最多幾行，太長就再切
 
@@ -21,7 +27,7 @@ function isQuest(line) {
   return /^\d+(-\d+)*\s+\S/.test(line) && line.length <= 40 && !/^\d+\.\s/.test(line);
 }
 
-export function splitDoc(text, src) {
+export function splitDoc(text, src, startQuest = '') {
   const lines = text
     .replace(/﻿/g, '')
     .split(/\r?\n/)
@@ -29,7 +35,7 @@ export function splitDoc(text, src) {
     .filter((l) => l && !/^[\s ​]*$/.test(l));
   const sections = [];
   let book = '';
-  let quest = '';
+  let quest = startQuest;
   let place = '';
   let lastStep = 0;
   let buf = [];
@@ -126,6 +132,32 @@ async function fetchText(docId) {
   return body;
 }
 
+// 透過 Apps Script 抓：回傳每個分頁的文字，每段直接連到所在分頁
+async function fetchTabs(src) {
+  const res = await fetch(`${config.appsScriptUrl}?id=${encodeURIComponent(src.id)}`, { redirect: 'follow' });
+  const body = await res.text();
+  let data;
+  try {
+    data = JSON.parse(body);
+  } catch {
+    throw new Error(`Apps Script 回傳的不是 JSON（HTTP ${res.status}）`);
+  }
+  if (data.error || !Array.isArray(data.tabs)) throw new Error(`Apps Script 錯誤：${data.error || '格式不對'}`);
+  return data.tabs;
+}
+
+export function splitTabs(tabs, src) {
+  let all = [];
+  for (const tab of tabs) {
+    const link = `https://docs.google.com/document/d/${src.id}/edit?tab=${tab.id}`;
+    // 分頁標題（例如「11 通往未來的門」）當作沒標題段落的任務名稱
+    const secs = splitDoc(tab.text, src, tab.title);
+    for (const s of secs) s.link = link;
+    all = all.concat(secs);
+  }
+  return all;
+}
+
 async function main() {
   const args = process.argv.slice(2);
   const local = args[0] === '--local' ? args.slice(1) : null;
@@ -135,7 +167,8 @@ async function main() {
     for (const spec of local) {
       const [file, name] = spec.split('=');
       const src = sources.find((s) => s.name === name) || { name, url: '' };
-      const secs = splitDoc(fs.readFileSync(file, 'utf8'), src);
+      const raw = fs.readFileSync(file, 'utf8');
+      const secs = file.endsWith('.json') ? splitTabs(JSON.parse(raw).tabs, src) : splitDoc(raw, src);
       report.push(`${name}: ${secs.length} 段`);
       all = all.concat(secs);
     }
@@ -147,7 +180,7 @@ async function main() {
     } catch {}
     for (const src of sources) {
       try {
-        const secs = splitDoc(await fetchText(src.id), src);
+        const secs = config.appsScriptUrl ? splitTabs(await fetchTabs(src), src) : splitDoc(await fetchText(src.id), src);
         report.push(`${src.name}: ${secs.length} 段`);
         all = all.concat(secs);
       } catch (e) {
@@ -160,7 +193,7 @@ async function main() {
     }
     if (failed) {
       // 抓不到時只發警告，不讓整個工作失敗（不然每 6 小時寄一次失敗通知）
-      console.log(`::warning::有 ${failed} 份攻略抓不到，沿用舊資料。請確認文件允許檢視者下載。`);
+      console.log(`::warning::有 ${failed} 份攻略抓不到，沿用舊資料。請確認 Apps Script 部署正常（或文件允許檢視者下載）。`);
     }
     if (failed === sources.length) {
       console.log(report.join('\n'));
@@ -169,7 +202,7 @@ async function main() {
   }
   for (const sec of all) {
     const src = sources.find((s) => s.name === sec.doc);
-    if (src) sec.link = linkFor(sec, src.id);
+    if (src && !(sec.link && sec.link.includes('tab='))) sec.link = linkFor(sec, src.id);
   }
   const out = {
     updated: new Date().toISOString(),
