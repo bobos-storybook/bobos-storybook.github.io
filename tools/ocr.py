@@ -47,8 +47,11 @@ def main():
             if old.exists():
                 placements += [p for p in json.loads(old.read_text('utf-8')) if p['doc'] == src['name']]
             continue
+        if listing.get('tabs') and 'images' not in listing['tabs'][0]:
+            print(f"{src['name']}: Apps Script 還是舊版（沒有圖片功能），請更新並部署新版本")
+            continue
         n = 0
-        for tab in listing['tabs']:
+        for tab in listing.get('tabs', []):
             for img in tab['images']:
                 h = img['hash']
                 placements.append({'doc': src['name'], 'docId': src['id'], 'tab': tab['id'], 'title': tab['title'],
