@@ -19,15 +19,9 @@ small{display:block;margin-top:12px;font-size:11px;color:#a3838b}
 <body>
 <div class="card">
   <h1>♡ 故事書小幫手到訪統計 ♡</h1>
-  <div class="row"><div class="n" id="visitors"><img id="cnt" alt="到訪人次" src="https://yenchic.goatcounter.com/counter/TOTAL.svg?no_branding=1" style="height:64px;max-width:100%"></div><div class="lbl">到訪人次</div></div>
+  <div class="row"><div class="n" id="visitors"><img id="cnt" alt="到訪人次" src="https://yenchic.goatcounter.com/counter/TOTAL.svg?no_branding=1" style="height:64px;max-width:100%" onerror="this.outerHTML='<span style=&quot;font-size:20px&quot;>還沒有資料</span>'"></div><div class="lbl">到訪人次</div></div>
   <p class="lbl"><a href="https://yenchic.goatcounter.com/" target="_blank" rel="noopener">看詳細統計（每天人數、從哪裡來）</a></p>
   <small>統計服務：GoatCounter・這裡的數字最多晚 4 小時更新，後台是即時的</small>
 </div>
-<script>
-// 用圖片顯示（不會被跨網域限制擋住）；還沒有資料或連不上時改顯示文字
-document.getElementById('cnt').addEventListener('error', () => {
-  document.getElementById('visitors').innerHTML = '<span style="font-size:20px">還沒有資料</span>';
-});
-</script>
 </body>
 </html>
