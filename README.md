@@ -9,6 +9,6 @@
 - `tools/test.cjs`：錯字搜尋測試，`node tools/test.cjs`。
 - 網址加 `?q=問題` 可以直接帶問題，例如 `?q=阿修蕾在哪`，方便貼到群組。
 - `vendor/pinyin-pro.js`：拼音函式庫 pinyin-pro（MIT 授權）。
-- 自動同步：在有編輯權的 Google 帳號部署 `tools/apps-script.gs`（網頁應用程式），把網址存成 GitHub Actions Secret `APPS_SCRIPT_URL`（不要寫進檔案，repo 是公開的），Actions 每 30 分鐘透過它抓所有分頁。
+- 自動同步：在有編輯權的 Google 帳號部署 `tools/apps-script.gs`（網頁應用程式），把網址存成 GitHub Actions Secret `BOBOS_APPS_SCRIPT_URL`（不要寫進檔案，repo 是公開的），Actions 每 30 分鐘透過它抓所有分頁。
 - `data/anchors.json`：每一行在 Google Doc 哪個分頁，讓答案能直接連到「該任務」的分頁。由 `tools/anchors.mjs` 從 Docs API 的 JSON 產生；攻略新增分頁後要重跑（沒對到的會連到文件開頭）。
 - 到訪統計：用免費的 [GoatCounter](https://www.goatcounter.com)（站台代碼 `yenchic`），總數在 `/count/`（沒有連結、不會被搜尋引擎收錄），詳細資料在 GoatCounter 後台。

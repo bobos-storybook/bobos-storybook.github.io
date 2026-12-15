@@ -28,7 +28,7 @@ jobs:
       - name: 下載攻略並切段
         run: node tools/build.mjs
         env:
-          APPS_SCRIPT_URL: ${{ secrets.APPS_SCRIPT_URL }}
+          APPS_SCRIPT_URL: ${{ secrets.BOBOS_APPS_SCRIPT_URL }}
       - name: 錯字搜尋測試
         run: node tools/test.cjs || echo "::warning::部分搜尋測試沒過，請看上面的紀錄"
       - name: 有變動就提交
