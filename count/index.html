@@ -30,7 +30,11 @@ setTimeout(() => ctl.abort(), 8000); // 最多等 8 秒，不會一直轉圈
 fetch('https://yenchic.goatcounter.com/counter/TOTAL.json', { signal: ctl.signal })
   .then((r) => { if (r.status === 404) return { count: '0' }; if (!r.ok) throw new Error(r.status); return r.json(); })
   .then((d) => { el.textContent = d.count || '0'; })
-  .catch(() => { el.textContent = '讀取失敗'; el.style.fontSize = '20px'; });
+  .catch(() => {
+    el.textContent = '讀取失敗';
+    el.style.fontSize = '20px';
+    el.insertAdjacentHTML('afterend', '<div class="lbl">可能被廣告阻擋擋住了，請關掉後重新整理，或點下面的連結看後台</div>');
+  });
 </script>
 </body>
 </html>
