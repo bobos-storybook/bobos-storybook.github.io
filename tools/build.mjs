@@ -2,7 +2,7 @@
 // 用法：
 //   node story_helper/tools/build.mjs                  （從網路下載公開文件）
 //   node story_helper/tools/build.mjs --local a.txt=名稱  （用本機的 txt 測試）
-// 優先透過 data/config.json 的 appsScriptUrl（tools/apps-script.gs，用編輯權讀文件、含分頁）抓；
+// 優先透過 Secret APPS_SCRIPT_URL（或 data/config.json 的 appsScriptUrl）（tools/apps-script.gs，用編輯權讀文件、含分頁）抓；
 // 沒設定時才用公開的純文字匯出（文件要允許檢視者下載）。
 import fs from 'node:fs';
 import path from 'node:path';
@@ -16,6 +16,8 @@ let config = {};
 try {
   config = JSON.parse(fs.readFileSync(path.join(root, 'data/config.json'), 'utf8'));
 } catch {}
+// 網址放在 GitHub Actions 的 Secret（APPS_SCRIPT_URL），不寫進公開的程式碼
+if (process.env.APPS_SCRIPT_URL) config.appsScriptUrl = process.env.APPS_SCRIPT_URL.trim();
 
 const MAX_LINES = 14; // 每段最多幾行，太長就再切
 
