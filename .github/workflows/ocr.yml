@@ -25,7 +25,6 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
-          cache: pip
       - name: 安裝免費 OCR 工具（RapidOCR）
         run: pip install rapidocr_onnxruntime opencc-python-reimplemented pillow
       - name: 辨識新圖片（只處理新的或換過的圖）
