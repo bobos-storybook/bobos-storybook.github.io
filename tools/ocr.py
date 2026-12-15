@@ -41,14 +41,13 @@ def main():
     for src in sources:
         try:
             listing = call(id=src['id'], images=1)
+            if listing.get('tabs') and 'images' not in listing['tabs'][0]:
+                raise RuntimeError('Apps Script 還是舊版（沒有圖片功能），請更新並部署新版本')
         except Exception as e:  # 一份失敗就沿用舊的位置資料
             print(f"{src['name']}: 列圖片失敗 {e}")
             old = ROOT / 'data/images.json'
             if old.exists():
                 placements += [p for p in json.loads(old.read_text('utf-8')) if p['doc'] == src['name']]
-            continue
-        if listing.get('tabs') and 'images' not in listing['tabs'][0]:
-            print(f"{src['name']}: Apps Script 還是舊版（沒有圖片功能），請更新並部署新版本")
             continue
         n = 0
         for tab in listing.get('tabs', []):
