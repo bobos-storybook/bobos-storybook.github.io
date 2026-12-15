@@ -142,6 +142,8 @@
           for (const g of segs) if (compact.includes(g)) hit += g.length;
           score *= 1 + 0.5 * hit / segLen;
         }
+        // 圖片辨識出的文字可能有錯字、雜訊多，排在文字攻略後面一點
+        if (d.sec.image) score *= 0.7;
         scored.push({ score, sec: d.sec });
       }
     }
