@@ -12,23 +12,25 @@ body{margin:0;min-height:100vh;display:grid;place-items:center;font:16px/1.6 "Pi
 h1{font-size:18px;margin:0 0 12px;color:#c97b8e}
 .n{font-size:44px;font-weight:700;color:#c97b8e;line-height:1.1}
 .row{margin:14px 0}.lbl{font-size:13px;color:#a3838b}
+a{color:#c97b8e}
 small{display:block;margin-top:12px;font-size:11px;color:#a3838b}
 </style>
 </head>
 <body>
 <div class="card">
   <h1>♡ 故事書小幫手到訪統計 ♡</h1>
-  <div class="row"><div class="n" id="visitors">…</div><div class="lbl">到訪人數（不同的瀏覽器／裝置）</div></div>
-  <div class="row"><div class="n" id="visits">…</div><div class="lbl">到訪次數（每次打開網頁算一次）</div></div>
-  <small>從 2026/12/15 開始統計</small>
+  <div class="row"><div class="n" id="visitors">…</div><div class="lbl">到訪人次</div></div>
+  <p class="lbl"><a href="https://bobos-storybook.goatcounter.com/" target="_blank" rel="noopener">看詳細統計（每天人數、從哪裡來）</a></p>
+  <small>統計服務：GoatCounter</small>
 </div>
 <script>
-for (const k of ['visitors', 'visits']) {
-  fetch('https://abacus.jasoncameron.dev/get/zanns-storybook/' + k)
-    .then((r) => (r.status === 404 ? { value: 0 } : r.json()))
-    .then((d) => { document.getElementById(k).textContent = Number(d.value || 0).toLocaleString('zh-TW'); })
-    .catch(() => { document.getElementById(k).textContent = '讀取失敗'; });
-}
+const el = document.getElementById('visitors');
+const ctl = new AbortController();
+setTimeout(() => ctl.abort(), 8000); // 最多等 8 秒，不會一直轉圈
+fetch('https://bobos-storybook.goatcounter.com/counter/TOTAL.json', { signal: ctl.signal })
+  .then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); })
+  .then((d) => { el.textContent = d.count || '0'; })
+  .catch(() => { el.textContent = '讀取失敗'; el.style.fontSize = '20px'; });
 </script>
 </body>
 </html>
