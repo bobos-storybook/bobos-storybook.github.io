@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T09:42:26.561Z",
+ "updated": "2026-12-16T19:12:15.512Z",
  "sources": [
   {
    "name": "故事書任務攻略1~6本 by __zann.s",
@@ -3959,7 +3959,7 @@
    "book": "第 3 本 ｜ 雲端上的城市",
    "quest": "19 這只是任務而已｜埃德爾斯坦",
    "place": "",
-   "text": "19 這只是任務而已｜埃德爾斯坦\n1這只是任務而已",
+   "text": "19 這只是任務而已｜埃德爾斯坦\n（限定職業）\n1這只是任務而已 巡邏機器人S x120隻",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.sm69hpflo318"
   },
   {
@@ -3968,7 +3968,7 @@
    "book": "第 3 本 ｜ 雲端上的城市",
    "quest": "19 這只是任務而已｜埃德爾斯坦",
    "place": "",
-   "text": "2 真心在哪裡",
+   "text": "2 真心在哪裡 現實時間晚上10點整找瓦尼\n他不會顯示書本，請直接點瓦尼",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.sm69hpflo318"
   },
   {
@@ -13655,7 +13655,7 @@
    "book": "",
    "quest": "19 這只是任務而已",
    "place": "",
-   "before": "19 這只是任務而已｜埃德爾斯坦",
+   "before": "（限定職業）",
    "text": "1\n這只是任務而已\n真心在哪裡\n回收利用是很重要的事",
    "image": "img/ocr/8d7054fdc0d9da154819fbd6d4410a5b.webp",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.sm69hpflo318"
@@ -13666,9 +13666,31 @@
    "book": "",
    "quest": "19 這只是任務而已",
    "place": "",
-   "before": "1這只是任務而已",
+   "before": "1這只是任務而已 巡邏機器人S x120隻",
    "text": "+1\n這只是任務而已\n等級33以上\n瓦尼城鎮外的巡避機器人S不斷挑起事端，希望可\n以替代成新的巡機器人，所以請求消減掉巡機器\n人。這樣的時候瓦尼的色似乎非常的痛苦\n巡機器人S54/120\n任榜提配\n放集",
    "image": "img/ocr/e92ce34be3e1d6818d7091faffd17794.webp",
+   "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.sm69hpflo318"
+  },
+  {
+   "doc": "故事書任務攻略1~6本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
+   "book": "",
+   "quest": "19 這只是任務而已",
+   "place": "",
+   "before": "他不會顯示書本，請直接點瓦尼",
+   "text": "真心在哪裡\n等級33以上\n根據赫力泰所瓦尼是埃德爾斯坦出身·曾是黑色翅\n膀人質卡普利爾情人的瓦尼無如何都想知道她的下\n落，所以不情的做了黑色翅膀\n想要見到瓦尼，就在晚上10點去自宅的垣上看看。\n可以見到卡普利思念的瓦尼··",
+   "image": "img/ocr/b59f23fa14461ffb5f5149c7b7e96339.webp",
+   "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.sm69hpflo318"
+  },
+  {
+   "doc": "故事書任務攻略1~6本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
+   "book": "",
+   "quest": "19 這只是任務而已",
+   "place": "",
+   "before": "他不會顯示書本，請直接點瓦尼",
+   "text": "瓦尼\n阿貝勒特\n波斯貓\n波斯貓\n前會長\n者",
+   "image": "img/ocr/85c446445af3b7b36067cd888a9102ff.webp",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.sm69hpflo318"
   },
   {
