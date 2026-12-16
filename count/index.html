@@ -19,9 +19,22 @@ small{display:block;margin-top:12px;font-size:11px;color:#a3838b}
 <body>
 <div class="card">
   <h1>♡ 故事書小幫手到訪統計 ♡</h1>
-  <div class="row"><div class="n" id="visitors"><img id="cnt" alt="到訪人次" src="https://yenchic.goatcounter.com/counter/TOTAL.svg?no_branding=1" style="height:64px;max-width:100%" onerror="this.outerHTML='<span style=&quot;font-size:20px&quot;>還沒有資料</span>'"></div><div class="lbl">到訪人次</div></div>
+  <div class="row"><div class="n" id="visitors"><span id="msg" style="font-size:20px">載入中…</span><img id="cnt" alt="到訪人次" style="height:64px;max-width:100%;display:none"></div><div class="lbl">到訪人次</div></div>
   <p class="lbl"><a href="https://yenchic.goatcounter.com/" target="_blank" rel="noopener">看詳細統計（每天人數、從哪裡來）</a></p>
   <small>統計服務：GoatCounter・這裡的數字最多晚 4 小時更新，後台是即時的</small>
 </div>
+<script>
+// 有時 GoatCounter 第一次回應比較慢或暫時失敗：最多重試 4 次，每次間隔拉長
+(function () {
+  var img = document.getElementById('cnt'), msg = document.getElementById('msg'), tries = 0;
+  function load() { img.src = 'https://yenchic.goatcounter.com/counter/TOTAL.svg?no_branding=1&t=' + Date.now(); }
+  img.onload = function () { msg.style.display = 'none'; img.style.display = ''; };
+  img.onerror = function () {
+    if (++tries <= 4) { msg.textContent = '載入中…（第 ' + (tries + 1) + ' 次）'; setTimeout(load, 1500 * tries); }
+    else msg.textContent = '暫時讀不到數字，請稍後重新整理，或看下面的詳細統計';
+  };
+  load();
+})();
+</script>
 </body>
 </html>
