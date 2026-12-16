@@ -75,7 +75,7 @@ function json(obj) {
 
 // ===== 文件一改就通知網站更新 =====
 // GitHub 內建的排程常常延遲好幾個小時甚至跳過，所以改由這裡每 10 分鐘檢查一次文件，
-// 有改過才叫 GitHub 更新（文字每次都更新，圖片辨識最多每小時一次），沒改就什麼都不做。
+// 有改過才叫 GitHub 更新（文字和圖片一起更新），沒改就什麼都不做，所以每小時最多更新 6 次。
 // 設定：專案設定（齒輪）→ 指令碼屬性 → 新增 GH_TOKEN（GitHub 權杖）→ 回到編輯器選 setupAutoUpdate → 執行一次。
 const REPO = 'bobos-storybook/bobos-storybook.github.io';
 
@@ -97,16 +97,8 @@ function checkDocs() {
     const t = String(DriveApp.getFileById(id).getLastUpdated().getTime());
     if (props.getProperty('last_' + id) !== t) { props.setProperty('last_' + id, t); changed = true; }
   });
-  if (changed) {
-    dispatch('update_guide.yml', token);
-    props.setProperty('ocr_pending', '1');
-  }
-  const lastOcr = Number(props.getProperty('last_ocr') || 0);
-  if (props.getProperty('ocr_pending') && Date.now() - lastOcr > 60 * 60 * 1000) {
-    dispatch('ocr.yml', token);
-    props.setProperty('last_ocr', String(Date.now()));
-    props.deleteProperty('ocr_pending');
-  }
+  // ocr.yml 會先辨識新圖片，再重新產生全部搜尋資料（含文字），一次提交
+  if (changed) dispatch('ocr.yml', token);
 }
 
 function dispatch(workflow, token) {
