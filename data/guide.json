@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T06:53:27.434Z",
+ "updated": "2026-12-17T10:07:06.301Z",
  "sources": [
   {
    "name": "故事書任務攻略1~6本 by __zann.s",
@@ -9233,7 +9233,187 @@
    "book": "第10本｜旅行者的手冊(下)",
    "quest": "01 鄭長老的召喚｜少林寺",
    "place": "",
-   "text": "01 鄭長老的召喚｜少林寺",
+   "text": "1 鄭長老的召喚",
+   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.g6xludb6b7mu"
+  },
+  {
+   "doc": "故事書任務攻略7~9本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
+   "book": "第10本｜旅行者的手冊(下)",
+   "quest": "01 鄭長老的召喚｜少林寺",
+   "place": "",
+   "text": "2 被搶走的書信",
+   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.g6xludb6b7mu"
+  },
+  {
+   "doc": "故事書任務攻略7~9本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
+   "book": "第10本｜旅行者的手冊(下)",
+   "quest": "01 鄭長老的召喚｜少林寺",
+   "place": "",
+   "text": "3 我不是妖怪啦",
+   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.g6xludb6b7mu"
+  },
+  {
+   "doc": "故事書任務攻略7~9本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
+   "book": "第10本｜旅行者的手冊(下)",
+   "quest": "01 鄭長老的召喚｜少林寺",
+   "place": "",
+   "text": "4 玄慈方丈的憂慮",
+   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.g6xludb6b7mu"
+  },
+  {
+   "doc": "故事書任務攻略7~9本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
+   "book": "第10本｜旅行者的手冊(下)",
+   "quest": "01 鄭長老的召喚｜少林寺",
+   "place": "",
+   "text": "5 妖怪退散",
+   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.g6xludb6b7mu"
+  },
+  {
+   "doc": "故事書任務攻略7~9本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
+   "book": "第10本｜旅行者的手冊(下)",
+   "quest": "01 鄭長老的召喚｜少林寺",
+   "place": "",
+   "text": "6 調查藏經閣",
+   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.g6xludb6b7mu"
+  },
+  {
+   "doc": "故事書任務攻略7~9本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
+   "book": "第10本｜旅行者的手冊(下)",
+   "quest": "01 鄭長老的召喚｜少林寺",
+   "place": "",
+   "text": "7 滑稽的臉",
+   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.g6xludb6b7mu"
+  },
+  {
+   "doc": "故事書任務攻略7~9本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
+   "book": "第10本｜旅行者的手冊(下)",
+   "quest": "01 鄭長老的召喚｜少林寺",
+   "place": "",
+   "text": "8 大掃除",
+   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.g6xludb6b7mu"
+  },
+  {
+   "doc": "故事書任務攻略7~9本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
+   "book": "第10本｜旅行者的手冊(下)",
+   "quest": "01 鄭長老的召喚｜少林寺",
+   "place": "",
+   "text": "9 掃蕩妖怪",
+   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.g6xludb6b7mu"
+  },
+  {
+   "doc": "故事書任務攻略7~9本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
+   "book": "第10本｜旅行者的手冊(下)",
+   "quest": "01 鄭長老的召喚｜少林寺",
+   "place": "",
+   "text": "10 尋找秘密書庫",
+   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.g6xludb6b7mu"
+  },
+  {
+   "doc": "故事書任務攻略7~9本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
+   "book": "第10本｜旅行者的手冊(下)",
+   "quest": "01 鄭長老的召喚｜少林寺",
+   "place": "",
+   "text": "11 我也想穿漂亮的鞋子",
+   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.g6xludb6b7mu"
+  },
+  {
+   "doc": "故事書任務攻略7~9本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
+   "book": "第10本｜旅行者的手冊(下)",
+   "quest": "01 鄭長老的召喚｜少林寺",
+   "place": "",
+   "text": "12 呼喚我的名字1",
+   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.g6xludb6b7mu"
+  },
+  {
+   "doc": "故事書任務攻略7~9本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
+   "book": "第10本｜旅行者的手冊(下)",
+   "quest": "01 鄭長老的召喚｜少林寺",
+   "place": "",
+   "text": "13 九尾妖狐唯一的愛",
+   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.g6xludb6b7mu"
+  },
+  {
+   "doc": "故事書任務攻略7~9本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
+   "book": "第10本｜旅行者的手冊(下)",
+   "quest": "01 鄭長老的召喚｜少林寺",
+   "place": "",
+   "text": "14 呼喚我的名字2",
+   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.g6xludb6b7mu"
+  },
+  {
+   "doc": "故事書任務攻略7~9本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
+   "book": "第10本｜旅行者的手冊(下)",
+   "quest": "01 鄭長老的召喚｜少林寺",
+   "place": "",
+   "text": "15 妖怪的自卑感",
+   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.g6xludb6b7mu"
+  },
+  {
+   "doc": "故事書任務攻略7~9本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
+   "book": "第10本｜旅行者的手冊(下)",
+   "quest": "01 鄭長老的召喚｜少林寺",
+   "place": "",
+   "text": "16 製作面具",
+   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.g6xludb6b7mu"
+  },
+  {
+   "doc": "故事書任務攻略7~9本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
+   "book": "第10本｜旅行者的手冊(下)",
+   "quest": "01 鄭長老的召喚｜少林寺",
+   "place": "",
+   "text": "17 呼喚我的名字3",
+   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.g6xludb6b7mu"
+  },
+  {
+   "doc": "故事書任務攻略7~9本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
+   "book": "第10本｜旅行者的手冊(下)",
+   "quest": "01 鄭長老的召喚｜少林寺",
+   "place": "",
+   "text": "18 最後的道別?",
+   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.g6xludb6b7mu"
+  },
+  {
+   "doc": "故事書任務攻略7~9本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
+   "book": "第10本｜旅行者的手冊(下)",
+   "quest": "01 鄭長老的召喚｜少林寺",
+   "place": "",
+   "text": "19 消失的妖怪們",
+   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.g6xludb6b7mu"
+  },
+  {
+   "doc": "故事書任務攻略7~9本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
+   "book": "第10本｜旅行者的手冊(下)",
+   "quest": "01 鄭長老的召喚｜少林寺",
+   "place": "",
+   "text": "20 消失的方丈 ...",
+   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.g6xludb6b7mu"
+  },
+  {
+   "doc": "故事書任務攻略7~9本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
+   "book": "第10本｜旅行者的手冊(下)",
+   "quest": "01 鄭長老的召喚｜少林寺",
+   "place": "",
+   "text": "21 為了少林寺",
    "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.g6xludb6b7mu"
   },
   {
@@ -9242,7 +9422,115 @@
    "book": "第10本｜旅行者的手冊(下)",
    "quest": "02 妖怪珠介紹｜嵩山村",
    "place": "",
-   "text": "02 妖怪珠介紹｜嵩山村",
+   "text": "1 妖怪珠介紹",
+   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.mgzraofwb1kk"
+  },
+  {
+   "doc": "故事書任務攻略7~9本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
+   "book": "第10本｜旅行者的手冊(下)",
+   "quest": "02 妖怪珠介紹｜嵩山村",
+   "place": "",
+   "text": "2 收集白虎劍客妖怪珠",
+   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.mgzraofwb1kk"
+  },
+  {
+   "doc": "故事書任務攻略7~9本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
+   "book": "第10本｜旅行者的手冊(下)",
+   "quest": "02 妖怪珠介紹｜嵩山村",
+   "place": "",
+   "text": "3 收集鷹劍客妖怪珠",
+   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.mgzraofwb1kk"
+  },
+  {
+   "doc": "故事書任務攻略7~9本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
+   "book": "第10本｜旅行者的手冊(下)",
+   "quest": "02 妖怪珠介紹｜嵩山村",
+   "place": "",
+   "text": "4 收集男盗賊妖怪珠",
+   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.mgzraofwb1kk"
+  },
+  {
+   "doc": "故事書任務攻略7~9本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
+   "book": "第10本｜旅行者的手冊(下)",
+   "quest": "02 妖怪珠介紹｜嵩山村",
+   "place": "",
+   "text": "5 收集香爐怪妖怪珠",
+   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.mgzraofwb1kk"
+  },
+  {
+   "doc": "故事書任務攻略7~9本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
+   "book": "第10本｜旅行者的手冊(下)",
+   "quest": "02 妖怪珠介紹｜嵩山村",
+   "place": "",
+   "text": "6 收集小金人妖怪珠",
+   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.mgzraofwb1kk"
+  },
+  {
+   "doc": "故事書任務攻略7~9本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
+   "book": "第10本｜旅行者的手冊(下)",
+   "quest": "02 妖怪珠介紹｜嵩山村",
+   "place": "",
+   "text": "7 收集巨化金人妖怪珠",
+   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.mgzraofwb1kk"
+  },
+  {
+   "doc": "故事書任務攻略7~9本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
+   "book": "第10本｜旅行者的手冊(下)",
+   "quest": "02 妖怪珠介紹｜嵩山村",
+   "place": "",
+   "text": "8 收集銀人妖怪珠",
+   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.mgzraofwb1kk"
+  },
+  {
+   "doc": "故事書任務攻略7~9本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
+   "book": "第10本｜旅行者的手冊(下)",
+   "quest": "02 妖怪珠介紹｜嵩山村",
+   "place": "",
+   "text": "9 收集被詛咒的灰岩妖怪珠",
+   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.mgzraofwb1kk"
+  },
+  {
+   "doc": "故事書任務攻略7~9本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
+   "book": "第10本｜旅行者的手冊(下)",
+   "quest": "02 妖怪珠介紹｜嵩山村",
+   "place": "",
+   "text": "10 收集紅色戰士之魂妖怪珠",
+   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.mgzraofwb1kk"
+  },
+  {
+   "doc": "故事書任務攻略7~9本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
+   "book": "第10本｜旅行者的手冊(下)",
+   "quest": "02 妖怪珠介紹｜嵩山村",
+   "place": "",
+   "text": "11 收集被詛咒的頭盔妖怪珠",
+   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.mgzraofwb1kk"
+  },
+  {
+   "doc": "故事書任務攻略7~9本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
+   "book": "第10本｜旅行者的手冊(下)",
+   "quest": "02 妖怪珠介紹｜嵩山村",
+   "place": "",
+   "text": "12 收集方丈大師妖怪珠",
+   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.mgzraofwb1kk"
+  },
+  {
+   "doc": "故事書任務攻略7~9本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
+   "book": "第10本｜旅行者的手冊(下)",
+   "quest": "02 妖怪珠介紹｜嵩山村",
+   "place": "",
+   "text": "13 為了妖怪研究",
    "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.mgzraofwb1kk"
   },
   {
@@ -9251,7 +9539,16 @@
    "book": "第10本｜旅行者的手冊(下)",
    "quest": "03 通往上海的路｜嵩山村",
    "place": "",
-   "text": "03 通往上海的路｜嵩山村",
+   "text": "1 通往上海的路",
+   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.x9f25kc26fao"
+  },
+  {
+   "doc": "故事書任務攻略7~9本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
+   "book": "第10本｜旅行者的手冊(下)",
+   "quest": "03 通往上海的路｜嵩山村",
+   "place": "",
+   "text": "2 氣息的根源",
    "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.x9f25kc26fao"
   },
   {
@@ -9260,7 +9557,34 @@
    "book": "第10本｜旅行者的手冊(下)",
    "quest": "04 站住!例行盤查!｜豫園",
    "place": "",
-   "text": "04 站住!例行盤查!｜豫園",
+   "text": "1 站住!例行盤查!",
+   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.ycfhxp7x1s8h"
+  },
+  {
+   "doc": "故事書任務攻略7~9本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
+   "book": "第10本｜旅行者的手冊(下)",
+   "quest": "04 站住!例行盤查!｜豫園",
+   "place": "",
+   "text": "2 簡單的考驗1",
+   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.ycfhxp7x1s8h"
+  },
+  {
+   "doc": "故事書任務攻略7~9本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
+   "book": "第10本｜旅行者的手冊(下)",
+   "quest": "04 站住!例行盤查!｜豫園",
+   "place": "",
+   "text": "3 簡單的考驗2",
+   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.ycfhxp7x1s8h"
+  },
+  {
+   "doc": "故事書任務攻略7~9本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
+   "book": "第10本｜旅行者的手冊(下)",
+   "quest": "04 站住!例行盤查!｜豫園",
+   "place": "",
+   "text": "4 歡迎來到上海!",
    "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.ycfhxp7x1s8h"
   },
   {
@@ -9269,7 +9593,52 @@
    "book": "第10本｜旅行者的手冊(下)",
    "quest": "05 尋找托莫｜豫園",
    "place": "",
-   "text": "05 尋找托莫｜豫園",
+   "text": "1 尋找托莫",
+   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.qgrsov2znyrd"
+  },
+  {
+   "doc": "故事書任務攻略7~9本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
+   "book": "第10本｜旅行者的手冊(下)",
+   "quest": "05 尋找托莫｜豫園",
+   "place": "",
+   "text": "2 托莫遺失的背包",
+   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.qgrsov2znyrd"
+  },
+  {
+   "doc": "故事書任務攻略7~9本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
+   "book": "第10本｜旅行者的手冊(下)",
+   "quest": "05 尋找托莫｜豫園",
+   "place": "",
+   "text": "3 說服托莫",
+   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.qgrsov2znyrd"
+  },
+  {
+   "doc": "故事書任務攻略7~9本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
+   "book": "第10本｜旅行者的手冊(下)",
+   "quest": "05 尋找托莫｜豫園",
+   "place": "",
+   "text": "4 愛的禮物",
+   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.qgrsov2znyrd"
+  },
+  {
+   "doc": "故事書任務攻略7~9本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
+   "book": "第10本｜旅行者的手冊(下)",
+   "quest": "05 尋找托莫｜豫園",
+   "place": "",
+   "text": "5 再見,托莫!",
+   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.qgrsov2znyrd"
+  },
+  {
+   "doc": "故事書任務攻略7~9本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
+   "book": "第10本｜旅行者的手冊(下)",
+   "quest": "05 尋找托莫｜豫園",
+   "place": "",
+   "text": "6 托莫回來了",
    "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.qgrsov2znyrd"
   },
   {
@@ -9278,7 +9647,34 @@
    "book": "第10本｜旅行者的手冊(下)",
    "quest": "06 輪胎爆胎了!｜豫園",
    "place": "",
-   "text": "06 輪胎爆胎了!｜豫園",
+   "text": "1 輪胎爆胎了!",
+   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.bskkou40fmyp"
+  },
+  {
+   "doc": "故事書任務攻略7~9本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
+   "book": "第10本｜旅行者的手冊(下)",
+   "quest": "06 輪胎爆胎了!｜豫園",
+   "place": "",
+   "text": "2 南京路大掃除",
+   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.bskkou40fmyp"
+  },
+  {
+   "doc": "故事書任務攻略7~9本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
+   "book": "第10本｜旅行者的手冊(下)",
+   "quest": "06 輪胎爆胎了!｜豫園",
+   "place": "",
+   "text": "3 掃蕩殭屍",
+   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.bskkou40fmyp"
+  },
+  {
+   "doc": "故事書任務攻略7~9本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
+   "book": "第10本｜旅行者的手冊(下)",
+   "quest": "06 輪胎爆胎了!｜豫園",
+   "place": "",
+   "text": "4 天魔殭屍掃蕩作戰",
    "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.bskkou40fmyp"
   },
   {
@@ -9287,7 +9683,52 @@
    "book": "第10本｜旅行者的手冊(下)",
    "quest": "07 飢餓的居民們｜豫園",
    "place": "",
-   "text": "07 飢餓的居民們｜豫園",
+   "text": "1 飢餓的居民們",
+   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.t14zmemq80eg"
+  },
+  {
+   "doc": "故事書任務攻略7~9本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
+   "book": "第10本｜旅行者的手冊(下)",
+   "quest": "07 飢餓的居民們｜豫園",
+   "place": "",
+   "text": "2 為居民準備的特別料理",
+   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.t14zmemq80eg"
+  },
+  {
+   "doc": "故事書任務攻略7~9本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
+   "book": "第10本｜旅行者的手冊(下)",
+   "quest": "07 飢餓的居民們｜豫園",
+   "place": "",
+   "text": "3 廢棄的農場",
+   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.t14zmemq80eg"
+  },
+  {
+   "doc": "故事書任務攻略7~9本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
+   "book": "第10本｜旅行者的手冊(下)",
+   "quest": "07 飢餓的居民們｜豫園",
+   "place": "",
+   "text": "4 新鮮的山羊奶",
+   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.t14zmemq80eg"
+  },
+  {
+   "doc": "故事書任務攻略7~9本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
+   "book": "第10本｜旅行者的手冊(下)",
+   "quest": "07 飢餓的居民們｜豫園",
+   "place": "",
+   "text": "5 蜈蚣?哇啊!",
+   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.t14zmemq80eg"
+  },
+  {
+   "doc": "故事書任務攻略7~9本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
+   "book": "第10本｜旅行者的手冊(下)",
+   "quest": "07 飢餓的居民們｜豫園",
+   "place": "",
+   "text": "6 給黃霑的話",
    "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.t14zmemq80eg"
   },
   {
@@ -9296,7 +9737,52 @@
    "book": "第10本｜旅行者的手冊(下)",
    "quest": "08 道士｜豫園",
    "place": "",
-   "text": "08 道士｜豫園",
+   "text": "1 道士",
+   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.hpfc2albu5ee"
+  },
+  {
+   "doc": "故事書任務攻略7~9本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
+   "book": "第10本｜旅行者的手冊(下)",
+   "quest": "08 道士｜豫園",
+   "place": "",
+   "text": "2 殭屍對小豆粥1",
+   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.hpfc2albu5ee"
+  },
+  {
+   "doc": "故事書任務攻略7~9本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
+   "book": "第10本｜旅行者的手冊(下)",
+   "quest": "08 道士｜豫園",
+   "place": "",
+   "text": "3 殭屍對小豆粥2",
+   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.hpfc2albu5ee"
+  },
+  {
+   "doc": "故事書任務攻略7~9本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
+   "book": "第10本｜旅行者的手冊(下)",
+   "quest": "08 道士｜豫園",
+   "place": "",
+   "text": "4 殭屍對小豆粥3",
+   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.hpfc2albu5ee"
+  },
+  {
+   "doc": "故事書任務攻略7~9本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
+   "book": "第10本｜旅行者的手冊(下)",
+   "quest": "08 道士｜豫園",
+   "place": "",
+   "text": "5 殭屍對符咒1",
+   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.hpfc2albu5ee"
+  },
+  {
+   "doc": "故事書任務攻略7~9本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
+   "book": "第10本｜旅行者的手冊(下)",
+   "quest": "08 道士｜豫園",
+   "place": "",
+   "text": "6 殭屍對符咒2",
    "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.hpfc2albu5ee"
   },
   {
@@ -9305,7 +9791,88 @@
    "book": "第10本｜旅行者的手冊(下)",
    "quest": "09 被困住了!｜豫園",
    "place": "",
-   "text": "09 被困住了!｜豫園",
+   "text": "1 被困住了!",
+   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.wqdxheq8ax03"
+  },
+  {
+   "doc": "故事書任務攻略7~9本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
+   "book": "第10本｜旅行者的手冊(下)",
+   "quest": "09 被困住了!｜豫園",
+   "place": "",
+   "text": "2 救命恩人",
+   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.wqdxheq8ax03"
+  },
+  {
+   "doc": "故事書任務攻略7~9本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
+   "book": "第10本｜旅行者的手冊(下)",
+   "quest": "09 被困住了!｜豫園",
+   "place": "",
+   "text": "3 救命恩人2",
+   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.wqdxheq8ax03"
+  },
+  {
+   "doc": "故事書任務攻略7~9本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
+   "book": "第10本｜旅行者的手冊(下)",
+   "quest": "09 被困住了!｜豫園",
+   "place": "",
+   "text": "4 怪事的開端",
+   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.wqdxheq8ax03"
+  },
+  {
+   "doc": "故事書任務攻略7~9本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
+   "book": "第10本｜旅行者的手冊(下)",
+   "quest": "09 被困住了!｜豫園",
+   "place": "",
+   "text": "5 樣本分析",
+   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.wqdxheq8ax03"
+  },
+  {
+   "doc": "故事書任務攻略7~9本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
+   "book": "第10本｜旅行者的手冊(下)",
+   "quest": "09 被困住了!｜豫園",
+   "place": "",
+   "text": "6 樣本分析2",
+   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.wqdxheq8ax03"
+  },
+  {
+   "doc": "故事書任務攻略7~9本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
+   "book": "第10本｜旅行者的手冊(下)",
+   "quest": "09 被困住了!｜豫園",
+   "place": "",
+   "text": "7 鬼魂的真面目",
+   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.wqdxheq8ax03"
+  },
+  {
+   "doc": "故事書任務攻略7~9本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
+   "book": "第10本｜旅行者的手冊(下)",
+   "quest": "09 被困住了!｜豫園",
+   "place": "",
+   "text": "8 變成殭屍",
+   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.wqdxheq8ax03"
+  },
+  {
+   "doc": "故事書任務攻略7~9本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
+   "book": "第10本｜旅行者的手冊(下)",
+   "quest": "09 被困住了!｜豫園",
+   "place": "",
+   "text": "9 捕獲殭屍",
+   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.wqdxheq8ax03"
+  },
+  {
+   "doc": "故事書任務攻略7~9本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
+   "book": "第10本｜旅行者的手冊(下)",
+   "quest": "09 被困住了!｜豫園",
+   "place": "",
+   "text": "10 勇敢的採訪",
    "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.wqdxheq8ax03"
   },
   {
@@ -18173,7 +18740,7 @@
    "doc": "故事書任務攻略7~9本 by __zann.s",
    "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
    "book": "",
-   "quest": "第9本｜旅行者的手冊",
+   "quest": "第9本｜旅行者的手冊(上)",
    "place": "",
    "before": "",
    "text": "第9本\n旅行者的手冊\n01\n02\n03\n04\n05\n06\n田元系盈\n受傷的\n陽子的請求1\n勇助的海鮮料\n海的資金調度\n演員修\n美代子與咪王\n6/6\n5/5\n5/5\n5/5\n2/2\n3/3\n序言\n目前套用中的故事書效果\n30%\n經驗值2倍券6個\n領取\n收錄了昭和村到新加坡，跨海旅行的紀錄。\n60%\nBoss攻擎傷害：+1%\n100%\nBoss攻傷害：+3%\n1/3",
@@ -18184,7 +18751,7 @@
    "doc": "故事書任務攻略7~9本 by __zann.s",
    "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
    "book": "",
-   "quest": "第9本｜旅行者的手冊",
+   "quest": "第9本｜旅行者的手冊(上)",
    "place": "",
    "before": "",
    "text": "第9本\n旅行者的手冊\n07\n08\n09\n10\n12\n計lrZ·0*\n美麗公主的\n不會飛的火男\n理想、人情、目通往未來的門\n古代的暗號\n5/5\n3/3\n2/2\n6/6\n38/38\n6/6\n序言\n目前套用中的故事書效果\n30%\n經值2倍券6個\n領取\n收錄了昭和村到新加坡，跨海旅行的紀錄。\n60%\nBoss攻擎傷害：+1%\n100%\nBoss攻傷害：+3%\n2/3",
@@ -18195,7 +18762,7 @@
    "doc": "故事書任務攻略7~9本 by __zann.s",
    "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
    "book": "",
-   "quest": "第9本｜旅行者的手冊",
+   "quest": "第9本｜旅行者的手冊(上)",
    "place": "",
    "before": "",
    "text": "第9本\n旅行者的手冊\n13\n14\n15\n16\n17\n18\n人的魔法禮\n奶奶生病了\n[阿里山]古代\n安琪珍貴的服\n過去的秘密\n進入烏魯城\n5/5\n4/4\n13/13\n3/3\n4/4\n4/4\n序言\n目前套用中的故事書效果\n30%\n經驗值2倍券6個\n取\n收錄了昭和村到新加坡，跨海旅行的紀錄\n60%\nBoss攻擎傷害：+1%\n100%\nBoss攻傷害：+3%\n3/3",
@@ -19785,6 +20352,160 @@
    "text": "+\n扁魯城的救世主\n等級175以上\n烏魯城能量小偷\n圍著烏魯城的爭表面上然結束了，但特攻隧吉\n姆為，在克雷塞爾之前，無法獲得真正的勝利",
    "image": "img/ocr/1706549fdcdb2def7109c50003d67b4f.webp",
    "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.cbum0qfwa4a3"
+  },
+  {
+   "doc": "故事書任務攻略7~9本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
+   "book": "",
+   "quest": "第10本｜旅行者的手冊(下)",
+   "place": "",
+   "before": "",
+   "text": "你好啊？冒家。旅行愉快？你沒有像我一樣的翅膀，難得的旅行很不\n方便吧。最近我正在幫沒有翅膀的人移動到其他地區，有與趣？那就選\n個你想去的地方吧。不過要去天空之城的話大約需要1分鐘。\n前往天空之城（1500概）\n前往靈藥幻境（1000楓）\n島\n前往嵩山村（2000）\n使用木頭飛機（3000楓）",
+   "image": "img/ocr/f2a8d4ecb52c4e733ff23cfa031aa035.webp",
+   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.q130l0nirjxb"
+  },
+  {
+   "doc": "故事書任務攻略7~9本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
+   "book": "",
+   "quest": "第10本｜旅行者的手冊(下)",
+   "place": "",
+   "before": "",
+   "text": "第10本\n旅行者的手冊（下）\n01\n02\n03\n04\n05\n06\n長老的召喚\n妖怪珠介紹\n通往上海的路\n站住！例行盤\n尋找託莫\n輪胎爆胎了！\n0/21\n0/13\n0/2\n0/4\n0/6\n0/4\n序言\n目前套用中的故事書效果\n30%\n收錄了嵩山村與少林寺到上海豫園，在妖怪與\n經驗值2倍券6個\n橫行的東方神州旅行的紀錄。\n%09\n物理防力：+50，魔法防力：+50\n100%\n物理防力：+150，魔法防票力：+15（\n1/3",
+   "image": "img/ocr/e5393d14e736f718537833f57af307fb.webp",
+   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.q130l0nirjxb"
+  },
+  {
+   "doc": "故事書任務攻略7~9本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
+   "book": "",
+   "quest": "第10本｜旅行者的手冊(下)",
+   "place": "",
+   "before": "",
+   "text": "第10本\n旅行者的手冊（下）\n07\n08\n60\n10\n12\n飢的居民們\n道士\n被困住了！\n南京路治安\n豫園耀食措1\n郊外牧場整頓\n0/6\n0/6\n0/10\n0/6\n0/4\n0/3\n序言\n目前套用中的故事書效果\n30%\n收錄了嵩山村與少林寺到上海豫園，在妖怪與\n經驗值2倍券6個\n疆橫行的東方神州旅行的紀錄。\n60%\n物理防力：+50，魔法防力：+50\n100%\n物理防力：+150，魔法防票力：+15（\n2/3",
+   "image": "img/ocr/6a1154f36671cc2d2fd3b177e52fdab4.webp",
+   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.q130l0nirjxb"
+  },
+  {
+   "doc": "故事書任務攻略7~9本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
+   "book": "",
+   "quest": "第10本｜旅行者的手冊(下)",
+   "place": "",
+   "before": "",
+   "text": "第10本\n旅行者的手冊（下）\n13\n14\n15\n16\n17\n美味的山羊奶\n田地收割\n損的破售招片\n外濰公共凈化\n符咒回收\n0/3\n0/3\n0/3\n0/4\n0/4\n序言\n目前套用中的故事書效果\n30%\n收錄了嵩山村與少林寺到上海豫園，在妖怪與\n經驗值2倍券6個\n橫行的東方神州旅行的紀錄。\n60%\n物理防力：+50，魔法防力：+50\n100%\n物理防力：+150，魔法防票力：+15（\n3/3",
+   "image": "img/ocr/8b58d04f9e7cb31fb79341822fc00948.webp",
+   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.q130l0nirjxb"
+  },
+  {
+   "doc": "故事書任務攻略7~9本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
+   "book": "",
+   "quest": "01 鄭長老的召喚",
+   "place": "",
+   "before": "01 鄭長老的召喚｜少林寺",
+   "text": "長老的召喚\n17\n呼喚我的名字3\n被走的書信\n18\n最後的道別？\n19\n消失的妖怪們\n我不是妖怪啦\n20\n消失的方丈...\n玄慈方丈的愛\n21為了少林寺\n5\n妖怪退散\n6\n調查藏經閣\n滑稽的\n8\n大除\n妖怪\n尋找秘密書庫\n我也想穿漂亮的鞋子\n呼喚我的名字1\n13\n九尾妖狐唯一的愛\n14\n呼喚我的名字2\n15\n妖怪的自卑感\n16\n製作面具",
+   "image": "img/ocr/75d17bd24bb1c1e8f0e6cfdb9a99f518.webp",
+   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.g6xludb6b7mu"
+  },
+  {
+   "doc": "故事書任務攻略7~9本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
+   "book": "",
+   "quest": "01 鄭長老的召喚",
+   "place": "",
+   "before": "1 鄭長老的召喚",
+   "text": "楓之谷世界的某個人好像有話想對你。\n可進行的任務\n鄭長老的召喚\n[阿里山每調任務]保護森林列車\n太常的委\n[萌獸]與萌默的初次相遇\n青龍完全攻略1\n楓之谷郵箱\n危機的菇菇王國\n隱密的提\n尋找託莫\n大海的廣命之徒",
+   "image": "img/ocr/e562df402406cae88580fae8bfafe24c.webp",
+   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.g6xludb6b7mu"
+  },
+  {
+   "doc": "故事書任務攻略7~9本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
+   "book": "",
+   "quest": "02 妖怪珠介紹",
+   "place": "",
+   "before": "02 妖怪珠介紹｜嵩山村",
+   "text": "妖怪珠介紹\n收集白虎劍客妖怪珠\n收集鷹劍客妖怪珠\n收集男盜賊妖怪珠\n收集香爐怪妖怪珠\n收集小金人妖怪珠\n收集巨化金人妖怪珠\n收集銀人妖怪珠\n收集被咒的灰巖妖怪珠\n10\n收集紅色戴士之魂妖怪珠\n收集被咒的頭盔妖怪珠\n12\n收集方丈大師妖怪珠\n13\n為了妖怪研究",
+   "image": "img/ocr/4d30f7229f6dd528191cf45facf2b778.webp",
+   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.mgzraofwb1kk"
+  },
+  {
+   "doc": "故事書任務攻略7~9本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
+   "book": "",
+   "quest": "03 通往上海的路",
+   "place": "",
+   "before": "03 通往上海的路｜嵩山村",
+   "text": "通往上海的路\n氣息的根源",
+   "image": "img/ocr/ec03d441c00ff1cf4e8c80713bad3cbe.webp",
+   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.x9f25kc26fao"
+  },
+  {
+   "doc": "故事書任務攻略7~9本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
+   "book": "",
+   "quest": "04 站住!例行盤查!",
+   "place": "",
+   "before": "04 站住!例行盤查!｜豫園",
+   "text": "1\n站住！例行盤查！\n簡單的考驗1\n簡單的考驗2\n歡迎來到上海！",
+   "image": "img/ocr/842f063ad2f7b77a52c5739c1361e34b.webp",
+   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.ycfhxp7x1s8h"
+  },
+  {
+   "doc": "故事書任務攻略7~9本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
+   "book": "",
+   "quest": "05 尋找托莫",
+   "place": "",
+   "before": "05 尋找托莫｜豫園",
+   "text": "醇找託莫\n託莫遺失的揹包\n服託莫\n愛的禮物\n再見，託莫！\n託莫回來了",
+   "image": "img/ocr/29d4ae787aee5355aed6cd49abb5a7f6.webp",
+   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.qgrsov2znyrd"
+  },
+  {
+   "doc": "故事書任務攻略7~9本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
+   "book": "",
+   "quest": "06 輪胎爆胎了!",
+   "place": "",
+   "before": "06 輪胎爆胎了!｜豫園",
+   "text": "輪胎爆胎了！\n南京路大除\n捅疆\n天魔疆作",
+   "image": "img/ocr/24acfa1b3a65ee09085f9e415637d1f0.webp",
+   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.bskkou40fmyp"
+  },
+  {
+   "doc": "故事書任務攻略7~9本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
+   "book": "",
+   "quest": "07 飢餓的居民們",
+   "place": "",
+   "before": "07 飢餓的居民們｜豫園",
+   "text": "+\n凱俄的居民們\n為居民備的特別料理\n的震場\n新鮮的山羊奶\n？哇啊！\n給黃露的話",
+   "image": "img/ocr/73abd2f0a7d7c68275fcf41c1a6d7292.webp",
+   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.t14zmemq80eg"
+  },
+  {
+   "doc": "故事書任務攻略7~9本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
+   "book": "",
+   "quest": "08 道士",
+   "place": "",
+   "before": "08 道士｜豫園",
+   "text": "道士\n疆封小豆粥1\n疆到小豆粥2\n疆封小豆粥3\n疆對符咒1\n疆對符咒2",
+   "image": "img/ocr/9ebfe308c959860fcbe2b41c498565ed.webp",
+   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.hpfc2albu5ee"
+  },
+  {
+   "doc": "故事書任務攻略7~9本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
+   "book": "",
+   "quest": "09 被困住了!",
+   "place": "",
+   "before": "09 被困住了!｜豫園",
+   "text": "被困住了！\n救命恩人\n救命恩人2\n怪事的開端\n樣本分析\n樣本分析2\n鬼魂的真面目\n變成疆\n捕獲疆\n10\n勇敢的探",
+   "image": "img/ocr/17440b5e400dd5ea0132f8f830caf54e.webp",
+   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.wqdxheq8ax03"
   }
  ]
 }
