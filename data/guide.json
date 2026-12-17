@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T13:53:24.038Z",
+ "updated": "2026-12-17T18:11:40.550Z",
  "sources": [
   {
    "name": "故事書任務攻略1~6本 by __zann.s",
@@ -9242,7 +9242,7 @@
    "book": "第10本｜旅行者的手冊(下)",
    "quest": "01 鄭長老的召喚｜少林寺",
    "place": "",
-   "text": "2 被搶走的書信\n鄭長老左上角光點打男女盜賊掉遺失的書信 x1\n任務3完成才可以進入大雄寶殿找玄慈方丈",
+   "text": "2 被搶走的書信\n鄭長老左上角光點去打男女盜賊掉遺失的書信 x1\n任務3完成才可以進入大雄寶殿找玄慈方丈",
    "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.g6xludb6b7mu"
   },
   {
@@ -9278,7 +9278,7 @@
    "book": "第10本｜旅行者的手冊(下)",
    "quest": "01 鄭長老的召喚｜少林寺",
    "place": "",
-   "text": "6 調查藏經閣",
+   "text": "6 調查藏經閣 妖怪書 x1 (需先完成 7~16任務)",
    "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.g6xludb6b7mu"
   },
   {
@@ -9305,7 +9305,7 @@
    "book": "第10本｜旅行者的手冊(下)",
    "quest": "01 鄭長老的召喚｜少林寺",
    "place": "",
-   "text": "9 掃蕩妖怪",
+   "text": "9 掃蕩妖怪 銀人 x150 巨大銀人 x100",
    "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.g6xludb6b7mu"
   },
   {
@@ -9314,7 +9314,7 @@
    "book": "第10本｜旅行者的手冊(下)",
    "quest": "01 鄭長老的召喚｜少林寺",
    "place": "",
-   "text": "10 尋找秘密書庫",
+   "text": "10 尋找秘密書庫 到5-6樓上面中間光點在變身進入",
    "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.g6xludb6b7mu"
   },
   {
@@ -9323,7 +9323,7 @@
    "book": "第10本｜旅行者的手冊(下)",
    "quest": "01 鄭長老的召喚｜少林寺",
    "place": "",
-   "text": "11 我也想穿漂亮的鞋子",
+   "text": "11 我也想穿漂亮的鞋子\n石板路3 右下角點小孩的鞋子 給村里的搗蛋鬼",
    "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.g6xludb6b7mu"
   },
   {
@@ -9332,7 +9332,7 @@
    "book": "第10本｜旅行者的手冊(下)",
    "quest": "01 鄭長老的召喚｜少林寺",
    "place": "",
-   "text": "12 呼喚我的名字1",
+   "text": "12 呼喚我的名字1 回去秘密書庫找藍色妖怪",
    "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.g6xludb6b7mu"
   },
   {
@@ -9341,7 +9341,7 @@
    "book": "第10本｜旅行者的手冊(下)",
    "quest": "01 鄭長老的召喚｜少林寺",
    "place": "",
-   "text": "13 九尾妖狐唯一的愛",
+   "text": "13 九尾妖狐唯一的愛\n山路2找國青(頭上不會有任務 直接點他)",
    "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.g6xludb6b7mu"
   },
   {
@@ -9350,7 +9350,7 @@
    "book": "第10本｜旅行者的手冊(下)",
    "quest": "01 鄭長老的召喚｜少林寺",
    "place": "",
-   "text": "14 呼喚我的名字2",
+   "text": "14 呼喚我的名字2\n點頭上的燈泡 在點九尾妖狐",
    "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.g6xludb6b7mu"
   },
   {
@@ -9359,7 +9359,7 @@
    "book": "第10本｜旅行者的手冊(下)",
    "quest": "01 鄭長老的召喚｜少林寺",
    "place": "",
-   "text": "15 妖怪的自卑感",
+   "text": "15 妖怪的自卑感 去大雄寶殿找大寶接任務 交出人臉面具後獲得妖怪書解6任務)",
    "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.g6xludb6b7mu"
   },
   {
@@ -9368,7 +9368,7 @@
    "book": "第10本｜旅行者的手冊(下)",
    "quest": "01 鄭長老的召喚｜少林寺",
    "place": "",
-   "text": "16 製作面具",
+   "text": "16 製作面具 柔軟的皮革 x30[銀人/巨大銀人]獲得人臉面具",
    "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.g6xludb6b7mu"
   },
   {
@@ -9386,7 +9386,7 @@
    "book": "第10本｜旅行者的手冊(下)",
    "quest": "01 鄭長老的召喚｜少林寺",
    "place": "",
-   "text": "18 最後的道別?",
+   "text": "18 最後的道別?\n提交完妖怪書後頭上燈泡接任務\n秘密書庫 藍色妖怪回任務",
    "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.g6xludb6b7mu"
   },
   {
@@ -9395,7 +9395,7 @@
    "book": "第10本｜旅行者的手冊(下)",
    "quest": "01 鄭長老的召喚｜少林寺",
    "place": "",
-   "text": "19 消失的妖怪們",
+   "text": "19 消失的妖怪們 一路走到頂樓 頭上會有任務",
    "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.g6xludb6b7mu"
   },
   {
@@ -9404,7 +9404,7 @@
    "book": "第10本｜旅行者的手冊(下)",
    "quest": "01 鄭長老的召喚｜少林寺",
    "place": "",
-   "text": "20 消失的方丈 ...",
+   "text": "20 消失的方丈 … 頭上再次接取任務\n回大雄寶殿 找曾冠(回家卷軸)",
    "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.g6xludb6b7mu"
   },
   {
@@ -9413,7 +9413,7 @@
    "book": "第10本｜旅行者的手冊(下)",
    "quest": "01 鄭長老的召喚｜少林寺",
    "place": "",
-   "text": "21 為了少林寺",
+   "text": "21 為了少林寺 完成後可接取 02 妖怪珠介紹",
    "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.g6xludb6b7mu"
   },
   {
@@ -9422,7 +9422,7 @@
    "book": "第10本｜旅行者的手冊(下)",
    "quest": "02 妖怪珠介紹｜嵩山村",
    "place": "",
-   "text": "1 妖怪珠介紹",
+   "text": "02 妖怪珠介紹｜嵩山村\n(前置 01 鄭長老的召喚)",
    "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.mgzraofwb1kk"
   },
   {
@@ -9431,7 +9431,7 @@
    "book": "第10本｜旅行者的手冊(下)",
    "quest": "02 妖怪珠介紹｜嵩山村",
    "place": "",
-   "text": "2 收集白虎劍客妖怪珠",
+   "text": "1 妖怪珠介紹\n任務全接......................\n藏經閣內的妖怪珠 由上往下",
    "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.mgzraofwb1kk"
   },
   {
@@ -9440,7 +9440,7 @@
    "book": "第10本｜旅行者的手冊(下)",
    "quest": "02 妖怪珠介紹｜嵩山村",
    "place": "",
-   "text": "3 收集鷹劍客妖怪珠",
+   "text": "12 收集方丈大師妖怪珠 (頂樓) 經驗 549840",
    "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.mgzraofwb1kk"
   },
   {
@@ -9449,7 +9449,7 @@
    "book": "第10本｜旅行者的手冊(下)",
    "quest": "02 妖怪珠介紹｜嵩山村",
    "place": "",
-   "text": "4 收集男盗賊妖怪珠",
+   "text": "10 收集紅色戰士之魂妖怪珠(9~10樓) 經驗366560",
    "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.mgzraofwb1kk"
   },
   {
@@ -9458,7 +9458,7 @@
    "book": "第10本｜旅行者的手冊(下)",
    "quest": "02 妖怪珠介紹｜嵩山村",
    "place": "",
-   "text": "5 收集香爐怪妖怪珠",
+   "text": "11 收集被詛咒的頭盔妖怪珠(7~8樓，9~10樓都有) 經驗366560",
    "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.mgzraofwb1kk"
   },
   {
@@ -9467,7 +9467,7 @@
    "book": "第10本｜旅行者的手冊(下)",
    "quest": "02 妖怪珠介紹｜嵩山村",
    "place": "",
-   "text": "6 收集小金人妖怪珠",
+   "text": "6 收集小金人妖怪珠(5~6樓) 經驗366560",
    "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.mgzraofwb1kk"
   },
   {
@@ -9476,7 +9476,7 @@
    "book": "第10本｜旅行者的手冊(下)",
    "quest": "02 妖怪珠介紹｜嵩山村",
    "place": "",
-   "text": "7 收集巨化金人妖怪珠",
+   "text": "7 收集巨化金人妖怪珠(5~6樓) 經驗366560",
    "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.mgzraofwb1kk"
   },
   {
@@ -9485,7 +9485,7 @@
    "book": "第10本｜旅行者的手冊(下)",
    "quest": "02 妖怪珠介紹｜嵩山村",
    "place": "",
-   "text": "8 收集銀人妖怪珠",
+   "text": "8 收集銀人妖怪珠(3~4樓) 經驗366560",
    "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.mgzraofwb1kk"
   },
   {
@@ -9494,7 +9494,7 @@
    "book": "第10本｜旅行者的手冊(下)",
    "quest": "02 妖怪珠介紹｜嵩山村",
    "place": "",
-   "text": "9 收集被詛咒的灰岩妖怪珠",
+   "text": "5 收集香爐怪妖怪珠(寺前廣場)",
    "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.mgzraofwb1kk"
   },
   {
@@ -9503,7 +9503,7 @@
    "book": "第10本｜旅行者的手冊(下)",
    "quest": "02 妖怪珠介紹｜嵩山村",
    "place": "",
-   "text": "10 收集紅色戰士之魂妖怪珠",
+   "text": "2 收集白虎劍客妖怪珠(山路2/半山腰)",
    "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.mgzraofwb1kk"
   },
   {
@@ -9512,7 +9512,7 @@
    "book": "第10本｜旅行者的手冊(下)",
    "quest": "02 妖怪珠介紹｜嵩山村",
    "place": "",
-   "text": "11 收集被詛咒的頭盔妖怪珠",
+   "text": "3 收集鷹劍客妖怪珠(山路2/半山腰)",
    "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.mgzraofwb1kk"
   },
   {
@@ -9521,7 +9521,16 @@
    "book": "第10本｜旅行者的手冊(下)",
    "quest": "02 妖怪珠介紹｜嵩山村",
    "place": "",
-   "text": "12 收集方丈大師妖怪珠",
+   "text": "4 收集男盗賊妖怪珠(山路1)",
+   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.mgzraofwb1kk"
+  },
+  {
+   "doc": "故事書任務攻略7~9本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
+   "book": "第10本｜旅行者的手冊(下)",
+   "quest": "02 妖怪珠介紹｜嵩山村",
+   "place": "",
+   "text": "9 收集被詛咒的灰岩妖怪珠(石板路2)",
    "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.mgzraofwb1kk"
   },
   {
@@ -18423,7 +18432,7 @@
    "book": "",
    "quest": "04 與仲介商的交易",
    "place": "",
-   "before": "28 暗黑巫師的魔法陣 奇美拉那張",
+   "before": "派溫輸入密碼的那邊 有一隻奇美拉的那張圖",
    "text": "要以最上頭的魔法陣，左的魔法陣，右的魔法陣，要依照順序發動魔\n法陣才行。還有最後，把力量放在魔法陣的中央的話，魔法陣會自動的會\n找到安定。瑪迦提亞城的命運都在你的手上。那·拜你。\n亞凱斯特",
    "image": "img/ocr/858847314ba720d3d87ea520bce169a2.webp",
    "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.dznuwdyxmh9l"
@@ -18434,7 +18443,7 @@
    "book": "",
    "quest": "04 與仲介商的交易",
    "place": "",
-   "before": "28 暗黑巫師的魔法陣 奇美拉那張",
+   "before": "派溫輸入密碼的那邊 有一隻奇美拉的那張圖",
    "text": "藏地圓研究所地底秘密通道\nWORLD",
    "image": "img/ocr/53fa2a3683a59eaefabaec3329d74fce.webp",
    "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.dznuwdyxmh9l"
@@ -18445,7 +18454,7 @@
    "book": "",
    "quest": "04 與仲介商的交易",
    "place": "",
-   "before": "28 暗黑巫師的魔法陣 奇美拉那張",
+   "before": "派溫輸入密碼的那邊 有一隻奇美拉的那張圖",
    "text": "迷你幻影\n迷你幻影",
    "image": "img/ocr/83de0f734713fe8b1eab84bb296ae1dc.webp",
    "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.dznuwdyxmh9l"
@@ -18456,7 +18465,7 @@
    "book": "",
    "quest": "04 與仲介商的交易",
    "place": "",
-   "before": "28 暗黑巫師的魔法陣 奇美拉那張",
+   "before": "派溫輸入密碼的那邊 有一隻奇美拉的那張圖",
    "text": "迷你幻影\n迷你幻影俠盜\n迷你\n怪物封決高手\n迷你幻影1\n迷你幻影俠盜",
    "image": "img/ocr/e12a104016ddcb3159e5897b33e97c05.webp",
    "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.dznuwdyxmh9l"
@@ -20414,7 +20423,7 @@
    "book": "",
    "quest": "01 鄭長老的召喚",
    "place": "",
-   "before": "1 鄭長老的召喚",
+   "before": "1 鄭長老的召喚 燈泡接任務 嵩山村左邊",
    "text": "楓之谷世界的某個人好像有話想對你。\n可進行的任務\n鄭長老的召喚\n[阿里山每調任務]保護森林列車\n太常的委\n[萌獸]與萌默的初次相遇\n青龍完全攻略1\n楓之谷郵箱\n危機的菇菇王國\n隱密的提\n尋找託莫\n大海的廣命之徒",
    "image": "img/ocr/e562df402406cae88580fae8bfafe24c.webp",
    "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.g6xludb6b7mu"
@@ -20423,11 +20432,429 @@
    "doc": "故事書任務攻略7~9本 by __zann.s",
    "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
    "book": "",
+   "quest": "01 鄭長老的召喚",
+   "place": "",
+   "before": "1 鄭長老的召喚 燈泡接任務 嵩山村左邊",
+   "text": "minimAP\nWORLD\n嵩山-少林地區\n嵩山村\n鄭長老\n閃耀之星",
+   "image": "img/ocr/b7013e33fd85c7f24ce9526c0e6a9796.webp",
+   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.g6xludb6b7mu"
+  },
+  {
+   "doc": "故事書任務攻略7~9本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
+   "book": "",
+   "quest": "01 鄭長老的召喚",
+   "place": "",
+   "before": "任務3完成才可以進入大雄寶殿找玄慈方丈",
+   "text": "真不敢相信我剛才看到的...\n可進行的任務\n被走的書信\n鄭長老\n通往上海的路\n下固",
+   "image": "img/ocr/738597c6da000f64ba3354952aa7a717.webp",
+   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.g6xludb6b7mu"
+  },
+  {
+   "doc": "故事書任務攻略7~9本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
+   "book": "",
+   "quest": "01 鄭長老的召喚",
+   "place": "",
+   "before": "任務3完成才可以進入大雄寶殿找玄慈方丈",
+   "text": "被走的書信\n等級115以上\n嵩山村發生了怪事。據長老好次寄信到大雄寶\n殿，但每次都被盜賊走了。奪回被走的書信，交\n給大雄寶殿的玄慈方丈吧。\n任務簡介\n盜賊手中回長老的書信，交給大雄實殿的玄\n慈方丈吧。\n遺失的書信0/1",
+   "image": "img/ocr/f5d06eea694b0a99b2f357a850df04f9.webp",
+   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.g6xludb6b7mu"
+  },
+  {
+   "doc": "故事書任務攻略7~9本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
+   "book": "",
+   "quest": "01 鄭長老的召喚",
+   "place": "",
+   "before": "香爐怪 x100，大德高僧的發光佛珠x1",
+   "text": "我不是妖怪啦\n據吉客師父所，想進入大雄實殿，就必找來只會\n在人類手中發光的佛珠。撃退寺前廣場的香爐怪，\n取得佛珠吧。\n任務簡介\n大德高僧的發光佛珠0/1\n香爐怪0/100",
+   "image": "img/ocr/69f831f020112064ff760b63dd068a15.webp",
+   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.g6xludb6b7mu"
+  },
+  {
+   "doc": "故事書任務攻略7~9本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
+   "book": "",
+   "quest": "01 鄭長老的召喚",
+   "place": "",
+   "before": "4 玄慈方丈的憂慮",
+   "text": "有緣人在何方呢？\n進行中的任務\n玄慈方丈的豪處（進行中）\n玄慈方丈\n點選\n點選\n點選\nOFF",
+   "image": "img/ocr/e2eee6ece9c91dff81fd77295b37c09b.webp",
+   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.g6xludb6b7mu"
+  },
+  {
+   "doc": "故事書任務攻略7~9本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
+   "book": "",
+   "quest": "01 鄭長老的召喚",
+   "place": "",
+   "before": "4 玄慈方丈的憂慮",
+   "text": "妖怪退散\n會冠把秘方藥遍了我的全身。到石板路1對付被\n咒的砂岩30，試試看藥的效果吧。\n任務簡介\n被咒的砂岩0/30",
+   "image": "img/ocr/dde9d3079d2732399681b9f7df3850f2.webp",
+   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.g6xludb6b7mu"
+  },
+  {
+   "doc": "故事書任務攻略7~9本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
+   "book": "",
+   "quest": "01 鄭長老的召喚",
+   "place": "",
+   "before": "4 玄慈方丈的憂慮",
+   "text": "調查藏經閣\n會冠的秘藥沒有效果後，玄慈方丈連眼睛都不眨\n一下，只是拜你去找師父留在藏經的\n妖\n怪書。\n任務簡介\n妖怪書0/1",
+   "image": "img/ocr/458823011a7545317003123b52245ba6.webp",
+   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.g6xludb6b7mu"
+  },
+  {
+   "doc": "故事書任務攻略7~9本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
+   "book": "",
+   "quest": "01 鄭長老的召喚",
+   "place": "",
+   "before": "石板路1 被詛咒的砂岩 x30",
+   "text": "滑稽的\n妖怪們捉弄了打小和尚。把可以在嵩山村雜貨店買\n到的\n解毒劑交給他，他吧。\n任務簡介\n解毒劑1/1\n補價！！\n無條件準得",
+   "image": "img/ocr/f21401ced71fd31c02eb42929cdfa6b3.webp",
+   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.g6xludb6b7mu"
+  },
+  {
+   "doc": "故事書任務攻略7~9本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
+   "book": "",
+   "quest": "01 鄭長老的召喚",
+   "place": "",
+   "before": "6 調查藏經閣 妖怪書 x1 (需先完成 7~16任務)",
+   "text": "·大除\n打小和尚要你消減藏經閣1-2樓的妖怪，等道路打\n通後再上去藏經閣3-4樓看看。\n任務簡介\n小人0/100\n人0/100",
+   "image": "img/ocr/243f69bba41eda78e2a898a076feff9e.webp",
+   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.g6xludb6b7mu"
+  },
+  {
+   "doc": "故事書任務攻略7~9本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
+   "book": "",
+   "quest": "01 鄭長老的召喚",
+   "place": "",
+   "before": "7 滑稽的臉 解毒劑 x1",
+   "text": "妖怪\n會心忙得連話的空檔都沒有。退猖狂的妖怪，\n幫他吧。\n銀人0/150\n巨大銀人0/100\n補價！！\n無條件獲得\n經驗值\n366,560",
+   "image": "img/ocr/1901477a3ccc3950301df39dc9a9febf.webp",
+   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.g6xludb6b7mu"
+  },
+  {
+   "doc": "故事書任務攻略7~9本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
+   "book": "",
+   "quest": "01 鄭長老的召喚",
+   "place": "",
+   "before": "8 大掃除 小銅人 x100 銅人 x100",
+   "text": "尋找秘密書庫\n據會心所，如果不是妖怪，在藏經閣5-6樓就會遭\n到集中攻撃。\n喝下會心給的\n三尾狐燮身藥水，就能皙時燮\n身成妖怪的模樣。趁這段時間穿過藏經閣5-6樓的\n藏通道，找出秘密書庫吧。\n如果弄丟了藥水，就再向會心領取吧。",
+   "image": "img/ocr/0c9954760a2a22637cd0cb7f251285b1.webp",
+   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.g6xludb6b7mu"
+  },
+  {
+   "doc": "故事書任務攻略7~9本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
+   "book": "",
+   "quest": "01 鄭長老的召喚",
+   "place": "",
+   "before": "9 掃蕩妖怪 銀人 x150 巨大銀人 x100",
+   "text": "我也想穿漂亮的鞋子\n等級115以上\n藍色妖怪非常迷戀人類小孩穿的可愛鞋子。本來打算\n趁小孩睡覺時借走鞋子，早上再還回去，結果不小\n心弄丟了！找回弄丟的鞋子，還給主人吧。\n任務簡介\n小孩的鞋子0/1",
+   "image": "img/ocr/8f8fbb38898da437dd0643fb031b121e.webp",
+   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.g6xludb6b7mu"
+  },
+  {
+   "doc": "故事書任務攻略7~9本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
+   "book": "",
+   "quest": "01 鄭長老的召喚",
+   "place": "",
+   "before": "10 尋找秘密書庫 到5-6樓上面中間光點在變身進入",
+   "text": "minImAF\nWORLD\n寂靜之林\n石板路3",
+   "image": "img/ocr/298c03356854dc46082964a339d84b9b.webp",
+   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.g6xludb6b7mu"
+  },
+  {
+   "doc": "故事書任務攻略7~9本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
+   "book": "",
+   "quest": "01 鄭長老的召喚",
+   "place": "",
+   "before": "石板路3 右下角點小孩的鞋子 給村里的搗蛋鬼",
+   "text": "（起了掉在路的\n小孩的鞋子。把它還給嵩山村的村裡的搗蛋\n鬼吧。）",
+   "image": "img/ocr/35c2b70f38793ebe563eb6ab3a56eb63.webp",
+   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.g6xludb6b7mu"
+  },
+  {
+   "doc": "故事書任務攻略7~9本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
+   "book": "",
+   "quest": "01 鄭長老的召喚",
+   "place": "",
+   "before": "石板路3 右下角點小孩的鞋子 給村里的搗蛋鬼",
+   "text": "村裡的蛋鬼",
+   "image": "img/ocr/884a4868a0e90e77056ef4257d27a3ab.webp",
+   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.g6xludb6b7mu"
+  },
+  {
+   "doc": "故事書任務攻略7~9本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
+   "book": "",
+   "quest": "01 鄭長老的召喚",
+   "place": "",
+   "before": "石板路3 右下角點小孩的鞋子 給村里的搗蛋鬼",
+   "text": "好可愛！好可愛！我太可愛了！比人類的嬰兒還可愛！角也更多喔\n可完成的任務\n藍色妖怪\n呼喚我的名字1（可完成）",
+   "image": "img/ocr/dd8aaaee2413401c09f02f5593ac82d7.webp",
+   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.g6xludb6b7mu"
+  },
+  {
+   "doc": "故事書任務攻略7~9本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
+   "book": "",
+   "quest": "01 鄭長老的召喚",
+   "place": "",
+   "before": "石板路3 右下角點小孩的鞋子 給村里的搗蛋鬼",
+   "text": "九尾妖狐唯一的愛\n等級115以上\n九尾妖狐自和心愛的人類分開後，就一直陷入深深\n的傷。把\n想念的信封交給山路2的國青吧。",
+   "image": "img/ocr/18da0f03ba568422d8f758a052eb7b54.webp",
+   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.g6xludb6b7mu"
+  },
+  {
+   "doc": "故事書任務攻略7~9本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
+   "book": "",
+   "quest": "01 鄭長老的召喚",
+   "place": "",
+   "before": "12 呼喚我的名字1 回去秘密書庫找藍色妖怪",
+   "text": "（將想念的信封交給了國青。）\n國青",
+   "image": "img/ocr/b145d551f2cfee3469093c8bb7fa9536.webp",
+   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.g6xludb6b7mu"
+  },
+  {
+   "doc": "故事書任務攻略7~9本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
+   "book": "",
+   "quest": "01 鄭長老的召喚",
+   "place": "",
+   "before": "山路2找國青(頭上不會有任務 直接點他)",
+   "text": "唉～～~\n可完成的任務\n呼喚我的名字.2（可完成）\n九尾妖狐",
+   "image": "img/ocr/8385f9f7126f5bd13146ec72c69c1dbf.webp",
+   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.g6xludb6b7mu"
+  },
+  {
+   "doc": "故事書任務攻略7~9本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
+   "book": "",
+   "quest": "01 鄭長老的召喚",
+   "place": "",
+   "before": "山路2找國青(頭上不會有任務 直接點他)",
+   "text": "嗚嗚嗚呢。人類為什這臭啊？\n可進行的任務\n妖怪的自卑感\n鬼怪妖怪",
+   "image": "img/ocr/df581308e465ab298a1fb66af208597e.webp",
+   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.g6xludb6b7mu"
+  },
+  {
+   "doc": "故事書任務攻略7~9本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
+   "book": "",
+   "quest": "01 鄭長老的召喚",
+   "place": "",
+   "before": "點頭上的燈泡 在點九尾妖狐",
+   "text": "好，那你幫我弄一個人面具來。要看起來像真的人類一樣！\n鬼怪妖怪",
+   "image": "img/ocr/3644d92aad5a8ffcdd460ed8e8d29198.webp",
+   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.g6xludb6b7mu"
+  },
+  {
+   "doc": "故事書任務攻略7~9本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
+   "book": "",
+   "quest": "01 鄭長老的召喚",
+   "place": "",
+   "before": "15 妖怪的自卑感 去大雄寶殿找大寶接任務 交出人臉面具後獲得妖怪書解6任務)",
+   "text": "大雄實殿有個處理皮虐的人類叫大寶，去那裡應該能弄到面具吧？\n鬼怪妖怪",
+   "image": "img/ocr/6a503a3a12a29835b4dcd3fc7c22a5e7.webp",
+   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.g6xludb6b7mu"
+  },
+  {
+   "doc": "故事書任務攻略7~9本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
+   "book": "",
+   "quest": "01 鄭長老的召喚",
+   "place": "",
+   "before": "15 妖怪的自卑感 去大雄寶殿找大寶接任務 交出人臉面具後獲得妖怪書解6任務)",
+   "text": "在山上修煩的話，皮虐很快就會變粗糙。愛惜皮虐也是一種修行，相信我\n吧。\n可進行的任務\n大寶\n製作面具",
+   "image": "img/ocr/fbcb607e60e54181368a22b8fe8c4e4f.webp",
+   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.g6xludb6b7mu"
+  },
+  {
+   "doc": "故事書任務攻略7~9本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
+   "book": "",
+   "quest": "01 鄭長老的召喚",
+   "place": "",
+   "before": "15 妖怪的自卑感 去大雄寶殿找大寶接任務 交出人臉面具後獲得妖怪書解6任務)",
+   "text": "能我撃退藏經閣的銀人怪物和巨大銀人怪物，奪回\n柔軟的皮革\n？這樣我就你做個漂亮的面具。\n大寶",
+   "image": "img/ocr/89169ff7d71f8c8db55d048ae4ef56a0.webp",
+   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.g6xludb6b7mu"
+  },
+  {
+   "doc": "故事書任務攻略7~9本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
+   "book": "",
+   "quest": "01 鄭長老的召喚",
+   "place": "",
+   "before": "16 製作面具 柔軟的皮革 x30[銀人/巨大銀人]獲得人臉面具",
+   "text": "製作面具\n據大實所，製作面具用的柔軟皮革原本保管在藏經\n閣的食庫裡，全被銀人偷走了。擎退銀人，收集皮\n革吧。\n柔軟的皮革0/30\n補價！!\n無條件獲得\n經驗值\n274,920",
+   "image": "img/ocr/5526aa2bcc729f92f08b60fd3eb7070d.webp",
+   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.g6xludb6b7mu"
+  },
+  {
+   "doc": "故事書任務攻略7~9本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
+   "book": "",
+   "quest": "01 鄭長老的召喚",
+   "place": "",
+   "before": "16 製作面具 柔軟的皮革 x30[銀人/巨大銀人]獲得人臉面具",
+   "text": "嗚嗚嗚嗚呢。人類為什這臭啊？\n可進行的任務\n呼喚我的名字.3\n鬼怪妖怪",
+   "image": "img/ocr/1c02689952ec10b45a0c95f5239351dd.webp",
+   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.g6xludb6b7mu"
+  },
+  {
+   "doc": "故事書任務攻略7~9本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
+   "book": "",
+   "quest": "01 鄭長老的召喚",
+   "place": "",
+   "before": "16 製作面具 柔軟的皮革 x30[銀人/巨大銀人]獲得人臉面具",
+   "text": "（啊，對了。我答應要去秘密書庫向藍色妖怪、九尾妖狐、鬼怪妖怪做最\n後的道別。現在去看看吧？）\n龍魔冉冉",
+   "image": "img/ocr/9ef49be7ef26cdbe0f678fba7388ba33.webp",
+   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.g6xludb6b7mu"
+  },
+  {
+   "doc": "故事書任務攻略7~9本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
+   "book": "",
+   "quest": "01 鄭長老的召喚",
+   "place": "",
+   "before": "17 呼喚我的名字3",
+   "text": "好可愛！好可愛！我太可愛了\n可完成的任務\n藍色妖怪\n最後的道別？（可完成）",
+   "image": "img/ocr/15073dfbc9a7ede9ea3e472b1e7c2395.webp",
+   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.g6xludb6b7mu"
+  },
+  {
+   "doc": "故事書任務攻略7~9本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
+   "book": "",
+   "quest": "01 鄭長老的召喚",
+   "place": "",
+   "before": "秘密書庫 藍色妖怪回任務",
+   "text": "好可愛！好可愛！我太可愛了\n可進行的任務\n藍色妖怪\n消失的妖怪們",
+   "image": "img/ocr/b9da12b0d38e90c6b31a8372156440dd.webp",
+   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.g6xludb6b7mu"
+  },
+  {
+   "doc": "故事書任務攻略7~9本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
+   "book": "",
+   "quest": "01 鄭長老的召喚",
+   "place": "",
+   "before": "秘密書庫 藍色妖怪回任務",
+   "text": "消失的妖怪們\n秘密書庫只剩下藍色妖怪。據藍色妖怪所，有個穿\n著價袍的人把九尾妖狐和鬼怪妖怪帶走了！\n藏經閣5-6樓前往上唇，一路追程綁架犯到藏經\n頂樓吧！",
+   "image": "img/ocr/83152904c2daafa79beab3e2b9ec99c6.webp",
+   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.g6xludb6b7mu"
+  },
+  {
+   "doc": "故事書任務攻略7~9本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
+   "book": "",
+   "quest": "01 鄭長老的召喚",
+   "place": "",
+   "before": "19 消失的妖怪們 一路走到頂樓 頭上會有任務",
+   "text": "抵達藏經閣頂樓\n閃耀之星",
+   "image": "img/ocr/efaab0d9e629a4769aa57564a0d13ccf.webp",
+   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.g6xludb6b7mu"
+  },
+  {
+   "doc": "故事書任務攻略7~9本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
+   "book": "",
+   "quest": "01 鄭長老的召喚",
+   "place": "",
+   "before": "19 消失的妖怪們 一路走到頂樓 頭上會有任務",
+   "text": "消失的方丈..·\n不只是九尾妖狐和鬼怪妖怪，還有無數妖怪被吸進了\n玄慈方丈的體內。他自己變成了妖怪！接著便打開\n通往其他世界的門，消失無。\n回到大雄寶殿，把這件事告會冠吧。",
+   "image": "img/ocr/32f941f76a4670d11ff4752ba5bf0e6a.webp",
+   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.g6xludb6b7mu"
+  },
+  {
+   "doc": "故事書任務攻略7~9本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
+   "book": "",
+   "quest": "01 鄭長老的召喚",
+   "place": "",
+   "before": "19 消失的妖怪們 一路走到頂樓 頭上會有任務",
+   "text": "一定要消減妖怪！\n可完成的任務\n消失的方丈（可完成）\n會冠",
+   "image": "img/ocr/0da9eb0b4f1f1688a06492adbb2cc326.webp",
+   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.g6xludb6b7mu"
+  },
+  {
+   "doc": "故事書任務攻略7~9本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
+   "book": "",
+   "quest": "01 鄭長老的召喚",
+   "place": "",
+   "before": "回大雄寶殿 找曾冠(回家卷軸)",
+   "text": "要修復少林寺，還需要持續努力。\n可進行的任務\n為了少林寺\n鄭長老",
+   "image": "img/ocr/bf1b9612aa0b1dbbbefd73dc5d92c55d.webp",
+   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.g6xludb6b7mu"
+  },
+  {
+   "doc": "故事書任務攻略7~9本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
+   "book": "",
+   "quest": "01 鄭長老的召喚",
+   "place": "",
+   "before": "回大雄寶殿 找曾冠(回家卷軸)",
+   "text": "對了，少林寺附近住著一位收集妖怪珠的研究者，叫札拉克。他或許\n能告對付妖怪的你一些有用的事。\n鄭長老",
+   "image": "img/ocr/547c9dd39296200d3dad4dea4bb3edc8.webp",
+   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.g6xludb6b7mu"
+  },
+  {
+   "doc": "故事書任務攻略7~9本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
+   "book": "",
    "quest": "02 妖怪珠介紹",
    "place": "",
-   "before": "02 妖怪珠介紹｜嵩山村",
+   "before": "(前置 01 鄭長老的召喚)",
    "text": "妖怪珠介紹\n收集白虎劍客妖怪珠\n收集鷹劍客妖怪珠\n收集男盜賊妖怪珠\n收集香爐怪妖怪珠\n收集小金人妖怪珠\n收集巨化金人妖怪珠\n收集銀人妖怪珠\n收集被咒的灰巖妖怪珠\n10\n收集紅色戴士之魂妖怪珠\n收集被咒的頭盔妖怪珠\n12\n收集方丈大師妖怪珠\n13\n為了妖怪研究",
    "image": "img/ocr/4d30f7229f6dd528191cf45facf2b778.webp",
+   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.mgzraofwb1kk"
+  },
+  {
+   "doc": "故事書任務攻略7~9本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
+   "book": "",
+   "quest": "02 妖怪珠介紹",
+   "place": "",
+   "before": "1 妖怪珠介紹",
+   "text": "研究需要妖怪實珠，你意忙？\n可進行的任務\n妖怪珠介紹\n札拉克",
+   "image": "img/ocr/fe0bafbf43f4172cf57cd71e1f3494f4.webp",
+   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.mgzraofwb1kk"
+  },
+  {
+   "doc": "故事書任務攻略7~9本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
+   "book": "",
+   "quest": "02 妖怪珠介紹",
+   "place": "",
+   "before": "任務全接......................",
+   "text": "收集白虎劍客妖怪珠\n收集鷹劍客妖怪珠\n收集男盜賊妖怪珠\n收集香爐怪妖怪珠\n收集小金人妖怪珠\n收集巨化金人妖怪珠\n收集銀人妖怪珠\n收集被咒的灰巖妖怪珠\n札拉克\n收集紅色士之魂妖怪珠\n收集被咒的頭盔妖怪珠\n收集方丈大師妖怪珠",
+   "image": "img/ocr/20cf357f48cc5b3668486de3a85734e7.webp",
+   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.mgzraofwb1kk"
+  },
+  {
+   "doc": "故事書任務攻略7~9本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
+   "book": "",
+   "quest": "02 妖怪珠介紹",
+   "place": "",
+   "before": "8 收集銀人妖怪珠(3~4樓) 經驗366560",
+   "text": "失去矛道具（小金人妖珠）\n獲得了消耗道具（清晨之露10個）\n搜得經驗值（+366560）\nH.7\n：[綠菇菇萌\n失去了道具（巨大金人妖珠）\n獲得了消耗道具（清晨之露10個）\n獲得經驗值（+366560）\n失去了道具（銀人妖珠）\n獲得了消耗道具（清晨之露10個）\n獲得經驗值\n+366560）\n失去了道具（紅色載士之魂妖珠）\n獲得了消耗道具（清晨之露10個\n獲得經值（+366560）\n失去了道具（被咒的頭盔妖珠\n獲得了消耗道具（清晨之露10個）\n獲得經驗值（+366560）\n失去了道具（方丈天師妖珠）\n獲得了消耗道具（黃昏之露10個）\n獲得經值（+549840",
+   "image": "img/ocr/41e63988c4095c96f13340675c1f8f6b.webp",
    "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.mgzraofwb1kk"
   },
   {
@@ -20439,6 +20866,28 @@
    "before": "03 通往上海的路｜嵩山村",
    "text": "通往上海的路\n氣息的根源",
    "image": "img/ocr/ec03d441c00ff1cf4e8c80713bad3cbe.webp",
+   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.x9f25kc26fao"
+  },
+  {
+   "doc": "故事書任務攻略7~9本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
+   "book": "",
+   "quest": "03 通往上海的路",
+   "place": "",
+   "before": "1 通往上海的路 鄭長老接任務",
+   "text": "真不敢相信我剛才看到的...\n可進行的任務\n被走的書信\n鄭長老\n通往上海的路\n下固",
+   "image": "img/ocr/738597c6da000f64ba3354952aa7a717.webp",
+   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.x9f25kc26fao"
+  },
+  {
+   "doc": "故事書任務攻略7~9本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
+   "book": "",
+   "quest": "03 通往上海的路",
+   "place": "",
+   "before": "1 通往上海的路 鄭長老接任務",
+   "text": "通往上海的路\n等級155以上\n平靜下來吧。\n粗暴的牛0/50\n狂暴的耕牛0/50\n暴走的鴨子0/40\n暴走的白0/25\n猛的0/30\n任務簡介\n補價！！\n無條件獲得\n經驗值\n189,380\n可透過氣息的根源！任務進行",
+   "image": "img/ocr/a7f493a6859e8d21a7c9f3bf9f68ed0f.webp",
    "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.x9f25kc26fao"
   },
   {
