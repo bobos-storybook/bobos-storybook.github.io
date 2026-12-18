@@ -2112,7 +2112,7 @@
 "title": "15 菲歐娜在哪？",
 "i": 11,
 "hash": "adb7e1262de7490c11c54f59221aec6b",
-"before": "6 找回的玉璽"
+"before": "6 找回的玉璽(此任務已移除)"
 },
 {
 "doc": "故事書任務攻略1~6本 by __zann.s",
@@ -2121,7 +2121,7 @@
 "title": "15 菲歐娜在哪？",
 "i": 12,
 "hash": "fb666a516b94c9bcb39f395fdb36460c",
-"before": "6 找回的玉璽"
+"before": "6 找回的玉璽(此任務已移除)"
 },
 {
 "doc": "故事書任務攻略1~6本 by __zann.s",
@@ -8718,7 +8718,7 @@
 "title": "01 鄭長老的召喚",
 "i": 0,
 "hash": "75d17bd24bb1c1e8f0e6cfdb9a99f518",
-"before": "01 鄭長老的召喚｜少林寺"
+"before": "(回報狂狼有BUG 呼喚我的名字2會卡住 請換角色來解)"
 },
 {
 "doc": "故事書任務攻略7~10本 by __zann.s",
@@ -9083,6 +9083,24 @@
 {
 "doc": "故事書任務攻略7~10本 by __zann.s",
 "docId": "1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw",
+"tab": "t.mgzraofwb1kk",
+"title": "02 妖怪珠介紹",
+"i": 4,
+"hash": "cd1151d00dc5aab9ee8f0dcc2a299ca6",
+"before": "13 為了妖怪研究 所有珠子打完後 回任務 經驗549840"
+},
+{
+"doc": "故事書任務攻略7~10本 by __zann.s",
+"docId": "1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw",
+"tab": "t.mgzraofwb1kk",
+"title": "02 妖怪珠介紹",
+"i": 5,
+"hash": "d68971aa5d2a191621099754b9a0b64d",
+"before": "13 為了妖怪研究 所有珠子打完後 回任務 經驗549840"
+},
+{
+"doc": "故事書任務攻略7~10本 by __zann.s",
+"docId": "1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw",
 "tab": "t.x9f25kc26fao",
 "title": "03 通往上海的路",
 "i": 0,
@@ -9096,7 +9114,7 @@
 "title": "03 通往上海的路",
 "i": 1,
 "hash": "738597c6da000f64ba3354952aa7a717",
-"before": "1 通往上海的路 鄭長老接任務"
+"before": "兇猛的雞 x30(住宅區)"
 },
 {
 "doc": "故事書任務攻略7~10本 by __zann.s",
@@ -9105,7 +9123,25 @@
 "title": "03 通往上海的路",
 "i": 2,
 "hash": "a7f493a6859e8d21a7c9f3bf9f68ed0f",
-"before": "1 通往上海的路 鄭長老接任務"
+"before": "兇猛的雞 x30(住宅區)"
+},
+{
+"doc": "故事書任務攻略7~10本 by __zann.s",
+"docId": "1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw",
+"tab": "t.x9f25kc26fao",
+"title": "03 通往上海的路",
+"i": 3,
+"hash": "baf783ad760aae590f8ba039cf3156af",
+"before": "兇猛的雞 x30(住宅區)"
+},
+{
+"doc": "故事書任務攻略7~10本 by __zann.s",
+"docId": "1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw",
+"tab": "t.x9f25kc26fao",
+"title": "03 通往上海的路",
+"i": 4,
+"hash": "cdbb45f4d4d6a81a98c74d099bcf8562",
+"before": "2 氣息的根源 巨型蜈蚣 x1(上海近郊 通往嵩山之路)"
 },
 {
 "doc": "故事書任務攻略7~10本 by __zann.s",
@@ -9114,7 +9150,52 @@
 "title": "04 站住!例行盤查!",
 "i": 0,
 "hash": "842f063ad2f7b77a52c5739c1361e34b",
-"before": "04 站住!例行盤查!｜豫園"
+"before": "記得先去雜貨商人買豫園回家卷軸"
+},
+{
+"doc": "故事書任務攻略7~10本 by __zann.s",
+"docId": "1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw",
+"tab": "t.ycfhxp7x1s8h",
+"title": "04 站住!例行盤查!",
+"i": 1,
+"hash": "bfa7de6da60c53b993fed56603e9d8d7",
+"before": "1 站住!例行盤查! 走到豫園跟陳龍接任務回任務"
+},
+{
+"doc": "故事書任務攻略7~10本 by __zann.s",
+"docId": "1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw",
+"tab": "t.ycfhxp7x1s8h",
+"title": "04 站住!例行盤查!",
+"i": 2,
+"hash": "ca2bb68050e019f53dd655fe3020f033",
+"before": "2 簡單的考驗1 找黃霑拿小豆粥和大蒜"
+},
+{
+"doc": "故事書任務攻略7~10本 by __zann.s",
+"docId": "1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw",
+"tab": "t.ycfhxp7x1s8h",
+"title": "04 站住!例行盤查!",
+"i": 3,
+"hash": "f9c4ad5a6f15fe5019bef23c68f57c08",
+"before": "3 簡單的考驗2 回去給陳龍"
+},
+{
+"doc": "故事書任務攻略7~10本 by __zann.s",
+"docId": "1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw",
+"tab": "t.ycfhxp7x1s8h",
+"title": "04 站住!例行盤查!",
+"i": 4,
+"hash": "7c46876dee8f31ee2854e8714ee4bb74",
+"before": "4 歡迎來到上海!"
+},
+{
+"doc": "故事書任務攻略7~10本 by __zann.s",
+"docId": "1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw",
+"tab": "t.ycfhxp7x1s8h",
+"title": "04 站住!例行盤查!",
+"i": 5,
+"hash": "210f4f08723835eae0141500301070d6",
+"before": "4 歡迎來到上海!"
 },
 {
 "doc": "故事書任務攻略7~10本 by __zann.s",
@@ -9128,11 +9209,110 @@
 {
 "doc": "故事書任務攻略7~10本 by __zann.s",
 "docId": "1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw",
+"tab": "t.qgrsov2znyrd",
+"title": "05 尋找托莫",
+"i": 1,
+"hash": "a69d8be928b7f4192cd043565ed84f02",
+"before": ">前置 嵩山村 鄭長老 03 通往上海的路+04 站住!例行盤查!"
+},
+{
+"doc": "故事書任務攻略7~10本 by __zann.s",
+"docId": "1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw",
+"tab": "t.qgrsov2znyrd",
+"title": "05 尋找托莫",
+"i": 2,
+"hash": "bb46df271852faac82e0ee474df782b5",
+"before": ">前置 嵩山村 鄭長老 03 通往上海的路+04 站住!例行盤查!"
+},
+{
+"doc": "故事書任務攻略7~10本 by __zann.s",
+"docId": "1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw",
+"tab": "t.qgrsov2znyrd",
+"title": "05 尋找托莫",
+"i": 3,
+"hash": "0b0dfec6892b1909e1a3f792ccb43c4e",
+"before": ">前置 嵩山村 鄭長老 03 通往上海的路+04 站住!例行盤查!"
+},
+{
+"doc": "故事書任務攻略7~10本 by __zann.s",
+"docId": "1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw",
+"tab": "t.qgrsov2znyrd",
+"title": "05 尋找托莫",
+"i": 4,
+"hash": "5e499412fa3560c16752115cccef8fb5",
+"before": "2 托莫遺失的背包"
+},
+{
+"doc": "故事書任務攻略7~10本 by __zann.s",
+"docId": "1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw",
+"tab": "t.qgrsov2znyrd",
+"title": "05 尋找托莫",
+"i": 5,
+"hash": "6bfd5ba18b2ca59d7d42ba4acf683a75",
+"before": "3 說服托莫"
+},
+{
+"doc": "故事書任務攻略7~10本 by __zann.s",
+"docId": "1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw",
+"tab": "t.qgrsov2znyrd",
+"title": "05 尋找托莫",
+"i": 6,
+"hash": "4c420c282f45b397923eadfc08634fde",
+"before": "4 愛的禮物"
+},
+{
+"doc": "故事書任務攻略7~10本 by __zann.s",
+"docId": "1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw",
+"tab": "t.qgrsov2znyrd",
+"title": "05 尋找托莫",
+"i": 7,
+"hash": "119ad30064702d3caf00f79ba6ba5d78",
+"before": "5 再見,托莫!"
+},
+{
+"doc": "故事書任務攻略7~10本 by __zann.s",
+"docId": "1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw",
+"tab": "t.qgrsov2znyrd",
+"title": "05 尋找托莫",
+"i": 8,
+"hash": "e3d64999b34e14deedf246f4722201c2",
+"before": "6 托莫回來了"
+},
+{
+"doc": "故事書任務攻略7~10本 by __zann.s",
+"docId": "1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw",
 "tab": "t.bskkou40fmyp",
 "title": "06 輪胎爆胎了!",
 "i": 0,
 "hash": "24acfa1b3a65ee09085f9e415637d1f0",
-"before": "06 輪胎爆胎了!｜豫園"
+"before": "(前置04 站住!例行盤查!)"
+},
+{
+"doc": "故事書任務攻略7~10本 by __zann.s",
+"docId": "1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw",
+"tab": "t.bskkou40fmyp",
+"title": "06 輪胎爆胎了!",
+"i": 1,
+"hash": "258ea9112a7bbfb0e821be23b4e0e71a",
+"before": "1 輪胎爆胎了! 自行車輪 x50"
+},
+{
+"doc": "故事書任務攻略7~10本 by __zann.s",
+"docId": "1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw",
+"tab": "t.bskkou40fmyp",
+"title": "06 輪胎爆胎了!",
+"i": 2,
+"hash": "15c6eda87ef961cb7e8881606cbf0613",
+"before": "2 南京路大掃除 鬧鬼的自行車、招牌、紅綠燈 x100隻"
+},
+{
+"doc": "故事書任務攻略7~10本 by __zann.s",
+"docId": "1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw",
+"tab": "t.bskkou40fmyp",
+"title": "06 輪胎爆胎了!",
+"i": 3,
+"hash": "c3580b17aa7f41f26f123c88bdc37d8f",
+"before": "3 掃蕩殭屍 殭屍、血殭屍、毒殭屍各100隻"
 },
 {
 "doc": "故事書任務攻略7~10本 by __zann.s",
@@ -9146,11 +9326,128 @@
 {
 "doc": "故事書任務攻略7~10本 by __zann.s",
 "docId": "1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw",
+"tab": "t.t14zmemq80eg",
+"title": "07 飢餓的居民們",
+"i": 1,
+"hash": "9ffb20eb4463b3008656a382fc1639fb",
+"before": "1 飢餓的居民們 鴨蛋 x50"
+},
+{
+"doc": "故事書任務攻略7~10本 by __zann.s",
+"docId": "1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw",
+"tab": "t.t14zmemq80eg",
+"title": "07 飢餓的居民們",
+"i": 2,
+"hash": "f5ed1b5d4d7923d4c0a3dc3406b57b19",
+"before": "2 為居民準備的特別料理 羊肉 x50"
+},
+{
+"doc": "故事書任務攻略7~10本 by __zann.s",
+"docId": "1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw",
+"tab": "t.t14zmemq80eg",
+"title": "07 飢餓的居民們",
+"i": 3,
+"hash": "789de021a25780d396f6fe1797182743",
+"before": "3 廢棄的農場 找陳道明"
+},
+{
+"doc": "故事書任務攻略7~10本 by __zann.s",
+"docId": "1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw",
+"tab": "t.t14zmemq80eg",
+"title": "07 飢餓的居民們",
+"i": 4,
+"hash": "a82b1997df48b0cbe58955c8eef48edc",
+"before": "3 廢棄的農場 找陳道明"
+},
+{
+"doc": "故事書任務攻略7~10本 by __zann.s",
+"docId": "1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw",
+"tab": "t.t14zmemq80eg",
+"title": "07 飢餓的居民們",
+"i": 5,
+"hash": "372c4db9b8dc664ddb30ef72d3509fb7",
+"before": "4 新鮮的山羊奶 山羊奶 x1"
+},
+{
+"doc": "故事書任務攻略7~10本 by __zann.s",
+"docId": "1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw",
+"tab": "t.t14zmemq80eg",
+"title": "07 飢餓的居民們",
+"i": 6,
+"hash": "b745534e05708987033585f011600c47",
+"before": "4 新鮮的山羊奶 山羊奶 x1"
+},
+{
+"doc": "故事書任務攻略7~10本 by __zann.s",
+"docId": "1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw",
+"tab": "t.t14zmemq80eg",
+"title": "07 飢餓的居民們",
+"i": 7,
+"hash": "8051ead605b7f5d1cefe2e5305494823",
+"before": "5 蜈蚣?哇啊! 巨型蜈蚣 x1"
+},
+{
+"doc": "故事書任務攻略7~10本 by __zann.s",
+"docId": "1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw",
+"tab": "t.t14zmemq80eg",
+"title": "07 飢餓的居民們",
+"i": 8,
+"hash": "e7b190ec53a29c43069813391b9a1a83",
+"before": "6 給黃霑的話"
+},
+{
+"doc": "故事書任務攻略7~10本 by __zann.s",
+"docId": "1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw",
 "tab": "t.hpfc2albu5ee",
 "title": "08 道士",
 "i": 0,
 "hash": "9ebfe308c959860fcbe2b41c498565ed",
-"before": "08 道士｜豫園"
+"before": "(前置04 站住!例行盤查!)"
+},
+{
+"doc": "故事書任務攻略7~10本 by __zann.s",
+"docId": "1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw",
+"tab": "t.hpfc2albu5ee",
+"title": "08 道士",
+"i": 1,
+"hash": "aebca5f1a6fe6dec8fcf5bae19e94351",
+"before": "1 道士"
+},
+{
+"doc": "故事書任務攻略7~10本 by __zann.s",
+"docId": "1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw",
+"tab": "t.hpfc2albu5ee",
+"title": "08 道士",
+"i": 2,
+"hash": "957ab237d50b1082b8760e17ca8f318f",
+"before": "2 殭屍對小豆粥1 紅豆 x10、糯米 x10"
+},
+{
+"doc": "故事書任務攻略7~10本 by __zann.s",
+"docId": "1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw",
+"tab": "t.hpfc2albu5ee",
+"title": "08 道士",
+"i": 3,
+"hash": "0cf357bee676f39487d07cb1f3a73552",
+"before": "2 殭屍對小豆粥1 紅豆 x10、糯米 x10"
+},
+{
+"doc": "故事書任務攻略7~10本 by __zann.s",
+"docId": "1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw",
+"tab": "t.hpfc2albu5ee",
+"title": "08 道士",
+"i": 4,
+"hash": "2261178c9bdab3d26e1ac779e11d4caa",
+"before": "3 殭屍對小豆粥2 紅豆 x10、糯米 x50"
+},
+{
+"doc": "故事書任務攻略7~10本 by __zann.s",
+"docId": "1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw",
+"tab": "t.hpfc2albu5ee",
+"title": "08 道士",
+"i": 5,
+"hash": "9c5eedc43b9d74eb180f3a1ffe20e140",
+"before": "4 殭屍對小豆粥3"
 },
 {
 "doc": "故事書任務攻略7~10本 by __zann.s",
@@ -9164,11 +9461,155 @@
 {
 "doc": "故事書任務攻略7~10本 by __zann.s",
 "docId": "1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw",
+"tab": "t.wqdxheq8ax03",
+"title": "09 被困住了!",
+"i": 1,
+"hash": "807d747033cbed86630d3121d26640ed",
+"before": "1 被困住了! 購物殭屍 x100隻"
+},
+{
+"doc": "故事書任務攻略7~10本 by __zann.s",
+"docId": "1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw",
+"tab": "t.wqdxheq8ax03",
+"title": "09 被困住了!",
+"i": 2,
+"hash": "fd7bf86a8f3a7b7a299e151b4f2e8cc4",
+"before": "2 救命恩人 豫園回程卷軸 x1"
+},
+{
+"doc": "故事書任務攻略7~10本 by __zann.s",
+"docId": "1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw",
+"tab": "t.wqdxheq8ax03",
+"title": "09 被困住了!",
+"i": 3,
+"hash": "4527ca726173823b7871619537213dd1",
+"before": "3 救命恩人2"
+},
+{
+"doc": "故事書任務攻略7~10本 by __zann.s",
+"docId": "1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw",
+"tab": "t.wqdxheq8ax03",
+"title": "09 被困住了!",
+"i": 4,
+"hash": "ff7dc11c8b73cab5bd04d4dee7f76b1d",
+"before": "4 怪事的開端 雞、羊、牛細胞樣本各1"
+},
+{
+"doc": "故事書任務攻略7~10本 by __zann.s",
+"docId": "1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw",
+"tab": "t.wqdxheq8ax03",
+"title": "09 被困住了!",
+"i": 5,
+"hash": "33032ad020e6546f93dfeb96d5d491af",
+"before": "5 樣本分析"
+},
+{
+"doc": "故事書任務攻略7~10本 by __zann.s",
+"docId": "1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw",
+"tab": "t.wqdxheq8ax03",
+"title": "09 被困住了!",
+"i": 6,
+"hash": "9cfd2ffd707caf7937aff20c152db7c8",
+"before": "6 樣本分析2 給張偉"
+},
+{
+"doc": "故事書任務攻略7~10本 by __zann.s",
+"docId": "1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw",
+"tab": "t.wqdxheq8ax03",
+"title": "09 被困住了!",
+"i": 7,
+"hash": "fc82b7933de6f9f8a95474bf92e371cc",
+"before": "7 鬼魂的真面目"
+},
+{
+"doc": "故事書任務攻略7~10本 by __zann.s",
+"docId": "1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw",
+"tab": "t.wqdxheq8ax03",
+"title": "09 被困住了!",
+"i": 8,
+"hash": "ea56539a0913f3c99918369c4ef7ca0b",
+"before": "8 變成殭屍"
+},
+{
+"doc": "故事書任務攻略7~10本 by __zann.s",
+"docId": "1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw",
+"tab": "t.wqdxheq8ax03",
+"title": "09 被困住了!",
+"i": 9,
+"hash": "e42a172672bcb7d9c6bfa05d04b6e441",
+"before": "9 捕獲殭屍 殭屍巢穴1捕獲的殭屍 x1"
+},
+{
+"doc": "故事書任務攻略7~10本 by __zann.s",
+"docId": "1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw",
+"tab": "t.wqdxheq8ax03",
+"title": "09 被困住了!",
+"i": 10,
+"hash": "e19fc6986f8b2f6cbe28c4a1c77f61d8",
+"before": "10 勇敢的採訪"
+},
+{
+"doc": "故事書任務攻略7~10本 by __zann.s",
+"docId": "1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw",
 "tab": "t.9aligbvldu6a",
 "title": "10 南京路治安維護計畫",
 "i": 0,
 "hash": "02b5e38a9295b72b558c519c9bc8793a",
 "before": "1 南京路治安維護計畫"
+},
+{
+"doc": "故事書任務攻略7~10本 by __zann.s",
+"docId": "1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw",
+"tab": "t.9aligbvldu6a",
+"title": "10 南京路治安維護計畫",
+"i": 1,
+"hash": "2d145c8285a1a566dc26c26bea421919",
+"before": "鬧鬼的自行車、招牌、紅綠燈各50隻"
+},
+{
+"doc": "故事書任務攻略7~10本 by __zann.s",
+"docId": "1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw",
+"tab": "t.9aligbvldu6a",
+"title": "10 南京路治安維護計畫",
+"i": 2,
+"hash": "e576e55f05990d8a6b2a415ea848c199",
+"before": "2 上海郊外治安維護計畫"
+},
+{
+"doc": "故事書任務攻略7~10本 by __zann.s",
+"docId": "1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw",
+"tab": "t.9aligbvldu6a",
+"title": "10 南京路治安維護計畫",
+"i": 3,
+"hash": "95ec1020de1d6de43a0f8685b2d33d41",
+"before": "3 南京路殭屍掃蕩計畫 購物、旅客殭屍 各100隻"
+},
+{
+"doc": "故事書任務攻略7~10本 by __zann.s",
+"docId": "1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw",
+"tab": "t.9aligbvldu6a",
+"title": "10 南京路治安維護計畫",
+"i": 4,
+"hash": "a9c9ffa335be6e3cf2b51f60149c9654",
+"before": "4 上海巡邏"
+},
+{
+"doc": "故事書任務攻略7~10本 by __zann.s",
+"docId": "1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw",
+"tab": "t.9aligbvldu6a",
+"title": "10 南京路治安維護計畫",
+"i": 5,
+"hash": "6b12eb61bdd410942f9aff070f6a0b93",
+"before": "5 豫園失物招領1 名牌錢包 x1"
+},
+{
+"doc": "故事書任務攻略7~10本 by __zann.s",
+"docId": "1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw",
+"tab": "t.9aligbvldu6a",
+"title": "10 南京路治安維護計畫",
+"i": 6,
+"hash": "5b7fb46ad1323e84229e2e2d835266b4",
+"before": "6 豫園失物招領2 名牌皮包 x1[旅客殭屍]"
 },
 {
 "doc": "故事書任務攻略7~10本 by __zann.s",
@@ -9182,11 +9623,92 @@
 {
 "doc": "故事書任務攻略7~10本 by __zann.s",
 "docId": "1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw",
+"tab": "t.z5ftm1xth3se",
+"title": "11 預園糧食籌措1",
+"i": 1,
+"hash": "19280f41e2c8ff7d173f6f10b3bcb87e",
+"before": "1 豫園糧食籌措1 鴨蛋 x50"
+},
+{
+"doc": "故事書任務攻略7~10本 by __zann.s",
+"docId": "1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw",
+"tab": "t.z5ftm1xth3se",
+"title": "11 預園糧食籌措1",
+"i": 2,
+"hash": "e3eba68eba4aff5127a3257912262c29",
+"before": "2 豫園糧食籌措2 雞肉 x30、糯米 x10"
+},
+{
+"doc": "故事書任務攻略7~10本 by __zann.s",
+"docId": "1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw",
+"tab": "t.z5ftm1xth3se",
+"title": "11 預園糧食籌措1",
+"i": 3,
+"hash": "0cf357bee676f39487d07cb1f3a73552",
+"before": "2 豫園糧食籌措2 雞肉 x30、糯米 x10"
+},
+{
+"doc": "故事書任務攻略7~10本 by __zann.s",
+"docId": "1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw",
+"tab": "t.z5ftm1xth3se",
+"title": "11 預園糧食籌措1",
+"i": 4,
+"hash": "77c76a36dbd845aa10cfc5ef8ec6cfa0",
+"before": "3 特別料理食材 羊肉 x50"
+},
+{
+"doc": "故事書任務攻略7~10本 by __zann.s",
+"docId": "1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw",
+"tab": "t.z5ftm1xth3se",
+"title": "11 預園糧食籌措1",
+"i": 5,
+"hash": "bfe02c6e8365d5659b332204d84f4144",
+"before": "4 豫園糧食籌備 鴨蛋 x3、羊肉 x30"
+},
+{
+"doc": "故事書任務攻略7~10本 by __zann.s",
+"docId": "1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw",
 "tab": "t.v9gl25z0aaq4",
 "title": "12 郊外牧場整頓",
 "i": 0,
 "hash": "3b32919c3dcfa84e741db8951a4e5e72",
 "before": "12 郊外牧場整頓｜豫園"
+},
+{
+"doc": "故事書任務攻略7~10本 by __zann.s",
+"docId": "1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw",
+"tab": "t.v9gl25z0aaq4",
+"title": "12 郊外牧場整頓",
+"i": 1,
+"hash": "372c4db9b8dc664ddb30ef72d3509fb7",
+"before": "1 郊外牧場整頓"
+},
+{
+"doc": "故事書任務攻略7~10本 by __zann.s",
+"docId": "1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw",
+"tab": "t.v9gl25z0aaq4",
+"title": "12 郊外牧場整頓",
+"i": 2,
+"hash": "79436610eb522045ac9f6f6cbbcb9eda",
+"before": "1 郊外牧場整頓"
+},
+{
+"doc": "故事書任務攻略7~10本 by __zann.s",
+"docId": "1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw",
+"tab": "t.v9gl25z0aaq4",
+"title": "12 郊外牧場整頓",
+"i": 3,
+"hash": "d10dbbfbf1686f754df44c3f2e323e9e",
+"before": "2 回收廢品"
+},
+{
+"doc": "故事書任務攻略7~10本 by __zann.s",
+"docId": "1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw",
+"tab": "t.v9gl25z0aaq4",
+"title": "12 郊外牧場整頓",
+"i": 4,
+"hash": "837b901043b7dd709e9be8e27f3b4e92",
+"before": "3 巨型蜈蚣"
 },
 {
 "doc": "故事書任務攻略7~10本 by __zann.s",
@@ -9200,6 +9722,33 @@
 {
 "doc": "故事書任務攻略7~10本 by __zann.s",
 "docId": "1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw",
+"tab": "t.vc4nj8bwvtbp",
+"title": "13 美味的山羊奶",
+"i": 1,
+"hash": "58d947ae515598f2ec98808b9d795dcc",
+"before": "1 美味的山羊奶 山羊奶 x50"
+},
+{
+"doc": "故事書任務攻略7~10本 by __zann.s",
+"docId": "1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw",
+"tab": "t.vc4nj8bwvtbp",
+"title": "13 美味的山羊奶",
+"i": 2,
+"hash": "d51a0d5fefaad4339f2938d9d2307943",
+"before": "購物袋 x100"
+},
+{
+"doc": "故事書任務攻略7~10本 by __zann.s",
+"docId": "1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw",
+"tab": "t.vc4nj8bwvtbp",
+"title": "13 美味的山羊奶",
+"i": 3,
+"hash": "9319fe5f830230fba4d63d744424d465",
+"before": "3 超酷的太陽眼鏡 破掉的太陽眼鏡 x100"
+},
+{
+"doc": "故事書任務攻略7~10本 by __zann.s",
+"docId": "1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw",
 "tab": "t.3ze5eywn89ax",
 "title": "14 田地收割",
 "i": 0,
@@ -9209,11 +9758,83 @@
 {
 "doc": "故事書任務攻略7~10本 by __zann.s",
 "docId": "1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw",
+"tab": "t.3ze5eywn89ax",
+"title": "14 田地收割",
+"i": 1,
+"hash": "372c4db9b8dc664ddb30ef72d3509fb7",
+"before": "1 田地收割 糯米 x20、紅豆 x20"
+},
+{
+"doc": "故事書任務攻略7~10本 by __zann.s",
+"docId": "1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw",
+"tab": "t.3ze5eywn89ax",
+"title": "14 田地收割",
+"i": 2,
+"hash": "ad46d3a47f86a2303ac5cde3718fb6bf",
+"before": "1 田地收割 糯米 x20、紅豆 x20"
+},
+{
+"doc": "故事書任務攻略7~10本 by __zann.s",
+"docId": "1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw",
+"tab": "t.3ze5eywn89ax",
+"title": "14 田地收割",
+"i": 3,
+"hash": "0cf357bee676f39487d07cb1f3a73552",
+"before": "1 田地收割 糯米 x20、紅豆 x20"
+},
+{
+"doc": "故事書任務攻略7~10本 by __zann.s",
+"docId": "1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw",
+"tab": "t.3ze5eywn89ax",
+"title": "14 田地收割",
+"i": 4,
+"hash": "7e15e7a011752963d95456120961777b",
+"before": "2 新鮮的牛奶 新鮮的牛奶 x60"
+},
+{
+"doc": "故事書任務攻略7~10本 by __zann.s",
+"docId": "1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw",
 "tab": "t.15k08zuv9wbq",
 "title": "15 損壞的破舊招牌",
 "i": 0,
 "hash": "d66e3d2003a5de0f8b5bbd246939e04c",
-"before": "15 損壞的破舊招牌｜豫園"
+"before": "(前置任務 09被困住了!)"
+},
+{
+"doc": "故事書任務攻略7~10本 by __zann.s",
+"docId": "1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw",
+"tab": "t.15k08zuv9wbq",
+"title": "15 損壞的破舊招牌",
+"i": 1,
+"hash": "1b8f660b4070a30e7f29402cfd37c424",
+"before": "1 損壞的破舊招牌 破舊招牌 x50"
+},
+{
+"doc": "故事書任務攻略7~10本 by __zann.s",
+"docId": "1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw",
+"tab": "t.15k08zuv9wbq",
+"title": "15 損壞的破舊招牌",
+"i": 2,
+"hash": "52e6c6dbe71482470bac9aaf46a8a864",
+"before": "1 損壞的破舊招牌 破舊招牌 x50"
+},
+{
+"doc": "故事書任務攻略7~10本 by __zann.s",
+"docId": "1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw",
+"tab": "t.15k08zuv9wbq",
+"title": "15 損壞的破舊招牌",
+"i": 3,
+"hash": "b3982f21ba56974f11fd9a05897f95df",
+"before": "2 洩了氣的腳踏車輪 自行車輪 x50"
+},
+{
+"doc": "故事書任務攻略7~10本 by __zann.s",
+"docId": "1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw",
+"tab": "t.15k08zuv9wbq",
+"title": "15 損壞的破舊招牌",
+"i": 4,
+"hash": "e1540478c70d2075ffe74b176ec00fd5",
+"before": "3 閃爍的LED燈泡 LED燈泡x50"
 },
 {
 "doc": "故事書任務攻略7~10本 by __zann.s",
@@ -9232,5 +9853,194 @@
 "i": 0,
 "hash": "e8841c3064d3d94be45396910096d765",
 "before": "17 殭屍符咒回收｜豫園"
+},
+{
+"doc": "故事書任務攻略7~10本 by __zann.s",
+"docId": "1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw",
+"tab": "t.b9kryqvudacc",
+"title": "週任務 委託公告欄",
+"i": 0,
+"hash": "58875ba9f8157ebc303689c0c1e4fa01",
+"before": ""
+},
+{
+"doc": "故事書任務攻略7~10本 by __zann.s",
+"docId": "1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw",
+"tab": "t.b9kryqvudacc",
+"title": "週任務 委託公告欄",
+"i": 1,
+"hash": "811fb16fc6b69a022ccf510d032eedb6",
+"before": "1 恢復南京路秩序"
+},
+{
+"doc": "故事書任務攻略7~10本 by __zann.s",
+"docId": "1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw",
+"tab": "t.b9kryqvudacc",
+"title": "週任務 委託公告欄",
+"i": 2,
+"hash": "858ee61df6a11e5bb8d3d60af103ad19",
+"before": "1 恢復南京路秩序"
+},
+{
+"doc": "故事書任務攻略7~10本 by __zann.s",
+"docId": "1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw",
+"tab": "t.b9kryqvudacc",
+"title": "週任務 委託公告欄",
+"i": 3,
+"hash": "8a8284241e1b47c4cbca285929125351",
+"before": "1 恢復南京路秩序"
+},
+{
+"doc": "故事書任務攻略7~10本 by __zann.s",
+"docId": "1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw",
+"tab": "t.b9kryqvudacc",
+"title": "週任務 委託公告欄",
+"i": 4,
+"hash": "a54b11ba1b90bddb098750ea9dc00e32",
+"before": "1 恢復南京路秩序"
+},
+{
+"doc": "故事書任務攻略7~10本 by __zann.s",
+"docId": "1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw",
+"tab": "t.b9kryqvudacc",
+"title": "週任務 委託公告欄",
+"i": 5,
+"hash": "05d5412d53d4b3d99a917394dc495a96",
+"before": "1 恢復南京路秩序"
+},
+{
+"doc": "故事書任務攻略7~10本 by __zann.s",
+"docId": "1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw",
+"tab": "t.b9kryqvudacc",
+"title": "週任務 委託公告欄",
+"i": 6,
+"hash": "b91ca7efb7a90d64dc6ffa9d95c2b9b9",
+"before": "1 恢復南京路秩序"
+},
+{
+"doc": "故事書任務攻略7~10本 by __zann.s",
+"docId": "1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw",
+"tab": "t.b9kryqvudacc",
+"title": "週任務 委託公告欄",
+"i": 7,
+"hash": "e6f6e95b6ce72b4a06a37cba88ed5a66",
+"before": "1 恢復南京路秩序"
+},
+{
+"doc": "故事書任務攻略7~10本 by __zann.s",
+"docId": "1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw",
+"tab": "t.b9kryqvudacc",
+"title": "週任務 委託公告欄",
+"i": 8,
+"hash": "d5149175f197bf1aa72dcd0b36bb58d3",
+"before": "2 上海郊外大掃除"
+},
+{
+"doc": "故事書任務攻略7~10本 by __zann.s",
+"docId": "1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw",
+"tab": "t.b9kryqvudacc",
+"title": "週任務 委託公告欄",
+"i": 9,
+"hash": "badeb44950a59e122bdaebc126f596a7",
+"before": "2 上海郊外大掃除"
+},
+{
+"doc": "故事書任務攻略7~10本 by __zann.s",
+"docId": "1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw",
+"tab": "t.b9kryqvudacc",
+"title": "週任務 委託公告欄",
+"i": 10,
+"hash": "05be49e641fabe7350caeaebc9934fa7",
+"before": "2 上海郊外大掃除"
+},
+{
+"doc": "故事書任務攻略7~10本 by __zann.s",
+"docId": "1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw",
+"tab": "t.b9kryqvudacc",
+"title": "週任務 委託公告欄",
+"i": 11,
+"hash": "2540211d339c8cf945706308d8769308",
+"before": "2 上海郊外大掃除"
+},
+{
+"doc": "故事書任務攻略7~10本 by __zann.s",
+"docId": "1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw",
+"tab": "t.b9kryqvudacc",
+"title": "週任務 委託公告欄",
+"i": 12,
+"hash": "9fb8996298196ac9bdcaf530b57e0376",
+"before": "2 上海郊外大掃除"
+},
+{
+"doc": "故事書任務攻略7~10本 by __zann.s",
+"docId": "1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw",
+"tab": "t.2ea104g5mqld",
+"title": "古董交易(?)",
+"i": 0,
+"hash": "8a96449189d458b2db16767a69262222",
+"before": ""
+},
+{
+"doc": "故事書任務攻略7~10本 by __zann.s",
+"docId": "1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw",
+"tab": "t.2ea104g5mqld",
+"title": "古董交易(?)",
+"i": 1,
+"hash": "b40311194ebdeeefbbf2fd7e2c7ad0fe",
+"before": ""
+},
+{
+"doc": "故事書任務攻略7~10本 by __zann.s",
+"docId": "1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw",
+"tab": "t.2ea104g5mqld",
+"title": "古董交易(?)",
+"i": 2,
+"hash": "43088fda31d7a67ad01b0c4dc0894ff6",
+"before": ""
+},
+{
+"doc": "故事書任務攻略7~10本 by __zann.s",
+"docId": "1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw",
+"tab": "t.2ea104g5mqld",
+"title": "古董交易(?)",
+"i": 3,
+"hash": "f5be663db7fba75c7384f893264de486",
+"before": ""
+},
+{
+"doc": "故事書任務攻略7~10本 by __zann.s",
+"docId": "1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw",
+"tab": "t.vmnxrdjg4pab",
+"title": "非故事書任務",
+"i": 0,
+"hash": "9a22f6213f0e47d09043310cf1c22cc5",
+"before": ""
+},
+{
+"doc": "故事書任務攻略7~10本 by __zann.s",
+"docId": "1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw",
+"tab": "t.vmnxrdjg4pab",
+"title": "非故事書任務",
+"i": 1,
+"hash": "43f7cd1329af3fd88317e2a60fb7fa30",
+"before": ""
+},
+{
+"doc": "故事書任務攻略7~10本 by __zann.s",
+"docId": "1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw",
+"tab": "t.vmnxrdjg4pab",
+"title": "非故事書任務",
+"i": 2,
+"hash": "d5350e997af5db92996c06a297f70801",
+"before": ""
+},
+{
+"doc": "故事書任務攻略7~10本 by __zann.s",
+"docId": "1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw",
+"tab": "t.vmnxrdjg4pab",
+"title": "非故事書任務",
+"i": 3,
+"hash": "4eff42eeb70892575329b85a69d76bcc",
+"before": "外灘治安維護計畫 殭屍 x200隻"
 }
 ]
