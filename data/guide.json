@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T05:40:12.190Z",
+ "updated": "2026-12-18T07:16:05.322Z",
  "sources": [
   {
    "name": "故事書任務攻略1~6本 by __zann.s",
@@ -9233,6 +9233,15 @@
    "book": "第10本｜旅行者的手冊(下)",
    "quest": "01 鄭長老的召喚｜少林寺",
    "place": "",
+   "text": "01 鄭長老的召喚｜少林寺\n(回報狂狼有BUG 呼喚我的名字2會卡住 請換角色來解)",
+   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.g6xludb6b7mu"
+  },
+  {
+   "doc": "故事書任務攻略7~10本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
+   "book": "第10本｜旅行者的手冊(下)",
+   "quest": "01 鄭長老的召喚｜少林寺",
+   "place": "",
    "text": "1 鄭長老的召喚 燈泡接任務 嵩山村左邊",
    "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.g6xludb6b7mu"
   },
@@ -9485,7 +9494,7 @@
    "book": "第10本｜旅行者的手冊(下)",
    "quest": "02 妖怪珠介紹｜嵩山村",
    "place": "",
-   "text": "8 收集銀人妖怪珠(3~4樓) 經驗366560",
+   "text": "8 收集銀人妖怪珠(3~4樓) 經驗366560\n野外妖怪珠",
    "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.mgzraofwb1kk"
   },
   {
@@ -9494,7 +9503,7 @@
    "book": "第10本｜旅行者的手冊(下)",
    "quest": "02 妖怪珠介紹｜嵩山村",
    "place": "",
-   "text": "5 收集香爐怪妖怪珠(寺前廣場)",
+   "text": "5 收集香爐怪妖怪珠(寺前廣場)經驗366560",
    "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.mgzraofwb1kk"
   },
   {
@@ -9503,7 +9512,7 @@
    "book": "第10本｜旅行者的手冊(下)",
    "quest": "02 妖怪珠介紹｜嵩山村",
    "place": "",
-   "text": "2 收集白虎劍客妖怪珠(山路2/半山腰)",
+   "text": "2 收集白虎劍客妖怪珠(山路2/半山腰)經驗366560",
    "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.mgzraofwb1kk"
   },
   {
@@ -9512,7 +9521,7 @@
    "book": "第10本｜旅行者的手冊(下)",
    "quest": "02 妖怪珠介紹｜嵩山村",
    "place": "",
-   "text": "3 收集鷹劍客妖怪珠(山路2/半山腰)",
+   "text": "3 收集鷹劍客妖怪珠(山路2/半山腰)經驗366560",
    "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.mgzraofwb1kk"
   },
   {
@@ -9521,7 +9530,7 @@
    "book": "第10本｜旅行者的手冊(下)",
    "quest": "02 妖怪珠介紹｜嵩山村",
    "place": "",
-   "text": "4 收集男盗賊妖怪珠(山路1)",
+   "text": "4 收集男盗賊妖怪珠(山路1)經驗366560",
    "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.mgzraofwb1kk"
   },
   {
@@ -9530,7 +9539,7 @@
    "book": "第10本｜旅行者的手冊(下)",
    "quest": "02 妖怪珠介紹｜嵩山村",
    "place": "",
-   "text": "9 收集被詛咒的灰岩妖怪珠(石板路2)",
+   "text": "9 收集被詛咒的灰岩妖怪珠(石板路2)經驗366560",
    "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.mgzraofwb1kk"
   },
   {
@@ -9539,7 +9548,7 @@
    "book": "第10本｜旅行者的手冊(下)",
    "quest": "02 妖怪珠介紹｜嵩山村",
    "place": "",
-   "text": "13 為了妖怪研究",
+   "text": "13 為了妖怪研究 所有珠子打完後 回任務 經驗549840",
    "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.mgzraofwb1kk"
   },
   {
@@ -9602,7 +9611,7 @@
    "book": "第10本｜旅行者的手冊(下)",
    "quest": "05 尋找托莫｜豫園",
    "place": "",
-   "text": "1 尋找托莫",
+   "text": "1 尋找托莫 左邊燈泡接取任務>箝制嵩山村 鄭長老",
    "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.qgrsov2znyrd"
   },
   {
