@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T13:07:20.516Z",
+ "updated": "2026-12-18T13:56:16.020Z",
  "sources": [
   {
    "name": "故事書任務攻略1~6本 by __zann.s",
@@ -9683,7 +9683,7 @@
    "book": "第10本｜旅行者的手冊(下)",
    "quest": "05 尋找托莫｜豫園",
    "place": "",
-   "text": "6 托莫回來了",
+   "text": "6 托莫回來了 不用去神木村找他>前置解完他會回來",
    "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.qgrsov2znyrd"
   },
   {
@@ -9728,7 +9728,7 @@
    "book": "第10本｜旅行者的手冊(下)",
    "quest": "06 輪胎爆胎了!｜豫園",
    "place": "",
-   "text": "4 天魔殭屍掃蕩作戰",
+   "text": "4 天魔殭屍掃蕩作戰 天魔殭屍 x5",
    "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.bskkou40fmyp"
   },
   {
@@ -10248,9 +10248,18 @@
    "doc": "故事書任務攻略7~10本 by __zann.s",
    "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
    "book": "",
+   "quest": "週任務 委託公告欄",
+   "place": "",
+   "text": "3 擊退外灘殭屍",
+   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.b9kryqvudacc"
+  },
+  {
+   "doc": "故事書任務攻略7~10本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
+   "book": "",
    "quest": "非故事書任務",
    "place": "",
-   "text": "外灘治安維護計畫 殭屍 x200隻",
+   "text": "南京路巡邏\n購物中心殭屍掃蕩\n優質牛肉\n外灘治安維護計畫 殭屍 x200隻 經驗 1153293\n欲罷不能的美味 巨型蜈蚣腳 x1\n非凡設計師 天魔殭屍服裝、帽子碎片 各10個",
    "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.vmnxrdjg4pab"
   },
   {
