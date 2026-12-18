@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T13:56:16.020Z",
+ "updated": "2026-12-18T18:33:02.521Z",
  "sources": [
   {
    "name": "故事書任務攻略1~6本 by __zann.s",
@@ -9233,7 +9233,7 @@
    "book": "",
    "quest": "第10本｜旅行者的手冊(下)",
    "place": "",
-   "text": "上海地區任務總材料\n牛肉10(粗暴的牛)\n新鮮的牛奶60  (粗暴的、狂暴的耕牛)\n生鏽的梨杖100(狂暴的耕牛)\n羊肉130(狂暴的黑羊)\n山羊奶50+1(兇猛的山羊、狂暴的黑山羊)\n雞肉30(暴走的白雞、兇猛的雞)\n雞血50(兇猛的雞)\n鴨蛋130(暴走的鴨子)\n自行車輪100(鬧鬼的自行車)\n破舊招牌50(鬧鬼的招牌)\nLED燈50\n購物袋100\n破掉的太陽眼鏡100",
+   "text": "上海地區任務總材料\n牛肉10(粗暴的牛)\n新鮮的牛奶60  (粗暴的、狂暴的耕牛)\n生鏽的梨杖100(狂暴的耕牛)\n羊肉130(狂暴的黑羊)\n山羊奶50+1(兇猛的山羊、狂暴的黑山羊)\n雞肉30(暴走的白雞、兇猛的雞)\n雞血50(兇猛的雞)\n鴨蛋130(暴走的鴨子)\n自行車輪100(鬧鬼的自行車)\n破舊招牌50(鬧鬼的招牌)\nLED燈50(鬧鬼的紅綠燈)\n購物袋100(購物殭屍)\n破掉的太陽眼鏡100 (旅客殭屍)",
    "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.q130l0nirjxb"
   },
   {
@@ -9242,7 +9242,7 @@
    "book": "",
    "quest": "第10本｜旅行者的手冊(下)",
    "place": "",
-   "text": "殭屍符咒200\n殭屍毒液100\n糯米40  紅豆30",
+   "text": "殭屍符咒200 (殭屍)\n殭屍毒液100(毒殭屍)\n糯米40  紅豆30(農場普攻獲得)",
    "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.q130l0nirjxb"
   },
   {
@@ -9251,7 +9251,7 @@
    "book": "第10本｜旅行者的手冊(下)",
    "quest": "01 鄭長老的召喚｜少林寺",
    "place": "",
-   "text": "01 鄭長老的召喚｜少林寺\n(回報狂狼有BUG 呼喚我的名字2會卡住 請換角色來解)",
+   "text": "01 鄭長老的召喚｜少林寺\n(回報狂狼有BUG 呼喚我的名字2 會卡住 請換角色來解)",
    "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.g6xludb6b7mu"
   },
   {
@@ -10115,7 +10115,7 @@
    "book": "第10本｜旅行者的手冊(下)",
    "quest": "14 田地收割｜豫園",
    "place": "",
-   "text": "3 為了朋友(前置10-16-3外灘公共淨化計畫A)",
+   "text": "3 為了朋友(前置10-16-3外灘公共淨化計畫A)\n天魔殭屍符咒 x10 給 可疑的煉金術師 製作變身藥水",
    "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.3ze5eywn89ax"
   },
   {
@@ -10196,7 +10196,7 @@
    "book": "第10本｜旅行者的手冊(下)",
    "quest": "17 殭屍符咒回收｜豫園",
    "place": "",
-   "text": "1 殭屍符咒回收",
+   "text": "1 殭屍符咒回收 老舊的殭屍符咒 x50",
    "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.108km7gwsaiq"
   },
   {
@@ -10205,7 +10205,7 @@
    "book": "第10本｜旅行者的手冊(下)",
    "quest": "17 殭屍符咒回收｜豫園",
    "place": "",
-   "text": "2 破舊的殭屍符咒",
+   "text": "2 破舊的殭屍符咒 老舊的殭屍符咒 x100",
    "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.108km7gwsaiq"
   },
   {
@@ -10214,7 +10214,7 @@
    "book": "第10本｜旅行者的手冊(下)",
    "quest": "17 殭屍符咒回收｜豫園",
    "place": "",
-   "text": "3 藥用殭屍毒",
+   "text": "3 藥用殭屍毒 殭屍毒液 x100",
    "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.108km7gwsaiq"
   },
   {
@@ -10223,14 +10223,23 @@
    "book": "第10本｜旅行者的手冊(下)",
    "quest": "17 殭屍符咒回收｜豫園",
    "place": "",
-   "text": "4 天魔殭屍符咒",
+   "text": "4 天魔殭屍符咒 天魔殭屍符咒x5",
    "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.108km7gwsaiq"
   },
   {
    "doc": "故事書任務攻略7~10本 by __zann.s",
    "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
    "book": "",
-   "quest": "週任務 委託公告欄",
+   "quest": "豫園 週任務 委託公告欄",
+   "place": "",
+   "text": "委託公告欄 每週四刷新\n40個 可換 白衣卷軸5%\n260個 可換 瑪瑙蘋果",
+   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.b9kryqvudacc"
+  },
+  {
+   "doc": "故事書任務攻略7~10本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
+   "book": "",
+   "quest": "豫園 週任務 委託公告欄",
    "place": "",
    "text": "1 恢復南京路秩序",
    "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.b9kryqvudacc"
@@ -10239,7 +10248,7 @@
    "doc": "故事書任務攻略7~10本 by __zann.s",
    "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
    "book": "",
-   "quest": "週任務 委託公告欄",
+   "quest": "豫園 週任務 委託公告欄",
    "place": "",
    "text": "2 上海郊外大掃除",
    "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.b9kryqvudacc"
@@ -10248,7 +10257,7 @@
    "doc": "故事書任務攻略7~10本 by __zann.s",
    "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
    "book": "",
-   "quest": "週任務 委託公告欄",
+   "quest": "豫園 週任務 委託公告欄",
    "place": "",
    "text": "3 擊退外灘殭屍",
    "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.b9kryqvudacc"
@@ -10257,9 +10266,9 @@
    "doc": "故事書任務攻略7~10本 by __zann.s",
    "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
    "book": "",
-   "quest": "非故事書任務",
+   "quest": "非故事書豫園任務",
    "place": "",
-   "text": "南京路巡邏\n購物中心殭屍掃蕩\n優質牛肉\n外灘治安維護計畫 殭屍 x200隻 經驗 1153293\n欲罷不能的美味 巨型蜈蚣腳 x1\n非凡設計師 天魔殭屍服裝、帽子碎片 各10個",
+   "text": "南京路巡邏\n購物中心殭屍掃蕩\n優質牛肉\n外灘治安維護計畫 殭屍 x200隻 經驗 1153293\n欲罷不能的美味 巨型蜈蚣腳 x1\n非凡設計師 天魔殭屍服裝、帽子碎片 各10個\n外灘殭屍掃蕩",
    "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.vmnxrdjg4pab"
   },
   {
