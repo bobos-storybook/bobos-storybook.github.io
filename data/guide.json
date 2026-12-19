@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T09:28:40.045Z",
+ "updated": "2026-12-19T17:20:13.636Z",
  "sources": [
   {
    "name": "故事書任務攻略1~6本 by __zann.s",
@@ -5327,7 +5327,7 @@
    "book": "第 5 本｜時間塔裡的秘密",
    "quest": "5 作戰第1階段:回收蛋｜玩具城",
    "place": "",
-   "text": "4 束縛的枷鎖",
+   "text": "4 束縛的枷鎖 束縛枷鎖 x20",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.uw1dt5jvnogy"
   },
   {
@@ -5336,7 +5336,7 @@
    "book": "第 5 本｜時間塔裡的秘密",
    "quest": "5 作戰第1階段:回收蛋｜玩具城",
    "place": "",
-   "text": "5 自由的靈魂",
+   "text": "5 自由的靈魂 自由之靈 x80",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.uw1dt5jvnogy"
   },
   {
@@ -5345,7 +5345,7 @@
    "book": "第 5 本｜時間塔裡的秘密",
    "quest": "5 作戰第1階段:回收蛋｜玩具城",
    "place": "",
-   "text": "6 靈魂收集器",
+   "text": "6 靈魂收集器 靈魂蒐集器 x1(任務道具)，維京 x20隻",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.uw1dt5jvnogy"
   },
   {
@@ -16253,6 +16253,39 @@
    "before": "他會給你一顆蛋 點兩下蛋，發條蟲拉到蛋身上，吃30隻",
    "text": "咕咕鐘的蛋\nX\n請問要使用個發條霾？（最多30個）\n30\n取消",
    "image": "img/ocr/c966c75c06679edc6cad73f6dbca18ad.webp",
+   "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.uw1dt5jvnogy"
+  },
+  {
+   "doc": "故事書任務攻略1~6本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
+   "book": "",
+   "quest": "5 作戰第1階段:回收蛋",
+   "place": "",
+   "before": "4 束縛的枷鎖 束縛枷鎖 x20",
+   "text": "束的伽鎖\n等級112以上\n經過玩具城下方的時間通道時，可在附近見到幽靈\n人巴柏。他請求我將束住怨靈發條熊除長的伽鎖解\n除掉，收集回來。\n束伽鎖0/20",
+   "image": "img/ocr/724cd382ea2b96e9605b7b7e0f87bc10.webp",
+   "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.uw1dt5jvnogy"
+  },
+  {
+   "doc": "故事書任務攻略1~6本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
+   "book": "",
+   "quest": "5 作戰第1階段:回收蛋",
+   "place": "",
+   "before": "5 自由的靈魂 自由之靈 x80",
+   "text": "自由的靈魂\n等級95以上\n經逼玩具城下方的時間通道，可在附近見到幽靈獨人\n巴柏。他請求我幽魂發條熊除長得到自由，將其\n靈魂帶來。\n自由之靈0/80",
+   "image": "img/ocr/da487ad73fc7172b79fea6b6b15d3c39.webp",
+   "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.uw1dt5jvnogy"
+  },
+  {
+   "doc": "故事書任務攻略1~6本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
+   "book": "",
+   "quest": "5 作戰第1階段:回收蛋",
+   "place": "",
+   "before": "6 靈魂收集器 靈魂蒐集器 x1(任務道具)，維京 x20隻",
+   "text": "靈魂收集器\n等級115以上\n靈獨人巴柏一旦專心吃東西時，就會連自己的東西\n被別人拿走都不知道。所以，這次靈魂收集器遺失的\n時候根本也沒有發現。就我來幫助他找回靈魂收集\n器吧。\n靈魂集器0/1\n打倒京0/20",
+   "image": "img/ocr/4a21b1936c6a0bda929147e8c127df57.webp",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.uw1dt5jvnogy"
   },
   {
