@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T12:33:39.988Z",
+ "updated": "2026-12-20T19:35:34.798Z",
  "sources": [
   {
    "name": "故事書任務攻略1~6本 by __zann.s",
@@ -3140,7 +3140,7 @@
    "book": "第 3 本 ｜ 雲端上的城市",
    "quest": "04 阿爾馮斯小綠的香草I｜天空之城",
    "place": "",
-   "text": "2 阿爾馮斯小綠的香草II",
+   "text": "2 阿爾馮斯小綠的香草II\n薰衣草的花 x5",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.3ua89z1h8kd9"
   },
   {
@@ -3149,7 +3149,7 @@
    "book": "第 3 本 ｜ 雲端上的城市",
    "quest": "04 阿爾馮斯小綠的香草I｜天空之城",
    "place": "",
-   "text": "3 阿爾馮斯小綠的香草III",
+   "text": "3 阿爾馮斯小綠的香草III\r\r薄荷花精油 x1",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.3ua89z1h8kd9"
   },
   {
@@ -3158,7 +3158,7 @@
    "book": "第3本｜雲端上的城市",
    "quest": "05 管家艾瑪的變身I｜天空之城",
    "place": "",
-   "text": "1 管家艾瑪的變身I",
+   "text": "1 管家艾瑪的變身I\n幸運綠色特殊腰帶 x1",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.2i66zcegvrle"
   },
   {
@@ -3167,7 +3167,7 @@
    "book": "第3本｜雲端上的城市",
    "quest": "05 管家艾瑪的變身I｜天空之城",
    "place": "",
-   "text": "2 管家艾瑪的變身II",
+   "text": "2 管家艾瑪的變身II\n防禦戒指 II x1",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.2i66zcegvrle"
   },
   {
@@ -3176,7 +3176,7 @@
    "book": "第3本｜雲端上的城市",
    "quest": "05 管家艾瑪的變身I｜天空之城",
    "place": "",
-   "text": "3 管家艾瑪的變身III",
+   "text": "3 管家艾瑪的變身III\n梅花耳環 x1",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.2i66zcegvrle"
   },
   {
@@ -4245,9 +4245,9 @@
    "doc": "故事書任務攻略1~6本 by __zann.s",
    "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
    "book": "第4本｜無法送達的信 1 古代之書作者的後裔｜冰原雪域",
-   "quest": "1 古代之書作者的後裔",
+   "quest": "",
    "place": "",
-   "text": "2 下落不明的赫拉",
+   "text": "內容來源大部分參考自： https://forum.gamer.com.tw/Co.php?bsn=7650&sn=4015429\n請先具備好以下該物品：\n力量水晶×2、敏捷水晶×2、智慧水晶×2、幸運水晶×2\n星光精靈的碎片×100、月光精靈碎片×50、日光精靈碎片×30\n野狼之尾巴、白狼之尾巴各80個\n黑格里芬之尾x30\n星石×1\n回家卷軸 (務必攜帶!!)\n至少15張天空之層移動卷軸\n以下內容與對應",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.pyqiqd61hds0"
   },
   {
@@ -4256,7 +4256,7 @@
    "book": "第4本｜無法送達的信 1 古代之書作者的後裔｜冰原雪域",
    "quest": "1 古代之書作者的後裔",
    "place": "",
-   "text": "3 赫拉的行蹤呢？",
+   "text": "1 古代之書作者的後裔\n與亞凱斯特對話後，直接找管家艾瑪對話。",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.pyqiqd61hds0"
   },
   {
@@ -4265,7 +4265,7 @@
    "book": "第4本｜無法送達的信 1 古代之書作者的後裔｜冰原雪域",
    "quest": "1 古代之書作者的後裔",
    "place": "",
-   "text": "4 線索之一",
+   "text": "2 下落不明的赫拉\n管家艾瑪對話後，選取:「沒有跟赫拉比較親近的人嗎？」。對話結束後，到冰原雪域與杰德對話。",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.pyqiqd61hds0"
   },
   {
@@ -4274,7 +4274,7 @@
    "book": "第4本｜無法送達的信 1 古代之書作者的後裔｜冰原雪域",
    "quest": "1 古代之書作者的後裔",
    "place": "",
-   "text": "5 尋找老婆婆",
+   "text": "3 赫拉的行蹤呢？\n與杰德對話後，再到天空之城公園找「管家-艾瑪」對話。",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.pyqiqd61hds0"
   },
   {
@@ -4283,7 +4283,7 @@
    "book": "第4本｜無法送達的信 1 古代之書作者的後裔｜冰原雪域",
    "quest": "1 古代之書作者的後裔",
    "place": "",
-   "text": "6 史菲魯納的黑水晶",
+   "text": "4 線索之一\n與 管家-艾瑪 對話後，再回到冰原雪域與「杰德」對話。",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.pyqiqd61hds0"
   },
   {
@@ -4292,7 +4292,7 @@
    "book": "第4本｜無法送達的信 1 古代之書作者的後裔｜冰原雪域",
    "quest": "1 古代之書作者的後裔",
    "place": "",
-   "text": "7 碎裂的黑水晶",
+   "text": "5 尋找老婆婆\n與 杰德 對話後，\n接著至『雲彩公園Ⅳ』下方的\"老婆之屋\"，\r  與「史菲魯納」對話。",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.pyqiqd61hds0"
   },
   {
@@ -4301,7 +4301,7 @@
    "book": "第4本｜無法送達的信 1 古代之書作者的後裔｜冰原雪域",
    "quest": "1 古代之書作者的後裔",
    "place": "",
-   "text": "8 復原水晶的方法",
+   "text": "6 史菲魯納的黑水晶\n與 史菲魯納 對話後，再到冰雪峽谷最右方，\n搭計程車至\"結冰的平原2\"，在往下走到\"冰雪峽谷I\"\n並點「被雪覆蓋的岩石」兩下，即可獲得<破碎的黑水晶>",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.pyqiqd61hds0"
   },
   {
@@ -4310,7 +4310,25 @@
    "book": "第4本｜無法送達的信 1 古代之書作者的後裔｜冰原雪域",
    "quest": "1 古代之書作者的後裔",
    "place": "",
-   "text": "9 助手的提議",
+   "text": "7 碎裂的黑水晶\r    回到天空之城的『雲彩公園Ⅳ』下方的\"老婆之屋\"，\n將拿到的<破碎黑水晶>，拿給「史菲魯納」",
+   "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.pyqiqd61hds0"
+  },
+  {
+   "doc": "故事書任務攻略1~6本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
+   "book": "第4本｜無法送達的信 1 古代之書作者的後裔｜冰原雪域",
+   "quest": "1 古代之書作者的後裔",
+   "place": "",
+   "text": "8 復原水晶的方法\n與 史菲魯納 對話後，再跟史菲魯納旁邊的「助手」對話。\n並要求玩家至＂天空之城藥水店＂，\n跟「妖精-克莉爾」拿<妖精之粉>。",
+   "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.pyqiqd61hds0"
+  },
+  {
+   "doc": "故事書任務攻略1~6本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
+   "book": "第4本｜無法送達的信 1 古代之書作者的後裔｜冰原雪域",
+   "quest": "1 古代之書作者的後裔",
+   "place": "",
+   "text": "9 助手的提議\n與「妖精-克莉爾」後，選擇:「妖精之粉…」，\n之後會要求玩家蒐集：\n星光精靈的碎片×100、月光精靈碎片×50、日光精靈碎片×30",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.pyqiqd61hds0"
   },
   {
@@ -4337,7 +4355,7 @@
    "book": "第4本｜無法送達的信 1 古代之書作者的後裔｜冰原雪域",
    "quest": "1 古代之書作者的後裔",
    "place": "",
-   "text": "12 逐漸解開的真相",
+   "text": "12 逐漸解開的真相\r    蒐集完之後，將會拿到<妖精之粉>。\n把<妖精之粉>拿回『老婆之屋』\n並與「史菲魯納」對話。",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.pyqiqd61hds0"
   },
   {
@@ -4346,7 +4364,7 @@
    "book": "第4本｜無法送達的信 1 古代之書作者的後裔｜冰原雪域",
    "quest": "1 古代之書作者的後裔",
    "place": "",
-   "text": "13 終於找到的赫拉",
+   "text": "13 終於找到的赫拉\n接著與「助手」對話，取得<赫拉的墜飾>，\n並回到『冰原雪域』。\n14 隱藏的小墳墓\r    回到與 杰德 對話後，到『寒冰平原』找 NPC-小墳墓，(原本是狼的領土I)\n並點它兩下，即可獲得<古老之戒>",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.pyqiqd61hds0"
   },
   {
@@ -4355,7 +4373,7 @@
    "book": "第4本｜無法送達的信 1 古代之書作者的後裔｜冰原雪域",
    "quest": "1 古代之書作者的後裔",
    "place": "",
-   "text": "14 隱藏的小墳墓",
+   "text": "15 看起來非常久遠的戒指\n將拿到的<古老之戒>，\n交給冰原雪域市集裡的「亞凱斯特」，\n「亞凱斯特」會要求玩家，去冰原雪域\n與「史卡圖勒」對話。",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.pyqiqd61hds0"
   },
   {
@@ -4364,7 +4382,7 @@
    "book": "第4本｜無法送達的信 1 古代之書作者的後裔｜冰原雪域",
    "quest": "1 古代之書作者的後裔",
    "place": "",
-   "text": "15 看起來非常久遠的戒指",
+   "text": "16 戒指的秘密\n與 史卡圖勒 對話後，他會拿走<古老之戒>，",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.pyqiqd61hds0"
   },
   {
@@ -4373,7 +4391,7 @@
    "book": "第4本｜無法送達的信 1 古代之書作者的後裔｜冰原雪域",
    "quest": "1 古代之書作者的後裔",
    "place": "",
-   "text": "16 戒指的秘密",
+   "text": "17 收集狼皮\n並提出要求：\n若想取回古老之戒，\n要答應他蒐集「白狼之尾、野狼之尾各80個」(原本是100個)\n蒐集完之後，再與「史卡圖勒」對話，\n將會把<古老之戒>還回。",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.pyqiqd61hds0"
   },
   {
@@ -4382,7 +4400,7 @@
    "book": "第4本｜無法送達的信 1 古代之書作者的後裔｜冰原雪域",
    "quest": "1 古代之書作者的後裔",
    "place": "",
-   "text": "17 收集狼皮",
+   "text": "18 拜訪勇士之村的賢者\n到『勇士之村- 勇士聖殿』之後，\n接著與「武術教練」對話，\n並要求玩家給予他 <力量水晶 2個>",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.pyqiqd61hds0"
   },
   {
@@ -4391,7 +4409,7 @@
    "book": "第4本｜無法送達的信 1 古代之書作者的後裔｜冰原雪域",
    "quest": "1 古代之書作者的後裔",
    "place": "",
-   "text": "18 拜訪勇士之村的賢者",
+   "text": "19 找回武術教練的力量\n蒐集完之後，接著將<力量水晶×2 >交給「武術教練」\n會給予玩家 <古老的地圖碎片×1>\n並到『魔法森林- 圖書館』與「漢斯」對話。",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.pyqiqd61hds0"
   },
   {
@@ -4400,7 +4418,7 @@
    "book": "第4本｜無法送達的信 1 古代之書作者的後裔｜冰原雪域",
    "quest": "1 古代之書作者的後裔",
    "place": "",
-   "text": "19 找回武術教練的力量",
+   "text": "20 拜訪魔法森林的賢者\n與「漢斯」對話之後，\n會要求玩家給予他 <智慧水晶×2 >。",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.pyqiqd61hds0"
   },
   {
@@ -4409,7 +4427,7 @@
    "book": "第4本｜無法送達的信 1 古代之書作者的後裔｜冰原雪域",
    "quest": "1 古代之書作者的後裔",
    "place": "",
-   "text": "20 拜訪魔法森林的賢者",
+   "text": "21 找回漢斯的力量\n蒐集完之後，接著將 <智慧水晶×2 >交給「漢斯」\n會給予玩家 <古老的地圖碎片×1>\n並到『弓箭手村- 弓箭手培育中心』與「赫麗娜」對話。",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.pyqiqd61hds0"
   },
   {
@@ -4418,7 +4436,7 @@
    "book": "第4本｜無法送達的信 1 古代之書作者的後裔｜冰原雪域",
    "quest": "1 古代之書作者的後裔",
    "place": "",
-   "text": "21 找回漢斯的力量",
+   "text": "22 拜訪弓箭手村的賢者\n與「赫麗娜」對話後，\n會要求玩家給予他 <敏捷水晶×2 >。",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.pyqiqd61hds0"
   },
   {
@@ -4427,7 +4445,7 @@
    "book": "第4本｜無法送達的信 1 古代之書作者的後裔｜冰原雪域",
    "quest": "1 古代之書作者的後裔",
    "place": "",
-   "text": "22 拜訪弓箭手村的賢者",
+   "text": "23 找回赫麗娜的力量\n蒐集完之後，接著將 <敏捷水晶×2 >交給「赫麗娜」\n會給予玩家 <古老的地圖碎片×1>\n並到『墮落城市 - 酒吧』與「達克魯」對話。",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.pyqiqd61hds0"
   },
   {
@@ -4436,7 +4454,7 @@
    "book": "第4本｜無法送達的信 1 古代之書作者的後裔｜冰原雪域",
    "quest": "1 古代之書作者的後裔",
    "place": "",
-   "text": "23 找回赫麗娜的力量",
+   "text": "24 拜訪墮落城市的賢者\n與「達克魯」對話後，\n會要求玩家給予他 <幸運水晶×2 >。",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.pyqiqd61hds0"
   },
   {
@@ -4445,7 +4463,7 @@
    "book": "第4本｜無法送達的信 1 古代之書作者的後裔｜冰原雪域",
    "quest": "1 古代之書作者的後裔",
    "place": "",
-   "text": "24 拜訪墮落城市的賢者",
+   "text": "25 找回達克魯的力量\n蒐集完之後，接著將 <幸運水晶×2 >交給「達克魯」\n會給予玩家 <古老的地圖碎片×1>\n並到『西門町 or 上海灘』，再與「史匹奈爾」對話，\n回到『冰原雪域』",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.pyqiqd61hds0"
   },
   {
@@ -4454,7 +4472,7 @@
    "book": "第4本｜無法送達的信 1 古代之書作者的後裔｜冰原雪域",
    "quest": "1 古代之書作者的後裔",
    "place": "",
-   "text": "25 找回達克魯的力量",
+   "text": "26 找齊的地圖碎片\n回到冰原雪域後，至『冰原雪域市集』最右邊，\n與「亞凱斯特」對話。",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.pyqiqd61hds0"
   },
   {
@@ -4463,16 +4481,7 @@
    "book": "第4本｜無法送達的信 1 古代之書作者的後裔｜冰原雪域",
    "quest": "1 古代之書作者的後裔",
    "place": "",
-   "text": "26 找齊的地圖碎片",
-   "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.pyqiqd61hds0"
-  },
-  {
-   "doc": "故事書任務攻略1~6本 by __zann.s",
-   "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
-   "book": "第4本｜無法送達的信 1 古代之書作者的後裔｜冰原雪域",
-   "quest": "1 古代之書作者的後裔",
-   "place": "",
-   "text": "27 地圖的復原",
+   "text": "27 地圖的復原\n接著回到天空之城，到『雲彩公園\"Ⅵ\"』\n並與「伊吉上等兵」對話。\n與「伊吉上等兵」對話之後，\n會要求玩家蒐集 <黑格里芬之尾x30>。(原本是狼的指甲x3)",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.pyqiqd61hds0"
   },
   {
@@ -4490,7 +4499,7 @@
    "book": "第4本｜無法送達的信 1 古代之書作者的後裔｜冰原雪域",
    "quest": "1 古代之書作者的後裔",
    "place": "",
-   "text": "29 合併的地圖",
+   "text": "29 合併的地圖\r    蒐集完之後，再與「伊吉上等兵」對話，\n「伊吉上等兵」會給予玩家 <記憶之粉×1 >。\n並回到冰原雪域，至『冰原雪域市集』最右邊。",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.pyqiqd61hds0"
   },
   {
@@ -4499,7 +4508,7 @@
    "book": "第4本｜無法送達的信 1 古代之書作者的後裔｜冰原雪域",
    "quest": "1 古代之書作者的後裔",
    "place": "",
-   "text": "30 雕像的秘密",
+   "text": "30 雕像的秘密\n到『冰原雪域市集』最右邊後，與「亞凱斯特」對話\n會要求玩家到「天空之層塔 8樓」，\n與Npc-雕像 對話，即可取得<古代之書>。",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.pyqiqd61hds0"
   },
   {
@@ -4508,7 +4517,7 @@
    "book": "第4本｜無法送達的信 1 古代之書作者的後裔｜冰原雪域",
    "quest": "1 古代之書作者的後裔",
    "place": "",
-   "text": "31 找回的古代之書",
+   "text": "31 找回的古代之書\n接著，到『天空之層塔 7樓』使用回家卷軸，\n到『冰原雪域市集』最右邊，與「亞凱斯特」對話\n即可完成 此任務。\n( Lv60以上 / 並完成\"尋找上古魔書\"任務，即可接取此任務)",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.pyqiqd61hds0"
   },
   {
@@ -4517,7 +4526,7 @@
    "book": "第4本｜無法送達的信 1 古代之書作者的後裔｜冰原雪域",
    "quest": "1 古代之書作者的後裔",
    "place": "",
-   "text": "32 亞凱斯特和星石",
+   "text": "32 亞凱斯特和星石\r    與「亞凱斯特」對話之後\n會要求玩家給予 <星石×1>\n蒐集完之後，再與「亞凱斯特」對話，\n即可完成任務。",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.pyqiqd61hds0"
   },
   {
@@ -4526,7 +4535,7 @@
    "book": "第4本｜無法送達的信 1 古代之書作者的後裔｜冰原雪域",
    "quest": "1 古代之書作者的後裔",
    "place": "",
-   "text": "33 尋找尼克的痕跡…",
+   "text": "33 尋找尼克的痕跡…\n(完成 -17後可接取) 找石像的彈片(回報的NPC，結冰的平原 II)對話並要求白狼之尾巴*80",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.pyqiqd61hds0"
   },
   {
@@ -4535,7 +4544,7 @@
    "book": "第4本｜無法送達的信 1 古代之書作者的後裔｜冰原雪域",
    "quest": "1 古代之書作者的後裔",
    "place": "",
-   "text": "34 尼克的戒指",
+   "text": "34 尼克的戒指\n[待補充]",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.pyqiqd61hds0"
   },
   {
@@ -4580,7 +4589,7 @@
    "book": "第4本｜無法送達的信",
    "quest": "3 秀茲的興趣｜水世界",
    "place": "",
-   "text": "1 秀茲的興趣",
+   "text": "1 秀茲的興趣\n與天空之塔地下2樓秀茲對話\n水企鵝王 x50隻、小海豹玩偶 x10 (獎勵氣泡 x30)",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.bnuntq8cd2ao"
   },
   {
@@ -4589,7 +4598,7 @@
    "book": "第4本｜無法送達的信",
    "quest": "3 秀茲的興趣｜水世界",
    "place": "",
-   "text": "2 秀茲奇怪的發明",
+   "text": "2 秀茲奇怪的發明 潛水鏡組 x50、氣泡 x50 (缺20，水世界村莊可購買)",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.bnuntq8cd2ao"
   },
   {
@@ -4598,7 +4607,7 @@
    "book": "第4本｜無法送達的信",
    "quest": "4 雪原的巨大生物｜冰原雪域",
    "place": "",
-   "text": "1 雪原的巨大生物",
+   "text": "4 雪原的巨大生物｜冰原雪域\n以下參考自：https://forum.gamer.com.tw/Co.php?bsn=7650&sn=5909770",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.mky3tnsg9x99"
   },
   {
@@ -4607,7 +4616,7 @@
    "book": "第4本｜無法送達的信",
    "quest": "4 雪原的巨大生物｜冰原雪域",
    "place": "",
-   "text": "2 傳說中的雪毛怪人",
+   "text": "1 雪原的巨大生物\n找冰原雪域的杰德接任務，之後去找獵人史卡圖勒。來回對話幾次。【地點：冰原雪域】",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.mky3tnsg9x99"
   },
   {
@@ -4616,7 +4625,7 @@
    "book": "第4本｜無法送達的信",
    "quest": "4 雪原的巨大生物｜冰原雪域",
    "place": "",
-   "text": "3 雪毛怪人的憤怒",
+   "text": "2 傳說中的雪毛怪人\n史卡圖勒要求玩家去雪人之谷尋找線索 【雪人之谷地點：由尖銳的絕壁1地圖的左上角可以進入】",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.mky3tnsg9x99"
   },
   {
@@ -4625,7 +4634,7 @@
    "book": "第4本｜無法送達的信",
    "quest": "4 雪原的巨大生物｜冰原雪域",
    "place": "",
-   "text": "4 阻止雪毛怪人",
+   "text": "3 雪毛怪人的憤怒\n進入雪人之谷後，上方有繩子請往上爬，會看到雪精靈雕像，對話後回雪城找獵人史卡圖勒。",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.mky3tnsg9x99"
   },
   {
@@ -4634,7 +4643,16 @@
    "book": "第4本｜無法送達的信",
    "quest": "4 雪原的巨大生物｜冰原雪域",
    "place": "",
-   "text": "5 修復雪精靈雕像",
+   "text": "4 阻止雪毛怪人\n獵人史卡圖勒會要求消滅1隻雪毛怪人。【地點：尖銳的絕壁3】",
+   "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.mky3tnsg9x99"
+  },
+  {
+   "doc": "故事書任務攻略1~6本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
+   "book": "第4本｜無法送達的信",
+   "quest": "4 雪原的巨大生物｜冰原雪域",
+   "place": "",
+   "text": "5 修復雪精靈雕像\n找長老亞凱斯特，獲得雪之結晶，他要求修補雪精靈雕像。\nb. 回到「雪精靈雕像」所在地圖修補它後即可完成。",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.mky3tnsg9x99"
   },
   {
@@ -4652,7 +4670,7 @@
    "book": "第4本｜無法送達的信",
    "quest": "5 殭屍的襲擊｜冰原雪域",
    "place": "",
-   "text": "1 殭屍的襲擊",
+   "text": "1 殭屍的襲擊\n珀斯上尉要求 殭屍100",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.spfe71agq0hq"
   },
   {
@@ -4661,7 +4679,7 @@
    "book": "第4本｜無法送達的信",
    "quest": "5 殭屍的襲擊｜冰原雪域",
    "place": "",
-   "text": "2 殭屍的秘密",
+   "text": "2 殭屍的秘密\r找亞凱斯特對話",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.spfe71agq0hq"
   },
   {
@@ -4670,7 +4688,7 @@
    "book": "第4本｜無法送達的信",
    "quest": "5 殭屍的襲擊｜冰原雪域",
    "place": "",
-   "text": "3 禁忌魔法的跡象",
+   "text": "3 禁忌魔法的跡象\n亞凱斯特要求 殭屍的臼齒100",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.spfe71agq0hq"
   },
   {
@@ -4679,7 +4697,7 @@
    "book": "第4本｜無法送達的信",
    "quest": "5 殭屍的襲擊｜冰原雪域",
    "place": "",
-   "text": "4 禁忌的普利斯特",
+   "text": "4 禁忌的普利斯特\n亞凱斯特要求 紅色契約之珠、厄運之書【厄運死神(亡者之林 IV)】、智慧水晶*1",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.spfe71agq0hq"
   },
   {
@@ -4688,7 +4706,7 @@
    "book": "第4本｜無法送達的信",
    "quest": "5 殭屍的襲擊｜冰原雪域",
    "place": "",
-   "text": "5 結界的圖騰",
+   "text": "5 結界的圖騰 王者之林 IV 直接背包點擊圖騰即可",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.spfe71agq0hq"
   },
   {
@@ -4814,7 +4832,7 @@
    "book": "第4本｜無法送達的信",
    "quest": "8 水世界風景的相簿｜水世界",
    "place": "",
-   "text": "2 雪的結晶1",
+   "text": "2 雪的結晶1\n與冰原雪域亞凱斯特對話並要求雪花 x100 利堤: 天空之城塔 5~7層",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.zc5dog7a03tj"
   },
   {
@@ -4823,7 +4841,7 @@
    "book": "第4本｜無法送達的信",
    "quest": "8 水世界風景的相簿｜水世界",
    "place": "",
-   "text": "3 雪的結晶2",
+   "text": "3 雪的結晶2\n與冰原雪域亞凱斯特對話，得到雪花結晶球\n與水世界妙斯對話，得到水世界相簿\n與天空之城克莉爾對話",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.zc5dog7a03tj"
   },
   {
@@ -6362,7 +6380,7 @@
    "book": "第 6 本 ｜ 山那邊的村莊",
    "quest": "19 太常的委託｜桃花仙境",
    "place": "",
-   "text": "1 太常的委託",
+   "text": "1 太常的委託\n找靈藥幻境最右邊黃船長對話\n2 傷害船長的證據\r黃船長要求 大副凱丁特殊掉落物鉤子手 -> 順路蒐集深山人蔘 x20",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.giwerqufmcwu"
   },
   {
@@ -6371,16 +6389,7 @@
    "book": "第 6 本 ｜ 山那邊的村莊",
    "quest": "19 太常的委託｜桃花仙境",
    "place": "",
-   "text": "2 傷害船長的證據",
-   "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.giwerqufmcwu"
-  },
-  {
-   "doc": "故事書任務攻略1~6本 by __zann.s",
-   "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
-   "book": "第 6 本 ｜ 山那邊的村莊",
-   "quest": "19 太常的委託｜桃花仙境",
-   "place": "",
-   "text": "3 取得藥材 太常🔴深山人蔘菁華液 x50、🟡人蔘精華液 x100",
+   "text": "3 取得藥材 太常🔴深山人蔘菁華液 x50、🟡人蔘精華液 x100\n(組隊任務可刷怪獲得)",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.giwerqufmcwu"
   },
   {
@@ -6389,7 +6398,7 @@
    "book": "第 6 本 ｜ 山那邊的村莊",
    "quest": "20 盧公的教誨1｜桃花仙境",
    "place": "",
-   "text": "1 虛公的教誨1",
+   "text": "1 虛公的教誨1\n找盧公對話並要求 訓練用稻草人10隻",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.7418aoscjtt"
   },
   {
@@ -6398,7 +6407,7 @@
    "book": "第 6 本 ｜ 山那邊的村莊",
    "quest": "20 盧公的教誨1｜桃花仙境",
    "place": "",
-   "text": "2 盧公的教誨2",
+   "text": "2 盧公的教誨2\n盧公要求 訓練用稻草人20隻\n3 盧公的教誨3\r盧公要求 訓練用稻草人40隻 -> 順路蒐集稻草娃娃20、木頭娃娃20",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.7418aoscjtt"
   },
   {
@@ -6407,16 +6416,7 @@
    "book": "第 6 本 ｜ 山那邊的村莊",
    "quest": "20 盧公的教誨1｜桃花仙境",
    "place": "",
-   "text": "3 盧公的教誨3",
-   "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.7418aoscjtt"
-  },
-  {
-   "doc": "故事書任務攻略1~6本 by __zann.s",
-   "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
-   "book": "第 6 本 ｜ 山那邊的村莊",
-   "quest": "20 盧公的教誨1｜桃花仙境",
-   "place": "",
-   "text": "4 盧公的考試",
+   "text": "4 盧公的考試\n盧公要求 功夫熊100隻、柔道熊貓100隻",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.7418aoscjtt"
   },
   {
@@ -6425,7 +6425,7 @@
    "book": "第 6 本 ｜ 山那邊的村莊",
    "quest": "21 遺失的秘笈｜桃花仙境",
    "place": "",
-   "text": "1 遺失的秘笈",
+   "text": "1 遺失的秘笈\n找道公要求 秘笈的書頁10 -> 順路蒐集破舊的紙張25",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.mtjeyzmp58lm"
   },
   {
@@ -6434,7 +6434,7 @@
    "book": "第 6 本 ｜ 山那邊的村莊",
    "quest": "21 遺失的秘笈｜桃花仙境",
    "place": "",
-   "text": "2 打退貓咪怨靈",
+   "text": "2 打退貓咪怨靈\n道公要求 喵仙20隻、貓咪的靈魂5",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.mtjeyzmp58lm"
   },
   {
@@ -6443,7 +6443,7 @@
    "book": "第 6 本 ｜ 山那邊的村莊",
    "quest": "21 遺失的秘笈｜桃花仙境",
    "place": "",
-   "text": "3 道公的考試",
+   "text": "3 道公的考試\n道公要求 喵仙100隻、書靈100隻  -> 順路蒐集貓咪娃娃100",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.mtjeyzmp58lm"
   },
   {
@@ -6479,7 +6479,7 @@
    "book": "第 6 本 ｜ 山那邊的村莊",
    "quest": "23 韓泰秀的目擊內容｜桃花仙境",
    "place": "",
-   "text": "1 韓泰秀的目擊內容",
+   "text": "1 韓泰秀的目擊內容\n找盧公對話",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.al5k4wuc4k29"
   },
   {
@@ -6488,7 +6488,7 @@
    "book": "第 6 本 ｜ 山那邊的村莊",
    "quest": "23 韓泰秀的目擊內容｜桃花仙境",
    "place": "",
-   "text": "2 盧公的弟子",
+   "text": "2 盧公的弟子\n找道公對話",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.al5k4wuc4k29"
   },
   {
@@ -6497,7 +6497,7 @@
    "book": "第 6 本 ｜ 山那邊的村莊",
    "quest": "23 韓泰秀的目擊內容｜桃花仙境",
    "place": "",
-   "text": "3 道公的法術",
+   "text": "3 道公的法術\n道公要求 斷裂的鹿角 x10、破就的紙張 x10、仙桃種子 x50",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.al5k4wuc4k29"
   },
   {
@@ -6506,7 +6506,7 @@
    "book": "第 6 本 ｜ 山那邊的村莊",
    "quest": "23 韓泰秀的目擊內容｜桃花仙境",
    "place": "",
-   "text": "4 打敗肯德熊",
+   "text": "4 打敗肯德熊\n找盧公對話並要求流浪熊的領土的BOSS肯德熊",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.al5k4wuc4k29"
   },
   {
@@ -6515,7 +6515,7 @@
    "book": "第 6 本 ｜ 山那邊的村莊",
    "quest": "23 韓泰秀的目擊內容｜桃花仙境",
    "place": "",
-   "text": "5 韓泰秀的報恩",
+   "text": "5 韓泰秀的報恩\n找韓泰秀對話並要求將桃子放至指定位置 (如附圖)",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.al5k4wuc4k29"
   },
   {
@@ -6524,7 +6524,7 @@
    "book": "第 6 本 ｜ 山那邊的村莊",
    "quest": "23 韓泰秀的目擊內容｜桃花仙境",
    "place": "",
-   "text": "6 照顧韓泰秀的仙桃",
+   "text": "6 照顧韓泰秀的仙桃\n找靈藥幻境桃醫仙並取得仙桃樹治療劑\n(需解前置: 桃醫仙的藥材調配法: 破舊的紙張25)\n製作 仙桃樹治療劑: 稻草娃娃 x20、木頭娃娃 x20、深山人蔘 x20",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.al5k4wuc4k29"
   },
   {
@@ -6533,7 +6533,7 @@
    "book": "第 6 本 ｜ 山那邊的村莊",
    "quest": "24 削弱喵怪仙人｜桃花仙境",
    "place": "",
-   "text": "1 削弱喵怪仙人",
+   "text": "1 削弱喵怪仙人\n找道公對話並要求貓咪娃娃 x100",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.57hfhdmqlsc7"
   },
   {
@@ -6542,7 +6542,7 @@
    "book": "第 6 本 ｜ 山那邊的村莊",
    "quest": "24 削弱喵怪仙人｜桃花仙境",
    "place": "",
-   "text": "2 喵怪仙人的呼喚",
+   "text": "2 喵怪仙人的呼喚\n找NPC喵怪仙人對話(隱藏地圖如下圖)",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.57hfhdmqlsc7"
   },
   {
@@ -6551,7 +6551,7 @@
    "book": "第 6 本 ｜ 山那邊的村莊",
    "quest": "24 削弱喵怪仙人｜桃花仙境",
    "place": "",
-   "text": "3 道公的危機",
+   "text": "3 道公的危機\n找道公對話",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.57hfhdmqlsc7"
   },
   {
@@ -6560,7 +6560,7 @@
    "book": "第 6 本 ｜ 山那邊的村莊",
    "quest": "24 削弱喵怪仙人｜桃花仙境",
    "place": "",
-   "text": "4 喵怪仙人的問題",
+   "text": "4 喵怪仙人的問題\n找喵怪仙人，選項2、2、2",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.57hfhdmqlsc7"
   },
   {
@@ -6569,7 +6569,7 @@
    "book": "第 6 本 ｜ 山那邊的村莊",
    "quest": "24 削弱喵怪仙人｜桃花仙境",
    "place": "",
-   "text": "5 擊敗喵怪仙人",
+   "text": "5 擊敗喵怪仙人\n找道公對話並要求妖怪之林的BOSS喵怪仙人",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.57hfhdmqlsc7"
   },
   {
@@ -6594,7 +6594,7 @@
    "doc": "故事書任務攻略7~10本 by __zann.s",
    "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
    "book": "",
-   "quest": "失蹤的麋鹿",
+   "quest": "失蹤的麋鹿12/17~1/28",
    "place": "",
    "text": "都要靠近麋鹿使用滑鼠點擊",
    "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.izezttrom53o"
@@ -6603,7 +6603,7 @@
    "doc": "故事書任務攻略7~10本 by __zann.s",
    "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
    "book": "",
-   "quest": "失蹤的麋鹿",
+   "quest": "失蹤的麋鹿12/17~1/28",
    "place": "",
    "text": "0 幸福村接任務\n我是從神木村開始\n100等以上才可進入!!",
    "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.izezttrom53o"
@@ -6612,7 +6612,7 @@
    "doc": "故事書任務攻略7~10本 by __zann.s",
    "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
    "book": "",
-   "quest": "失蹤的麋鹿",
+   "quest": "失蹤的麋鹿12/17~1/28",
    "place": "",
    "text": "1 舊東京-2021年 平凡的村莊入口(綠水靈那張圖)\n魔法種子出來",
    "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.izezttrom53o"
@@ -6621,7 +6621,7 @@
    "doc": "故事書任務攻略7~10本 by __zann.s",
    "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
    "book": "",
-   "quest": "失蹤的麋鹿",
+   "quest": "失蹤的麋鹿12/17~1/28",
    "place": "",
    "text": "2 邪惡氣息的森林2 (巫婆那張 光點下方小樹洞進入)\n樹洞內最上面\n回村去維多利亞港",
    "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.izezttrom53o"
@@ -6630,7 +6630,7 @@
    "doc": "故事書任務攻略7~10本 by __zann.s",
    "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
    "book": "",
-   "quest": "失蹤的麋鹿",
+   "quest": "失蹤的麋鹿12/17~1/28",
    "place": "",
    "text": "3 維多利亞港 建築物中間正上方有繩子上去\n維多利亞港右下角 搭船去瑞恩\n回家卷軸 最左邊那棟",
    "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.izezttrom53o"
@@ -6639,7 +6639,7 @@
    "doc": "故事書任務攻略7~10本 by __zann.s",
    "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
    "book": "",
-   "quest": "失蹤的麋鹿",
+   "quest": "失蹤的麋鹿12/17~1/28",
    "place": "",
    "text": "4 .瑞恩圖書館3樓",
    "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.izezttrom53o"
@@ -6648,7 +6648,7 @@
    "doc": "故事書任務攻略7~10本 by __zann.s",
    "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
    "book": "",
-   "quest": "失蹤的麋鹿",
+   "quest": "失蹤的麋鹿12/17~1/28",
    "place": "",
    "text": "5 回六岔路搭鵜鶘去古代神社\n⛩️拱門旁光點進去>經過雲狐>烏鴉森林2右上方光點>暗夜松林小屋子\n回六岔路搭飛機去天空之城找湯瑪斯",
    "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.izezttrom53o"
@@ -6657,7 +6657,7 @@
    "doc": "故事書任務攻略7~10本 by __zann.s",
    "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
    "book": "",
-   "quest": "失蹤的麋鹿",
+   "quest": "失蹤的麋鹿12/17~1/28",
    "place": "",
    "text": "6 阿莫里亞(結婚小鎮)禮堂上方(有傳點上去)\n禮堂左下方找湯瑪斯離開\n搭鶴去靈藥幻境金勾2",
    "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.izezttrom53o"
@@ -6666,7 +6666,7 @@
    "doc": "故事書任務攻略7~10本 by __zann.s",
    "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
    "book": "",
-   "quest": "失蹤的麋鹿",
+   "quest": "失蹤的麋鹿12/17~1/28",
    "place": "",
    "text": "7 紅鼻子海盜團基地2(左上角)\n回村搭去嵩山村",
    "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.izezttrom53o"
@@ -6675,7 +6675,7 @@
    "doc": "故事書任務攻略7~10本 by __zann.s",
    "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
    "book": "",
-   "quest": "失蹤的麋鹿",
+   "quest": "失蹤的麋鹿12/17~1/28",
    "place": "",
    "text": "8 石板路3 最右邊 (找鞋子的旁邊)\n回靈藥幻境去水世界",
    "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.izezttrom53o"
@@ -6684,7 +6684,7 @@
    "doc": "故事書任務攻略7~10本 by __zann.s",
    "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
    "book": "",
-   "quest": "失蹤的麋鹿",
+   "quest": "失蹤的麋鹿12/17~1/28",
    "place": "",
    "text": "9 水世界-危險海峽1(洞穴的隱藏傳點)\n回村 海豚計程車 尖銳的四角地帶",
    "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.izezttrom53o"
@@ -6693,7 +6693,7 @@
    "doc": "故事書任務攻略7~10本 by __zann.s",
    "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
    "book": "",
-   "quest": "失蹤的麋鹿",
+   "quest": "失蹤的麋鹿12/17~1/28",
    "place": "",
    "text": "10 童話村 月妙上方繩子上去 >小山泉 最上方(山神那張圖)\n搭電梯去玩具城再搭黑車",
    "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.izezttrom53o"
@@ -6702,7 +6702,7 @@
    "doc": "故事書任務攻略7~10本 by __zann.s",
    "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
    "book": "",
-   "quest": "失蹤的麋鹿",
+   "quest": "失蹤的麋鹿12/17~1/28",
    "place": "",
    "text": "11 遺忘的迴廊(拉圖斯右邊) 粉紅色的門按上兩次>往左走到底\n回捲做黑車去艾靈森林>再搭一次黑車去冰原雪域",
    "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.izezttrom53o"
@@ -6711,7 +6711,7 @@
    "doc": "故事書任務攻略7~10本 by __zann.s",
    "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
    "book": "",
-   "quest": "失蹤的麋鹿",
+   "quest": "失蹤的麋鹿12/17~1/28",
    "place": "",
    "text": "12 冰原雪域 市集 井口岸上",
    "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.izezttrom53o"
@@ -6720,7 +6720,7 @@
    "doc": "故事書任務攻略7~10本 by __zann.s",
    "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
    "book": "",
-   "quest": "失蹤的麋鹿",
+   "quest": "失蹤的麋鹿12/17~1/28",
    "place": "",
    "text": "13 冰原雪域 搭黑車 尖銳的絕壁II\n天空之塔卷軸>天空之城搭飛機>納希沙漠\nor\n水世界 海豚計程車>靈藥幻境>桃花仙境>天空之城搭飛機>納希沙漠",
    "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.izezttrom53o"
@@ -6729,10 +6729,19 @@
    "doc": "故事書任務攻略7~10本 by __zann.s",
    "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
    "book": "",
-   "quest": "失蹤的麋鹿",
+   "quest": "失蹤的麋鹿12/17~1/28",
    "place": "",
    "text": "14 納希沙漠 灼熱沙漠(可疑男子那張)右上角\n最後回幸福村獲得超可愛麋鹿 ><!\n前面任務共獲得14張1.5倍(15分鐘)加倍卷＋14個瞬移石！！！\n冷知識 流浪團的帳篷 卡勒奇沙 可以隨機回維多利亞島的村莊 (●'◡'●)",
    "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.izezttrom53o"
+  },
+  {
+   "doc": "故事書任務攻略7~10本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
+   "book": "",
+   "quest": "北極村12/17~1/28",
+   "place": "",
+   "text": "中間屋子 羅羅的家\n[每日]北極熊羅羅的夜空巡邏\n極地綠水靈 x60 極地菇菇 x60(小山丘1)\n獎勵 冰涼碳酸飲料 x15(補HP,MP30%)， 聖誕禮物 x5\n右下角屋子 普奇的家\n[每日]北極熊普奇的採冰作業\n極地冰積木 x30(極地山谷III)、 冰背殼 x30(極地山谷II，III)\n獎勵 冰涼碳酸飲料 x15(補HP,MP30%)， 聖誕禮物 x5",
+   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.u21o10beyjb8"
   },
   {
    "doc": "故事書任務攻略7~10本 by __zann.s",
@@ -15297,11 +15306,99 @@
    "doc": "故事書任務攻略1~6本 by __zann.s",
    "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
    "book": "",
+   "quest": "3 秀茲的興趣",
+   "place": "",
+   "before": "水企鵝王 x50隻、小海豹玩偶 x10 (獎勵氣泡 x30)",
+   "text": "秀的具趣\n等級60以上\n在到虛都是水的天空之塔地下小房間內見到了性格乖\n的發明家秀蕊。可是不小心把秀珍貴的海豹玩偶\n弄壤了。他非常生氯，要我去消減潘水企鵝王50雋\n帶來小海豹玩偶10固\n小海豹玩偶0/10\n潛水企鵝王0/50",
+   "image": "img/ocr/afe889b3877282fd22c3a3f09084b772.webp",
+   "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.bnuntq8cd2ao"
+  },
+  {
+   "doc": "故事書任務攻略1~6本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
+   "book": "",
+   "quest": "3 秀茲的興趣",
+   "place": "",
+   "before": "2 秀茲奇怪的發明 潛水鏡組 x50、氣泡 x50 (缺20，水世界村莊可購買)",
+   "text": "秀奇怪的發明\n等級6以上\n去天空之塔地下的小房間見到了正在事心研究的發明\n家秀，他明出了在水中也能呼吸的東西。在水\n中也能呼吸，真是了不起啊？他只要找來樣材料\n就能為我做出一個，快些去找來材料交給秀茲。\n任務簡介\n氯泡30/50\n潘水鏡組17/50",
+   "image": "img/ocr/35b2b4bbcf7119170378e8fc6cc6a987.webp",
+   "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.bnuntq8cd2ao"
+  },
+  {
+   "doc": "故事書任務攻略1~6本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
+   "book": "",
    "quest": "4 雪原的巨大生物",
    "place": "",
    "before": "4 雪原的巨大生物｜冰原雪域",
    "text": "第4本·冰原雪域·Lv.85以上\n故事順序\n雪原的巨大生物\n開讀完的任務\n6/6\n雪原的巨大生物\n傳中的雪毛怪人\n雪毛怪人的怒\n阻止雪毛怪人\n修復雪精靈雕像\n尋找雪原玫瑰的種子\nCLEAR\n故事摘要\n傑德在雪原遭到巨大生物後，史卡圓勒為\n原本溫的雪毛怪人是因為雪精靈雕像被破壞才\n發怒。冒家在修復雕像期間阻止雪毛怪人，\n用亞凱斯特的冰之結晶修復雕像，雪毛怪人平\n靜了下來。\n返回目錄",
    "image": "img/ocr/07c87a4afbb10e52ede46f4e1b4734df.webp",
+   "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.mky3tnsg9x99"
+  },
+  {
+   "doc": "故事書任務攻略1~6本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
+   "book": "",
+   "quest": "4 雪原的巨大生物",
+   "place": "",
+   "before": "找冰原雪域的杰德接任務，之後去找獵人史卡圖勒。來回對話幾次。【地點：冰原雪域】",
+   "text": "傑德",
+   "image": "img/ocr/4a35edf243698a41763637fe29faa4ad.webp",
+   "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.mky3tnsg9x99"
+  },
+  {
+   "doc": "故事書任務攻略1~6本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
+   "book": "",
+   "quest": "4 雪原的巨大生物",
+   "place": "",
+   "before": "找冰原雪域的杰德接任務，之後去找獵人史卡圖勒。來回對話幾次。【地點：冰原雪域】",
+   "text": "史卡固勒",
+   "image": "img/ocr/388b550f3405f20e8fe443b718454dd8.webp",
+   "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.mky3tnsg9x99"
+  },
+  {
+   "doc": "故事書任務攻略1~6本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
+   "book": "",
+   "quest": "4 雪原的巨大生物",
+   "place": "",
+   "before": "史卡圖勒要求玩家去雪人之谷尋找線索 【雪人之谷地點：由尖銳的絕壁1地圖的左上角可以進入】",
+   "text": "mnEmAr\n樂磺坑\n尖的壁I\n相之谷入口\nS級\n噢寶目目",
+   "image": "img/ocr/682f7668961a7b1dc3c56bc82964ac98.webp",
+   "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.mky3tnsg9x99"
+  },
+  {
+   "doc": "故事書任務攻略1~6本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
+   "book": "",
+   "quest": "4 雪原的巨大生物",
+   "place": "",
+   "before": "進入雪人之谷後，上方有繩子請往上爬，會看到雪精靈雕像，對話後回雪城找獵人史卡圖勒。",
+   "text": "雪精蛋雕像",
+   "image": "img/ocr/78521d23ad8d6e24f22cb700c77a2846.webp",
+   "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.mky3tnsg9x99"
+  },
+  {
+   "doc": "故事書任務攻略1~6本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
+   "book": "",
+   "quest": "4 雪原的巨大生物",
+   "place": "",
+   "before": "獵人史卡圖勒會要求消滅1隻雪毛怪人。【地點：尖銳的絕壁3】",
+   "text": "minimAP\nWORLD\n艾納斯島\n尖的紹壁3\n0機之穀人口",
+   "image": "img/ocr/5058e9f636f11f05a6041a76baaaa1ec.webp",
+   "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.mky3tnsg9x99"
+  },
+  {
+   "doc": "故事書任務攻略1~6本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
+   "book": "",
+   "quest": "4 雪原的巨大生物",
+   "place": "",
+   "before": "b. 回到「雪精靈雕像」所在地圖修補它後即可完成。",
+   "text": "亞凱斯特",
+   "image": "img/ocr/ffb2d91d5514c646c745bc33c5decbae.webp",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.mky3tnsg9x99"
   },
   {
@@ -15346,6 +15443,28 @@
    "before": "5 殭屍的襲擊｜冰原雪域",
    "text": "第4本·冰原雪域·Lv.135以上\n故事順序\n疆的撃\n開讀完的任務\n0/5\n的撃\n的秘密\n禁忌魔法的象\n禁忌的普利斯特\n結界的圖騰\n故事摘要\n這個故事還沒有結束。完成剩下的所有任務後，\n故事的大就會記錄在這裡。\n返回目錄",
    "image": "img/ocr/500d24c3ff2be19602ac7eab6af4b636.webp",
+   "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.spfe71agq0hq"
+  },
+  {
+   "doc": "故事書任務攻略1~6本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
+   "book": "",
+   "quest": "5 殭屍的襲擊",
+   "place": "",
+   "before": "4 禁忌的普利斯特",
+   "text": "受肥咒的昔利斯特\n禁忌的普利斯特\n紅色契約之珠\n等級135以上\n厄運之\n智慧水晶\n副斯特銳，若羅阻描範理死神票忌魔法就需羅結界\n的圖，製作結界的圖騰需要智慧水晶、厄運死神的\n紅色契約之珠與厄運之書\n紅色契約之珠0/1",
+   "image": "img/ocr/44a536ce3eb00c6191e6f0b642515f87.webp",
+   "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.spfe71agq0hq"
+  },
+  {
+   "doc": "故事書任務攻略1~6本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
+   "book": "",
+   "quest": "5 殭屍的襲擊",
+   "place": "",
+   "before": "5 結界的圖騰 王者之林 IV 直接背包點擊圖騰即可",
+   "text": "minImAP\nWORLD\n冰原雪域\n100\n亡者之林IY\n5\n結界的胃\n618666\n無法交易\n有佩黑\n為了阻止巫妖的魔法而設置的結界圖\n柱。在巫妖所在的地方使用的話，就\n會立起圖騰。",
+   "image": "img/ocr/35205f17c3f81b3ad1e6e95259e35835.webp",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.spfe71agq0hq"
   },
   {
@@ -15456,6 +15575,39 @@
    "before": "1 水世界風景相簿 天空之城雜貨店內接>水世界妙斯>冰原雪域亞凱斯特",
    "text": "海之風景\n等級30以上\n水世界風景相簿\n找到銷售水世界相簿的妙斯.妙斯相簿已經光了\n，為了完成任務我不得已向她求情，跟他明是自家\n收藏請她將剩餘的相簿給自己。她要求我尋找陵地\n上的雪花結晶球作為修補價，冰原雪域能找到\n這個東西。",
    "image": "img/ocr/94ee851d054f16955fa7e6f21f41af82.webp",
+   "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.zc5dog7a03tj"
+  },
+  {
+   "doc": "故事書任務攻略1~6本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
+   "book": "",
+   "quest": "8 水世界風景的相簿",
+   "place": "",
+   "before": "與冰原雪域亞凱斯特對話並要求雪花 x100 利堤: 天空之城塔 5~7層",
+   "text": "海之且昱\n等級30以上\n雪的結晶1\n亞凱斯特要製作雪花結晶球需要100個雪花。雪花\n可以居住在天空之城塔門口的利提手中取得..\n雪花0/100",
+   "image": "img/ocr/b08b7f129468cafcf2a80b41a8ab640a.webp",
+   "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.zc5dog7a03tj"
+  },
+  {
+   "doc": "故事書任務攻略1~6本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
+   "book": "",
+   "quest": "8 水世界風景的相簿",
+   "place": "",
+   "before": "與水世界妙斯對話，得到水世界相簿",
+   "text": "日國\nWORLD\n水之都\n動物圍\n妙斯\nafox toybox",
+   "image": "img/ocr/d8eb6faca5e2953064da01e6673e1bfc.webp",
+   "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.zc5dog7a03tj"
+  },
+  {
+   "doc": "故事書任務攻略1~6本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
+   "book": "",
+   "quest": "8 水世界風景的相簿",
+   "place": "",
+   "before": "與天空之城克莉爾對話",
+   "text": "天空之城\n是有主\n的速下道運\nLV.53\nEXP\nHP",
+   "image": "img/ocr/ea558431ee676898bb8b43abc2c42e9d.webp",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.zc5dog7a03tj"
   },
   {
@@ -16806,7 +16958,29 @@
    "book": "",
    "quest": "19 太常的委託",
    "place": "",
-   "before": "3 取得藥材 太常🔴深山人蔘菁華液 x50、🟡人蔘精華液 x100",
+   "before": "找靈藥幻境最右邊黃船長對話",
+   "text": "WORLD\n蠶幻境\n蠶幻境\n黃船長",
+   "image": "img/ocr/e245b8527ca98ba8ddf862a21996e33b.webp",
+   "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.giwerqufmcwu"
+  },
+  {
+   "doc": "故事書任務攻略1~6本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
+   "book": "",
+   "quest": "19 太常的委託",
+   "place": "",
+   "before": "2 傷害船長的證據\r黃船長要求 大副凱丁特殊掉落物鉤子手 -> 順路蒐集深山人蔘 x20",
+   "text": "揚萌紅鼻子海盜團的作戰\n傷害船長的撼\n黃船長引起逅事的人似乎是紅鼻子海盜團的大副凱\n丁。若要忙這事，似乎必須除掉大副凱丁才行除\n掉大副丁，取回他的象微鉤子手吧。\n子手0/20",
+   "image": "img/ocr/e971931a45e189dde632897fc450c253.webp",
+   "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.giwerqufmcwu"
+  },
+  {
+   "doc": "故事書任務攻略1~6本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
+   "book": "",
+   "quest": "19 太常的委託",
+   "place": "",
+   "before": "(組隊任務可刷怪獲得)",
    "text": "取得藥材\n等級75以上\n太常表示·若是在靈藥幻境設定據點的海賊基地，也\n許可以拿到一般在地上所做不出來的藥草濃縮精華，\n希望可以幫他取得深山人菱精華液50個和人菱精華液\n100個\n深山人菱精華液50/50\n100.\n50\n人菱精華液100/100",
    "image": "img/ocr/4ea7dea8966b7c94c9d26a8bb5c36b54.webp",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.giwerqufmcwu"
@@ -16817,7 +16991,7 @@
    "book": "",
    "quest": "19 太常的委託",
    "place": "",
-   "before": "3 取得藥材 太常🔴深山人蔘菁華液 x50、🟡人蔘精華液 x100",
+   "before": "(組隊任務可刷怪獲得)",
    "text": "這不就是深山人蓼精華液和人蓼精華液？喔喔~這跟一般的人蓼比較\n單它的香氣就差很多耶！看來效果應該也不太一樣吧！真是辛苦你了\n取得\n特殊藥水50個\n太常\n經驗值\n14680+2642（感性追加經值）exp\n性向\n手藝20",
    "image": "img/ocr/f8266a9285608868153eea92af82447e.webp",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.giwerqufmcwu"
@@ -16870,11 +17044,55 @@
    "doc": "故事書任務攻略1~6本 by __zann.s",
    "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
    "book": "",
+   "quest": "23 韓泰秀的目擊內容",
+   "place": "",
+   "before": "找韓泰秀對話並要求將桃子放至指定位置 (如附圖)",
+   "text": "minImAF\nWORLD\n桃花仙境\n野焦的領土1",
+   "image": "img/ocr/2d37e3fc5c542dd7c104e03d65811d83.webp",
+   "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.al5k4wuc4k29"
+  },
+  {
+   "doc": "故事書任務攻略1~6本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
+   "book": "",
+   "quest": "23 韓泰秀的目擊內容",
+   "place": "",
+   "before": "製作 仙桃樹治療劑: 稻草娃娃 x20、木頭娃娃 x20、深山人蔘 x20",
+   "text": "你想製作仙桃樹治劑？要製作仙桃樹治療劑需要\n稻草娃娃20固\n木頭娃娃20固\n深山人菱20固\n桃醫仙\n真的要試著做做看？",
+   "image": "img/ocr/d24ce4663f97bbce7b4071cc3d9d0c8c.webp",
+   "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.al5k4wuc4k29"
+  },
+  {
+   "doc": "故事書任務攻略1~6本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
+   "book": "",
    "quest": "24 削弱喵怪仙人",
    "place": "",
    "before": "24 削弱喵怪仙人｜桃花仙境",
    "text": "工\n削弱喵怪仙人\n2\n喵怪仙人的呼喚\n3\n道公的危機\n喵怪仙人的問題\n5\n敗喵怪仙人",
    "image": "img/ocr/db9dba27fc6b5f8eda291ce3ec1ab39d.webp",
+   "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.57hfhdmqlsc7"
+  },
+  {
+   "doc": "故事書任務攻略1~6本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
+   "book": "",
+   "quest": "24 削弱喵怪仙人",
+   "place": "",
+   "before": "找NPC喵怪仙人對話(隱藏地圖如下圖)",
+   "text": "mInImAF\n口\nWORLD\n桃花仙境\n妖怪之林",
+   "image": "img/ocr/907e1cb17cc8495a7a3f969f82822433.webp",
+   "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.57hfhdmqlsc7"
+  },
+  {
+   "doc": "故事書任務攻略1~6本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
+   "book": "",
+   "quest": "24 削弱喵怪仙人",
+   "place": "",
+   "before": "找NPC喵怪仙人對話(隱藏地圖如下圖)",
+   "text": "口\n桃花仙境\n妖怪之林2",
+   "image": "img/ocr/42dc6dcd0d3f1cdd53784280507c28ed.webp",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.57hfhdmqlsc7"
   },
   {
@@ -16892,7 +17110,7 @@
    "doc": "故事書任務攻略7~10本 by __zann.s",
    "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
    "book": "",
-   "quest": "失蹤的麋鹿",
+   "quest": "失蹤的麋鹿12/17~1/28",
    "place": "",
    "before": "0 幸福村接任務",
    "text": "聖證快樂~\n進行中的任務\n[活動]失的_MerryChristmas.鹿？（進行中）\n其他\n聖貓咪\n聖快樂！",
@@ -16903,7 +17121,7 @@
    "doc": "故事書任務攻略7~10本 by __zann.s",
    "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
    "book": "",
-   "quest": "失蹤的麋鹿",
+   "quest": "失蹤的麋鹿12/17~1/28",
    "place": "",
    "before": "100等以上才可進入!!",
    "text": "時間旅行者的懷錶\n等級100以上\n為了前往奈市，而想要動時空之門的話，需要時\n間旅行者的懷。前往時間旅行者安迪那裡的話，就\n可以獲得時間旅行者的懷\n任務簡介\n補價！！\n無條件獲得\n時間旅行者的懷1個",
@@ -16914,7 +17132,7 @@
    "doc": "故事書任務攻略7~10本 by __zann.s",
    "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
    "book": "",
-   "quest": "失蹤的麋鹿",
+   "quest": "失蹤的麋鹿12/17~1/28",
    "place": "",
    "before": "1 舊東京-2021年 平凡的村莊入口(綠水靈那張圖)",
    "text": "哭泣的少女\n鹿R\n聰明的少年",
@@ -16925,7 +17143,7 @@
    "doc": "故事書任務攻略7~10本 by __zann.s",
    "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
    "book": "",
-   "quest": "失蹤的麋鹿",
+   "quest": "失蹤的麋鹿12/17~1/28",
    "place": "",
    "before": "2 邪惡氣息的森林2 (巫婆那張 光點下方小樹洞進入)",
    "text": "minI mAF\n口\nWORLD\n咒之林\n邪惡氣息的森林2",
@@ -16936,7 +17154,7 @@
    "doc": "故事書任務攻略7~10本 by __zann.s",
    "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
    "book": "",
-   "quest": "失蹤的麋鹿",
+   "quest": "失蹤的麋鹿12/17~1/28",
    "place": "",
    "before": "樹洞內最上面",
    "text": "鹿 T",
@@ -16947,7 +17165,7 @@
    "doc": "故事書任務攻略7~10本 by __zann.s",
    "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
    "book": "",
-   "quest": "失蹤的麋鹿",
+   "quest": "失蹤的麋鹿12/17~1/28",
    "place": "",
    "before": "3 維多利亞港 建築物中間正上方有繩子上去",
    "text": "mini mAe\nWORLD\n多利亞港\n維多利亞港\n糜鹿H\n閃耀之星\n阿里山的守護者",
@@ -16958,7 +17176,7 @@
    "doc": "故事書任務攻略7~10本 by __zann.s",
    "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
    "book": "",
-   "quest": "失蹤的麋鹿",
+   "quest": "失蹤的麋鹿12/17~1/28",
    "place": "",
    "before": "維多利亞港右下角 搭船去瑞恩",
    "text": "噗洛\n前往瑞恩",
@@ -16969,7 +17187,7 @@
    "doc": "故事書任務攻略7~10本 by __zann.s",
    "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
    "book": "",
-   "quest": "失蹤的麋鹿",
+   "quest": "失蹤的麋鹿12/17~1/28",
    "place": "",
    "before": "回家卷軸 最左邊那棟",
    "text": "瑞恩圖書館\n上級騎士B\n妮諾能",
@@ -16980,7 +17198,7 @@
    "doc": "故事書任務攻略7~10本 by __zann.s",
    "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
    "book": "",
-   "quest": "失蹤的麋鹿",
+   "quest": "失蹤的麋鹿12/17~1/28",
    "place": "",
    "before": "4 .瑞恩圖書館3樓",
    "text": "鹿Y",
@@ -16991,7 +17209,7 @@
    "doc": "故事書任務攻略7~10本 by __zann.s",
    "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
    "book": "",
-   "quest": "失蹤的麋鹿",
+   "quest": "失蹤的麋鹿12/17~1/28",
    "place": "",
    "before": "⛩️拱門旁光點進去>經過雲狐>烏鴉森林2右上方光點>暗夜松林小屋子",
    "text": "minI mAP\nWORLD\n大和區\n暗夜松林\n小星星",
@@ -17002,7 +17220,7 @@
    "doc": "故事書任務攻略7~10本 by __zann.s",
    "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
    "book": "",
-   "quest": "失蹤的麋鹿",
+   "quest": "失蹤的麋鹿12/17~1/28",
    "place": "",
    "before": "⛩️拱門旁光點進去>經過雲狐>烏鴉森林2右上方光點>暗夜松林小屋子",
    "text": "鹿1",
@@ -17013,7 +17231,7 @@
    "doc": "故事書任務攻略7~10本 by __zann.s",
    "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
    "book": "",
-   "quest": "失蹤的麋鹿",
+   "quest": "失蹤的麋鹿12/17~1/28",
    "place": "",
    "before": "回六岔路搭飛機去天空之城找湯瑪斯",
    "text": "湯瑪斯\n結婚禮堂幫手",
@@ -17024,7 +17242,7 @@
    "doc": "故事書任務攻略7~10本 by __zann.s",
    "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
    "book": "",
-   "quest": "失蹤的麋鹿",
+   "quest": "失蹤的麋鹿12/17~1/28",
    "place": "",
    "before": "6 阿莫里亞(結婚小鎮)禮堂上方(有傳點上去)",
    "text": "WORLD\n閃耀之星\n特啤",
@@ -17035,7 +17253,7 @@
    "doc": "故事書任務攻略7~10本 by __zann.s",
    "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
    "book": "",
-   "quest": "失蹤的麋鹿",
+   "quest": "失蹤的麋鹿12/17~1/28",
    "place": "",
    "before": "6 阿莫里亞(結婚小鎮)禮堂上方(有傳點上去)",
    "text": "minI mAP\nWORLD\n阿莫里亞\n阿莫里亞\n閃耀之星\n小星星\n鹿 S\n11\n阿里山的守護者\nOF",
@@ -17046,7 +17264,7 @@
    "doc": "故事書任務攻略7~10本 by __zann.s",
    "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
    "book": "",
-   "quest": "失蹤的麋鹿",
+   "quest": "失蹤的麋鹿12/17~1/28",
    "place": "",
    "before": "7 紅鼻子海盜團基地2(左上角)",
    "text": "閃耀之星\n糜鹿E\n阿里山的守護者",
@@ -17057,7 +17275,7 @@
    "doc": "故事書任務攻略7~10本 by __zann.s",
    "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
    "book": "",
-   "quest": "失蹤的麋鹿",
+   "quest": "失蹤的麋鹿12/17~1/28",
    "place": "",
    "before": "回村搭去嵩山村",
    "text": "你好啊？冒家。旅行愉快？最近我正在幫沒有翅膀的人移動到其他地\n畫，有興趣？然不像船那安全，得乖乖坐好才行，但比船快多了。\n選個你想去的地方吧。\n鶴\n前往桃花仙境（2000整）\n前往嵩山村（2000）",
@@ -17068,7 +17286,7 @@
    "doc": "故事書任務攻略7~10本 by __zann.s",
    "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
    "book": "",
-   "quest": "失蹤的麋鹿",
+   "quest": "失蹤的麋鹿12/17~1/28",
    "place": "",
    "before": "8 石板路3 最右邊 (找鞋子的旁邊)",
    "text": "鹿C",
@@ -17079,7 +17297,7 @@
    "doc": "故事書任務攻略7~10本 by __zann.s",
    "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
    "book": "",
-   "quest": "失蹤的麋鹿",
+   "quest": "失蹤的麋鹿12/17~1/28",
    "place": "",
    "before": "9 水世界-危險海峽1(洞穴的隱藏傳點)",
    "text": "閃耀之星\n鹿S\n阿里山的守護者",
@@ -17090,7 +17308,7 @@
    "doc": "故事書任務攻略7~10本 by __zann.s",
    "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
    "book": "",
-   "quest": "失蹤的麋鹿",
+   "quest": "失蹤的麋鹿12/17~1/28",
    "place": "",
    "before": "10 童話村 月妙上方繩子上去 >小山泉 最上方(山神那張圖)",
    "text": "minI mAP\nWORLD\n童話村\n小山泉\n糜鹿M",
@@ -17101,7 +17319,7 @@
    "doc": "故事書任務攻略7~10本 by __zann.s",
    "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
    "book": "",
-   "quest": "失蹤的麋鹿",
+   "quest": "失蹤的麋鹿12/17~1/28",
    "place": "",
    "before": "11 遺忘的迴廊(拉圖斯右邊) 粉紅色的門按上兩次>往左走到底",
    "text": "55\nLS\n?\n朗耀之星\n阿里山的守護者",
@@ -17112,7 +17330,7 @@
    "doc": "故事書任務攻略7~10本 by __zann.s",
    "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
    "book": "",
-   "quest": "失蹤的麋鹿",
+   "quest": "失蹤的麋鹿12/17~1/28",
    "place": "",
    "before": "11 遺忘的迴廊(拉圖斯右邊) 粉紅色的門按上兩次>往左走到底",
    "text": "耀之星\n鹿A\n小星星\n上級",
@@ -17123,7 +17341,7 @@
    "doc": "故事書任務攻略7~10本 by __zann.s",
    "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
    "book": "",
-   "quest": "失蹤的麋鹿",
+   "quest": "失蹤的麋鹿12/17~1/28",
    "place": "",
    "before": "12 冰原雪域 市集 井口岸上",
    "text": "以我數十年的經\n，我的冶技術\n已經尷火純青了。\n高登\n伯\n皮鞋製造者\n冶煤專家",
@@ -17134,7 +17352,7 @@
    "doc": "故事書任務攻略7~10本 by __zann.s",
    "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
    "book": "",
-   "quest": "失蹤的麋鹿",
+   "quest": "失蹤的麋鹿12/17~1/28",
    "place": "",
    "before": "12 冰原雪域 市集 井口岸上",
    "text": "鹿M",
@@ -17145,7 +17363,7 @@
    "doc": "故事書任務攻略7~10本 by __zann.s",
    "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
    "book": "",
-   "quest": "失蹤的麋鹿",
+   "quest": "失蹤的麋鹿12/17~1/28",
    "place": "",
    "before": "13 冰原雪域 搭黑車 尖銳的絕壁II",
    "text": "鹿R",
@@ -17156,7 +17374,7 @@
    "doc": "故事書任務攻略7~10本 by __zann.s",
    "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
    "book": "",
-   "quest": "失蹤的麋鹿",
+   "quest": "失蹤的麋鹿12/17~1/28",
    "place": "",
    "before": "14 納希沙漠 灼熱沙漠(可疑男子那張)右上角",
    "text": "鹿R",
@@ -17167,7 +17385,7 @@
    "doc": "故事書任務攻略7~10本 by __zann.s",
    "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
    "book": "",
-   "quest": "失蹤的麋鹿",
+   "quest": "失蹤的麋鹿12/17~1/28",
    "place": "",
    "before": "前面任務共獲得14張1.5倍(15分鐘)加倍卷＋14個瞬移石！！！",
    "text": "糜鹿們都找到了？\n取得\n寨鹿1個\n聖證禮物100個\n聖證貓咪\n經驗值2倍券1個\nDROP\n掉落率30%券1個",
@@ -17178,7 +17396,7 @@
    "doc": "故事書任務攻略7~10本 by __zann.s",
    "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
    "book": "",
-   "quest": "失蹤的麋鹿",
+   "quest": "失蹤的麋鹿12/17~1/28",
    "place": "",
    "before": "冷知識 流浪團的帳篷 卡勒奇沙 可以隨機回維多利亞島的村莊 (●'◡'●)",
    "text": "不知道您是如何找到這裡的。但我可以您找對地方了。這裡有納希沙\n漠直達維多利亞島的直達路線。如果您意，我可以特別栽您一程.真的\n想搭乘這條路線？\n卡勒奇沙\n停止對話\n接受\n拒\n卡勤奇沙",
@@ -17189,12 +17407,56 @@
    "doc": "故事書任務攻略7~10本 by __zann.s",
    "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
    "book": "",
-   "quest": "失蹤的麋鹿",
+   "quest": "失蹤的麋鹿12/17~1/28",
    "place": "",
    "before": "冷知識 流浪團的帳篷 卡勒奇沙 可以隨機回維多利亞島的村莊 (●'◡'●)",
    "text": "不過，有雨件事請您務必記住。第一，這條路線是貨物運輸路線，非正\n式路線，所以無法保證會抵達哪個村莊。第二，因為是特別栽您的，所以\n需要花點。手續費需要10000。現在馬上就有出發的運輸船，要\n卡勒奇沙\n搭乘？\n停止對話\n接受\n拒\n卡勤奇",
    "image": "img/ocr/49ffaf4f7947b99f0bd8370f0b302c19.webp",
    "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.izezttrom53o"
+  },
+  {
+   "doc": "故事書任務攻略7~10本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
+   "book": "",
+   "quest": "北極村12/17~1/28",
+   "place": "",
+   "before": "獎勵 冰涼碳酸飲料 x15(補HP,MP30%)， 聖誕禮物 x5",
+   "text": "[每日]北熊羅的夜空巡選\n等級10以上\n攀退村莊外的怪物，北極熊羅羅今晚也能安心觀星\n吧\n極地椽水靈60/60\n極地菇菇60/60",
+   "image": "img/ocr/a9e3c5ac2b9fde1a9741e5d08b78c1d6.webp",
+   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.u21o10beyjb8"
+  },
+  {
+   "doc": "故事書任務攻略7~10本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
+   "book": "",
+   "quest": "北極村12/17~1/28",
+   "place": "",
+   "before": "獎勵 冰涼碳酸飲料 x15(補HP,MP30%)， 聖誕禮物 x5",
+   "text": "北極村\n北極村：極地滑雪營地<小山丘1>\n極地水靈（Lv.10）\n極地菇菇（Lv.10）",
+   "image": "img/ocr/30d41820834446fe68d696ab19f3a8ff.webp",
+   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.u21o10beyjb8"
+  },
+  {
+   "doc": "故事書任務攻略7~10本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
+   "book": "",
+   "quest": "北極村12/17~1/28",
+   "place": "",
+   "before": "獎勵 冰涼碳酸飲料 x15(補HP,MP30%)， 聖誕禮物 x5",
+   "text": "你已經把怪物都撃退了？多了你，今晚可以蠱情欣賞銀河了。\n取得\n冰涼碳酸飮料15個\n北極熊羅羅\n聖誕禮物5個\n經驗值\n2134083+32011（感性追加經值）\n)exp",
+   "image": "img/ocr/673dace95ffdb6dc9ddce3a557006602.webp",
+   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.u21o10beyjb8"
+  },
+  {
+   "doc": "故事書任務攻略7~10本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
+   "book": "",
+   "quest": "北極村12/17~1/28",
+   "place": "",
+   "before": "獎勵",
+   "text": "[每日】北熊普奇的探冰作業\n等級10以上\n收集冰塊材料給北極熊普奇，他能修補冰屋吧\n極地冰木0/30\n冰背殼0/30",
+   "image": "img/ocr/6e7590f0b1f2e58c4753f210f33a9e46.webp",
+   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.u21o10beyjb8"
   },
   {
    "doc": "故事書任務攻略7~10本 by __zann.s",
