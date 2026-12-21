@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T20:54:03.430Z",
+ "updated": "2026-12-21T00:00:36.627Z",
  "sources": [
   {
    "name": "故事書任務攻略1~6本 by __zann.s",
@@ -6594,9 +6594,18 @@
    "doc": "故事書任務攻略7~10本 by __zann.s",
    "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
    "book": "",
+   "quest": "聖誕節活動任務",
+   "place": "",
+   "text": "官網活動網址\nhttps://maplestar.io/zh-tw/update-1217#event-all",
+   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.5odmoih5uplt"
+  },
+  {
+   "doc": "故事書任務攻略7~10本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
+   "book": "",
    "quest": "失蹤的麋鹿12/17~1/28",
    "place": "",
-   "text": "都要靠近麋鹿使用滑鼠點擊",
+   "text": "都要靠近麋鹿使用滑鼠點擊\nDC另一種路線參考\n幸福村>維多利亞港(T)>瑞恩村(Y)>日本神社(I)>天空之城(結婚小鎮)(S)\n>納西沙漠(R)>天空之城>武陵桃園>蒿山村(東方神州)(C)>靈藥幻境(E)\n>海豚>水世界(S)>四角地帶>童話村(M)>玩具城(A)\n>艾靈森林黑車>冰原雪域市集(M)>冰原雪域尖銳的絕壁II(R)>魔法森林(T)>樹洞(神木村)\n>泰拉森林(R)(需100等)>回幸福村",
    "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.izezttrom53o"
   },
   {
@@ -6740,7 +6749,7 @@
    "book": "",
    "quest": "北極村12/17~1/28",
    "place": "",
-   "text": "中間屋子 羅羅的家\n[每日]北極熊羅羅的夜空巡邏\n極地綠水靈 x60 極地菇菇 x60(小山丘1)\n獎勵 冰涼碳酸飲料 x15(補HP,MP30%)， 聖誕禮物 x5\n右下角屋子 普奇的家\n[每日]北極熊普奇的採冰作業\n極地冰積木 x30(極地山谷III)、 冰背殼 x30(極地山谷II，III)\n獎勵 冰涼碳酸飲料 x15(補HP,MP30%)， 聖誕禮物 x5\n右下角屋子 普奇任務\n製作秘密原液\n冬季極地果實、冰泉水、雪花糖各1 (任務道具)\n獎勵 碳酸飲料 30個\n好喝的飲料\n礦泉水 x1 神秘的星星極地冰飲原液 x1",
+   "text": "每隻角色都可以解\n可獲得 經驗值獲得量2%的勳章，暴風成長秘藥x1，時裝極地寶特瓶\n—-----------------------------------------------------------------------------------\n中間屋子 羅羅的家\n[每日]北極熊羅羅的夜空巡邏\n極地綠水靈 x60 極地菇菇 x60(小山丘1)\n獎勵 冰涼碳酸飲料 x15(補HP,MP30%)， 聖誕禮物 x5\n右下角屋子 普奇的家\n[每日]北極熊普奇的採冰作業\n極地冰積木 x30(極地山谷III)、 冰背殼 x30(極地山谷II，III)\n獎勵 冰涼碳酸飲料 x15(補HP,MP30%)， 聖誕禮物 x5\n[每週]北極熊羅羅的星光梯…\n極地星星寶石 x30\n極地瓶蓋 x30",
    "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.u21o10beyjb8"
   },
   {
@@ -6749,8 +6758,71 @@
    "book": "",
    "quest": "北極村12/17~1/28",
    "place": "",
-   "text": "給波奇(左中屋外)",
+   "text": "星星方塊 x30\n極地方塊 x30\n獎勵 經驗2倍卷1張，掉寶30%1張，聖誕禮物 x10\n—------------------------------------------------------------------\n右下角屋子 普奇任務\n製作秘密原液\n冬季極地果實、冰泉水、雪花糖各1 (任務道具)\n獎勵 碳酸飲料 30個\n好喝的飲料\n礦泉水 x1 神秘的星星極地冰飲原液 x1\n給波奇(左中屋外)\n獎勵 碳酸飲料 30個 極地冰飲噴灑1個\n愛護弟弟的北極熊普奇\n極地海豹、星星海豹各50隻(右中光點-極地山谷I/羊腸小徑)",
    "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.u21o10beyjb8"
+  },
+  {
+   "doc": "故事書任務攻略7~10本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
+   "book": "",
+   "quest": "北極村12/17~1/28",
+   "place": "",
+   "text": "獎勵 經驗2倍卷1張\n北極熊波奇的雪橇製造記\n中下方光點\n星星罐、冰霜星星罐各30個(極地滑雪營地<金色>)\n極地綠水靈的鈴鐺10個(極地滑雪營地<黃色>\n極地肥肥的蝴蝶結10個(極地滑雪營地<銀色>)\n獎勵 經驗2倍卷1張 極地飲冰噴灑1個\n鬱悶的北極熊波奇\n溫暖的雪花結晶 x100(極地山谷IV)\n獎勵 經驗2倍卷1張，掉寶30%1張，時裝星星披風\n北極熊波奇的請求\n冬季極地果實 x1\n冰泉水 x1\n星星罐 x50(極地滑雪營地<金色>)",
+   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.u21o10beyjb8"
+  },
+  {
+   "doc": "故事書任務攻略7~10本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
+   "book": "",
+   "quest": "北極村12/17~1/28",
+   "place": "",
+   "text": "獎勵 經驗2倍卷1張\n北極熊波奇的特別飲料\n冬季極地果實 x1\n雪花糖 x1\n冰霜星星罐 x30\n獎勵 碳酸飲料 30個 極地冰飲噴灑1個\n北極熊波奇懇切的請求\n冰泉水 x1\n雪花糖 x1\n極地冰積木 x30(極地山谷III)\n獎勵 經驗2倍卷1張，極地冰飲噴灑1個\n北極熊羅羅的星星\n去中下方光點\n極地星星寶石100個(極地滑雪營地<黃色>)",
+   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.u21o10beyjb8"
+  },
+  {
+   "doc": "故事書任務攻略7~10本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
+   "book": "",
+   "quest": "北極村12/17~1/28",
+   "place": "",
+   "text": "獎勵 碳酸飲料 30個 極地冰飲噴灑1個\n北極熊羅羅觀星記\n極地瓶蓋100個(小山丘1，極地滑雪營地<綠色>)\n獎勵 經驗2倍卷1張，極地冰飲噴灑1個\n北極熊羅羅的天梯1\n星星罐 x50、冰霜星星罐 x50\n獎勵 經驗2倍卷1張，極地冰飲噴灑1個\n北極熊羅羅的天梯2\n星星方塊 x50、極地方塊 x50(右中光點-極地山谷I/羊腸小徑)\n獎勵 北極熊椅、掉寶30%1張、時裝極地帽子\n北極熊兄弟造房記\n冰背殼 x50(極地山谷II，III)\n極地冰積木 x50(極地山谷III)\n霜冰積木 x40(極地石巨人森林)",
+   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.u21o10beyjb8"
+  },
+  {
+   "doc": "故事書任務攻略7~10本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
+   "book": "",
+   "quest": "北極村12/17~1/28",
+   "place": "",
+   "text": "獎勵 冰窖椅 x1，經驗2倍卷 1張",
+   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.u21o10beyjb8"
+  },
+  {
+   "doc": "故事書任務攻略7~10本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
+   "book": "",
+   "quest": "北極村總材料",
+   "place": "",
+   "text": "每日材料（1 份）\n極地冰積木：30 個\n冰背殼：30 個\n極地綠水靈：擊殺 60 隻\n極地菇菇：擊殺 60 隻\n每週材料（1 份）\n極地星星寶石：30 個\n極地瓶蓋：30 個\n星星方塊：30 個\n極地方塊：30 個\n—----------------------------------------------\n總材料（含每日＋每週）\n地圖左半邊\n星星罐：130 個",
+   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.vxfre0xdcp6a"
+  },
+  {
+   "doc": "故事書任務攻略7~10本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
+   "book": "",
+   "quest": "北極村總材料",
+   "place": "",
+   "text": "冰霜星星罐：110 個\n極地肥肥的蝴蝶結：10 個\n極地綠水靈的鈴鐺：10 個\n極地瓶蓋：130 個\n極地星星寶石：130 個\n地圖右半邊\n星星方塊：80 個\n極地方塊：80 個\n冰背殼：80 個\n極地冰積木：110 個\n溫暖的雪花結晶：100 個\n霜冰積木：40 個\n接任務才會掉的道具\n冬季極地果實：3 個 (任務道具)",
+   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.vxfre0xdcp6a"
+  },
+  {
+   "doc": "故事書任務攻略7~10本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
+   "book": "",
+   "quest": "北極村總材料",
+   "place": "",
+   "text": "冰泉水：3 個 (任務道具)\n雪花糖：3 個 (任務道具)\n消耗\n礦泉水：1 個\n任務發放\n神秘的星星極地冰飲原液：1 個 (任務發放道具)\n需擊殺\n極地綠水靈：擊殺 60 隻\n極地菇菇：擊殺 60 隻\n極地海豹：擊殺 50 隻\n星星海豹：擊殺 50 隻",
+   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.vxfre0xdcp6a"
   },
   {
    "doc": "故事書任務攻略7~10本 by __zann.s",
