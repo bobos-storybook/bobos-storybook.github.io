@@ -2453,8 +2453,8 @@
 "tab": "t.6dl2qe9ik6zi",
 "title": "04 卡伊琳的命令",
 "i": 0,
-"hash": "a3b35dc6d52770f4613e4594a1809981",
-"before": "幻影好像有bug建議用其他隻接"
+"hash": "d32ae05e8ea1187dd713a77ad70654cb",
+"before": "盜賊新手任務 裝備欄會爆炸"
 },
 {
 "doc": "故事書任務攻略1~6本 by __zann.s",
@@ -2462,6 +2462,87 @@
 "tab": "t.6dl2qe9ik6zi",
 "title": "04 卡伊琳的命令",
 "i": 1,
+"hash": "5cce59a82591ffe55abba9aca45221aa",
+"before": "跟著箭頭走去海岸草叢區找謝米歐"
+},
+{
+"doc": "故事書任務攻略1~6本 by __zann.s",
+"docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
+"tab": "t.6dl2qe9ik6zi",
+"title": "04 卡伊琳的命令",
+"i": 2,
+"hash": "b259481469ced8f2e2b5b42012b84266",
+"before": "2 狩獵肥肥1 肥肥 x30隻"
+},
+{
+"doc": "故事書任務攻略1~6本 by __zann.s",
+"docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
+"tab": "t.6dl2qe9ik6zi",
+"title": "04 卡伊琳的命令",
+"i": 3,
+"hash": "b4ebda13565fb4cfb49c60850567af00",
+"before": "3 狩獵肥肥2 緞帶肥肥 x30隻"
+},
+{
+"doc": "故事書任務攻略1~6本 by __zann.s",
+"docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
+"tab": "t.6dl2qe9ik6zi",
+"title": "04 卡伊琳的命令",
+"i": 4,
+"hash": "2ebbed66f35e05bda1d316b0d79d838b",
+"before": "4 傳遞豬肉1 豬肉x20(任務道具)[藍色緞帶肥肥]"
+},
+{
+"doc": "故事書任務攻略1~6本 by __zann.s",
+"docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
+"tab": "t.6dl2qe9ik6zi",
+"title": "04 卡伊琳的命令",
+"i": 5,
+"hash": "79c5a25a745b6a3672b5c105a6009725",
+"before": "5 傳遞豬肉2 給湯寶寶(加加旁邊光點)"
+},
+{
+"doc": "故事書任務攻略1~6本 by __zann.s",
+"docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
+"tab": "t.6dl2qe9ik6zi",
+"title": "04 卡伊琳的命令",
+"i": 6,
+"hash": "2282e19c136bcb6a7d5ed65539657d9c",
+"before": "6 豬肉需要香草 滑鼠點擊草藥"
+},
+{
+"doc": "故事書任務攻略1~6本 by __zann.s",
+"docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
+"tab": "t.6dl2qe9ik6zi",
+"title": "04 卡伊琳的命令",
+"i": 7,
+"hash": "3fa0001619e3340bfecec4df44e1dbd2",
+"before": "7 照顧乳牛 普攻敲牧草再點乳牛"
+},
+{
+"doc": "故事書任務攻略1~6本 by __zann.s",
+"docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
+"tab": "t.6dl2qe9ik6zi",
+"title": "04 卡伊琳的命令",
+"i": 8,
+"hash": "9a2b892d16100e482132ee2c1c1c41e9",
+"before": "7 照顧乳牛 普攻敲牧草再點乳牛"
+},
+{
+"doc": "故事書任務攻略1~6本 by __zann.s",
+"docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
+"tab": "t.6dl2qe9ik6zi",
+"title": "04 卡伊琳的命令",
+"i": 9,
+"hash": "e0b6b52ede000523d041d55913ad7d74",
+"before": "8 需要人手的貝恩 去走廊左下角找貝恩"
+},
+{
+"doc": "故事書任務攻略1~6本 by __zann.s",
+"docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
+"tab": "t.6dl2qe9ik6zi",
+"title": "04 卡伊琳的命令",
+"i": 10,
 "hash": "0aa7edab875b2eb6960f57362cfc017f",
 "before": "9 打倒煩人的海星  黃色海星 x30"
 },
@@ -2470,25 +2551,25 @@
 "docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
 "tab": "t.6dl2qe9ik6zi",
 "title": "04 卡伊琳的命令",
-"i": 2,
+"i": 11,
 "hash": "1d4a72b06c4219164d31816e23bd3fd5",
-"before": "10 事情進展得還好嗎?"
+"before": "10 事情進展得還好嗎? 去外面找巴爾特"
 },
 {
 "doc": "故事書任務攻略1~6本 by __zann.s",
 "docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
 "tab": "t.6dl2qe9ik6zi",
 "title": "04 卡伊琳的命令",
-"i": 3,
+"i": 12,
 "hash": "f469bae84e97a8e9ff6d3797751a8986",
-"before": "11 不是瞌睡蟲做的事情嗎?"
+"before": "11 不是瞌睡蟲做的事情嗎? 去黃色星星那張圖找瞌睡蟲"
 },
 {
 "doc": "故事書任務攻略1~6本 by __zann.s",
 "docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
 "tab": "t.6dl2qe9ik6zi",
 "title": "04 卡伊琳的命令",
-"i": 4,
+"i": 13,
 "hash": "42bbb00b53618cb01911543953dc12e1",
 "before": "12 不好意思，剛才打瞌睡了 黃色海星 x50"
 },
@@ -2497,7 +2578,7 @@
 "docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
 "tab": "t.6dl2qe9ik6zi",
 "title": "04 卡伊琳的命令",
-"i": 5,
+"i": 14,
 "hash": "620f03e81572590cbbe180976cb0b07c",
 "before": "13 老學者的囑託1"
 },
@@ -2506,79 +2587,79 @@
 "docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
 "tab": "t.6dl2qe9ik6zi",
 "title": "04 卡伊琳的命令",
-"i": 6,
+"i": 15,
 "hash": "bfca90493e2f73612faa1da8d8fd2387",
-"before": "14 老學者的囑託2 巨大的珍珠 x5"
+"before": "14 老學者的囑託2 下面普攻敲貝殼 巨大的珍珠 x5"
 },
 {
 "doc": "故事書任務攻略1~6本 by __zann.s",
 "docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
 "tab": "t.6dl2qe9ik6zi",
 "title": "04 卡伊琳的命令",
-"i": 7,
+"i": 16,
 "hash": "ef8f8b6f439156a586b8e7eae199af50",
-"before": "15 老學者的囑託3"
+"before": "15 老學者的囑託3 找黑巴克"
 },
 {
 "doc": "故事書任務攻略1~6本 by __zann.s",
 "docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
 "tab": "t.6dl2qe9ik6zi",
 "title": "04 卡伊琳的命令",
-"i": 8,
+"i": 17,
 "hash": "b50ed773a14882424ed3e81b711dc7f5",
-"before": "16 黑巴克的憤怒"
+"before": "16 黑巴克的憤怒 隔壁右邊找萬人迷"
 },
 {
 "doc": "故事書任務攻略1~6本 by __zann.s",
 "docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
 "tab": "t.6dl2qe9ik6zi",
 "title": "04 卡伊琳的命令",
-"i": 9,
-"hash": "08ad16789ab4b4546a1c5cc3d80c6dd4",
-"before": "17 萬人迷的修煉1 百烈玉兔 x30"
+"i": 18,
+"hash": "b6396c83b9cfa253170f57abe9886e98",
+"before": "17 萬人迷的修煉1 百烈玉兔海盜章魚 x30"
 },
 {
 "doc": "故事書任務攻略1~6本 by __zann.s",
 "docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
 "tab": "t.6dl2qe9ik6zi",
 "title": "04 卡伊琳的命令",
-"i": 10,
+"i": 19,
 "hash": "3407c0a2947be6fdddb23dd3b57d947b",
-"before": "18 萬人迷的修煉2 百烈玉兔 x30"
+"before": "18 萬人迷的修煉2 百烈玉兔海盜章魚 x30"
 },
 {
 "doc": "故事書任務攻略1~6本 by __zann.s",
 "docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
 "tab": "t.6dl2qe9ik6zi",
 "title": "04 卡伊琳的命令",
-"i": 11,
+"i": 20,
 "hash": "d2c43f30bc04270ac1ba4d13a4f460d7",
-"before": "19 新的任務"
+"before": "19 新的任務 回去找黑巴克"
 },
 {
 "doc": "故事書任務攻略1~6本 by __zann.s",
 "docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
 "tab": "t.6dl2qe9ik6zi",
 "title": "04 卡伊琳的命令",
-"i": 12,
+"i": 21,
 "hash": "e6b5ec7fedbd78cb08058d015e4c7620",
-"before": "20 負責重要任務的安培爾"
+"before": "20 負責重要任務的安培爾 跟著箭頭走 找安培爾"
 },
 {
 "doc": "故事書任務攻略1~6本 by __zann.s",
 "docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
 "tab": "t.6dl2qe9ik6zi",
 "title": "04 卡伊琳的命令",
-"i": 13,
+"i": 22,
 "hash": "c01a0a76370524d17f6abcb937e6a3fa",
-"before": "21 幫忙找回眼鏡吧 安培爾的眼鏡 x1"
+"before": "21 幫忙找回眼鏡吧 打生氣的海星 安培爾的眼鏡 x1"
 },
 {
 "doc": "故事書任務攻略1~6本 by __zann.s",
 "docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
 "tab": "t.6dl2qe9ik6zi",
 "title": "04 卡伊琳的命令",
-"i": 14,
+"i": 23,
 "hash": "44f0b4fac9f2eb1b17fadb386211a1ee",
 "before": "22 韋爾族王子在哪裡呢?"
 },
@@ -2587,43 +2668,52 @@
 "docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
 "tab": "t.6dl2qe9ik6zi",
 "title": "04 卡伊琳的命令",
-"i": 15,
+"i": 24,
+"hash": "6c413f960e6df558fd8304a03b1c1b9b",
+"before": "順便打水母的身體 x30 解2-06-5"
+},
+{
+"doc": "故事書任務攻略1~6本 by __zann.s",
+"docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
+"tab": "t.6dl2qe9ik6zi",
+"title": "04 卡伊琳的命令",
+"i": 25,
 "hash": "e3f750e22d05d2105bbdba43ed1806fd",
-"before": "23 幫助可憐的海豚"
+"before": "23 幫助可憐的海豚 活力藥水 x1"
 },
 {
 "doc": "故事書任務攻略1~6本 by __zann.s",
 "docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
 "tab": "t.6dl2qe9ik6zi",
 "title": "04 卡伊琳的命令",
-"i": 16,
+"i": 26,
 "hash": "9573988a6cec1b990bed68c02394b0aa",
-"before": "24 韋爾族王子在這裡"
+"before": "24 韋爾族王子在這裡 左邊那張圖 淺海 找安培爾"
 },
 {
 "doc": "故事書任務攻略1~6本 by __zann.s",
 "docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
 "tab": "t.6dl2qe9ik6zi",
 "title": "04 卡伊琳的命令",
-"i": 17,
+"i": 27,
 "hash": "176b6cdbbdeb837bd0239a45e2a7567e",
-"before": "25 王子的囑託1"
+"before": "25 王子的囑託1 打水母掉查理王子的禮物"
 },
 {
 "doc": "故事書任務攻略1~6本 by __zann.s",
 "docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
 "tab": "t.6dl2qe9ik6zi",
 "title": "04 卡伊琳的命令",
-"i": 18,
+"i": 28,
 "hash": "176b6cdbbdeb837bd0239a45e2a7567e",
-"before": "26 王子的囑託1 查理王子的禮物 x1"
+"before": "26 王子的囑託1 查理王子的禮物給卡伊琳"
 },
 {
 "doc": "故事書任務攻略1~6本 by __zann.s",
 "docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
 "tab": "t.6dl2qe9ik6zi",
 "title": "04 卡伊琳的命令",
-"i": 19,
+"i": 29,
 "hash": "b6cd336a584fcddc3d7b5cdf32699d8e",
 "before": "27 卡伊琳的第二個命令"
 },
@@ -2632,7 +2722,7 @@
 "docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
 "tab": "t.6dl2qe9ik6zi",
 "title": "04 卡伊琳的命令",
-"i": 20,
+"i": 30,
 "hash": "ad0a942c83faa783422bd4d7c5e62da5",
 "before": "28 從遠海抓回的奇怪生物 黑暗氣息 x1"
 },
@@ -2641,52 +2731,52 @@
 "docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
 "tab": "t.6dl2qe9ik6zi",
 "title": "04 卡伊琳的命令",
-"i": 21,
+"i": 31,
 "hash": "648680ee81749c71f7c3dbc4e16f99a3",
-"before": "29 邪惡氣息分析 黑暗氣息 x1"
+"before": "29 邪惡氣息分析 碼頭外面左上角找斯托納"
 },
 {
 "doc": "故事書任務攻略1~6本 by __zann.s",
 "docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
 "tab": "t.6dl2qe9ik6zi",
 "title": "04 卡伊琳的命令",
-"i": 22,
+"i": 32,
 "hash": "997771760ebdfda0c85cfebfac7e1ba5",
-"before": "30 瓦蕾莉的危險忠心1 酷水母的身體 x30"
+"before": "酷水母的身體 x30 給小浪海的查理斯"
 },
 {
 "doc": "故事書任務攻略1~6本 by __zann.s",
 "docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
 "tab": "t.6dl2qe9ik6zi",
 "title": "04 卡伊琳的命令",
-"i": 23,
+"i": 33,
 "hash": "47415b6d61799a30f8adc9237b3e0ce7",
-"before": "31 瓦蕾莉的危險忠心2 木妖的眼睛 x1"
+"before": "31 瓦蕾莉的危險忠心2 木妖的眼睛 x1 給查理斯"
 },
 {
 "doc": "故事書任務攻略1~6本 by __zann.s",
 "docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
 "tab": "t.6dl2qe9ik6zi",
 "title": "04 卡伊琳的命令",
-"i": 24,
+"i": 34,
 "hash": "38baaec4643e4f837268262b769de6a5",
-"before": "32 瓦蕾莉的危險忠心3 紅螃蟹鉗 x20"
+"before": "32 瓦蕾莉的危險忠心3 紅螃蟹鉗 x20 給查理斯"
 },
 {
 "doc": "故事書任務攻略1~6本 by __zann.s",
 "docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
 "tab": "t.6dl2qe9ik6zi",
 "title": "04 卡伊琳的命令",
-"i": 25,
+"i": 35,
 "hash": "d159a923903322db5092973e1dce2349",
-"before": "33 斯托納的歎息"
+"before": "33 斯托納的歎息 去黃金海灘 宏螃蟹沙灘找布希"
 },
 {
 "doc": "故事書任務攻略1~6本 by __zann.s",
 "docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
 "tab": "t.6dl2qe9ik6zi",
 "title": "04 卡伊琳的命令",
-"i": 26,
+"i": 36,
 "hash": "92867721aa854cacfc0b7be48632447e",
 "before": "34 布希的委託1 紅螃蟹 x50"
 },
@@ -2695,7 +2785,16 @@
 "docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
 "tab": "t.6dl2qe9ik6zi",
 "title": "04 卡伊琳的命令",
-"i": 27,
+"i": 37,
+"hash": "2fca4e0975c5c5eda6a1d2ca3023bff1",
+"before": "番外 05 娃娃的委託 可可果實 x5"
+},
+{
+"doc": "故事書任務攻略1~6本 by __zann.s",
+"docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
+"tab": "t.6dl2qe9ik6zi",
+"title": "04 卡伊琳的命令",
+"i": 38,
 "hash": "550cdfda776ac4765592a75b111980ce",
 "before": "35 布希的委託2 青螃蟹 x50"
 },
@@ -2704,7 +2803,16 @@
 "docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
 "tab": "t.6dl2qe9ik6zi",
 "title": "04 卡伊琳的命令",
-"i": 28,
+"i": 39,
+"hash": "8f04996ee15bf192d7e2918f45433ce2",
+"before": "順便打 2-06-2 烏龜殼 x30"
+},
+{
+"doc": "故事書任務攻略1~6本 by __zann.s",
+"docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
+"tab": "t.6dl2qe9ik6zi",
+"title": "04 卡伊琳的命令",
+"i": 40,
 "hash": "9cc01ddb8ac0c6ebe85c7b7f7ecebdf7",
 "before": "37 守衛海洋的海盗們 打巨居蟹"
 },
@@ -2723,6 +2831,15 @@
 "tab": "t.o5cbt3mw9emr",
 "title": "05 奇怪的淨水器",
 "i": 1,
+"hash": "aa77c8ce2679787b89b1e0eece7d2688",
+"before": "05 奇怪的淨水器｜墮落城市"
+},
+{
+"doc": "故事書任務攻略1~6本 by __zann.s",
+"docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
+"tab": "t.o5cbt3mw9emr",
+"title": "05 奇怪的淨水器",
+"i": 2,
 "hash": "5bd9e9d04d6527460804b8e6affbe823",
 "before": "1 奇怪的淨水器 藍色藥水 x1"
 },
@@ -2731,7 +2848,7 @@
 "docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
 "tab": "t.o5cbt3mw9emr",
 "title": "05 奇怪的淨水器",
-"i": 2,
+"i": 3,
 "hash": "a00afea985b933120a41d9724e4c4380",
 "before": "2 奇怪的淨水器 活力藥水 x1"
 },
@@ -2740,7 +2857,7 @@
 "docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
 "tab": "t.o5cbt3mw9emr",
 "title": "05 奇怪的淨水器",
-"i": 3,
+"i": 4,
 "hash": "0dc118d0a26e69ee38b90471b298939d",
 "before": "3 奇怪的淨水器 礦泉水 x1"
 },
@@ -2759,6 +2876,15 @@
 "tab": "t.8tu2hvpoz9u0",
 "title": "06 漏洞的鯨魚號",
 "i": 1,
+"hash": "5ec0ec88ce913173059a47f611c6bda5",
+"before": "1 漏洞的鯨魚號"
+},
+{
+"doc": "故事書任務攻略1~6本 by __zann.s",
+"docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
+"tab": "t.8tu2hvpoz9u0",
+"title": "06 漏洞的鯨魚號",
+"i": 2,
 "hash": "aa8f07062a4feb5e36059ce7a2b1b989",
 "before": "2 製作阿膠 烏龜殼 x30"
 },
@@ -2767,7 +2893,7 @@
 "docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
 "tab": "t.8tu2hvpoz9u0",
 "title": "06 漏洞的鯨魚號",
-"i": 2,
+"i": 3,
 "hash": "6123ced35152f707b0fbfa17cce096b1",
 "before": "3 給寶妮帶去阿膠吧 膠水 x1"
 },
@@ -2776,9 +2902,54 @@
 "docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
 "tab": "t.8tu2hvpoz9u0",
 "title": "06 漏洞的鯨魚號",
-"i": 3,
+"i": 4,
 "hash": "a108dd32dfcf00e0134bddc26b5bd1b5",
-"before": "5 麗德大嬸的鯨魚號打掃"
+"before": "5 麗德大嬸的鯨魚號打掃 水母的身體 x30[酷水母]"
+},
+{
+"doc": "故事書任務攻略1~6本 by __zann.s",
+"docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
+"tab": "t.ncespt2rfxuv",
+"title": "「06 漏洞的鯨魚號」的副本",
+"i": 0,
+"hash": "fc94fffa0215a7c35ddfdd984e47d0fe",
+"before": "06 漏洞的鯨魚號｜墮落城市"
+},
+{
+"doc": "故事書任務攻略1~6本 by __zann.s",
+"docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
+"tab": "t.ncespt2rfxuv",
+"title": "「06 漏洞的鯨魚號」的副本",
+"i": 1,
+"hash": "5ec0ec88ce913173059a47f611c6bda5",
+"before": "1 漏洞的鯨魚號"
+},
+{
+"doc": "故事書任務攻略1~6本 by __zann.s",
+"docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
+"tab": "t.ncespt2rfxuv",
+"title": "「06 漏洞的鯨魚號」的副本",
+"i": 2,
+"hash": "aa8f07062a4feb5e36059ce7a2b1b989",
+"before": "2 製作阿膠 烏龜殼 x30"
+},
+{
+"doc": "故事書任務攻略1~6本 by __zann.s",
+"docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
+"tab": "t.ncespt2rfxuv",
+"title": "「06 漏洞的鯨魚號」的副本",
+"i": 3,
+"hash": "6123ced35152f707b0fbfa17cce096b1",
+"before": "3 給寶妮帶去阿膠吧 膠水 x1"
+},
+{
+"doc": "故事書任務攻略1~6本 by __zann.s",
+"docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
+"tab": "t.ncespt2rfxuv",
+"title": "「06 漏洞的鯨魚號」的副本",
+"i": 4,
+"hash": "a108dd32dfcf00e0134bddc26b5bd1b5",
+"before": "5 麗德大嬸的鯨魚號打掃 水母的身體 x30[酷水母]"
 },
 {
 "doc": "故事書任務攻略1~6本 by __zann.s",
@@ -5865,7 +6036,7 @@
 "title": "北極村12/17~1/28",
 "i": 0,
 "hash": "b1fa87ccdedc524160807f16bdb351b6",
-"before": "可獲得 經驗值獲得量2%的勳章，暴風成長秘藥x1，時裝極地寶特瓶"
+"before": "可獲得 經驗值獲得量2%的勳章，暴風成長秘藥x1，時裝極地冰飲寶特瓶"
 },
 {
 "doc": "故事書任務攻略7~10本 by __zann.s",
@@ -5874,7 +6045,7 @@
 "title": "北極村12/17~1/28",
 "i": 1,
 "hash": "35763075665d7af780ddb072b91d2e25",
-"before": "可獲得 經驗值獲得量2%的勳章，暴風成長秘藥x1，時裝極地寶特瓶"
+"before": "可獲得 經驗值獲得量2%的勳章，暴風成長秘藥x1，時裝極地冰飲寶特瓶"
 },
 {
 "doc": "故事書任務攻略7~10本 by __zann.s",

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T17:16:21.380Z",
+ "updated": "2026-12-22T19:35:46.092Z",
  "sources": [
   {
    "name": "故事書任務攻略1~6本 by __zann.s",
@@ -6785,7 +6785,7 @@
    "book": "",
    "quest": "北極村12/17~1/28",
    "place": "",
-   "text": "每隻角色都可以解拿秘藥(滑雪板不用解)\n可獲得 經驗值獲得量2%的勳章，暴風成長秘藥x1，時裝極地寶特瓶\n—-----------------------------------------------------------------------------------\n中間屋子 羅羅的家\n[每日]北極熊羅羅的夜空巡邏\n極地綠水靈 x60 極地菇菇 x60(小山丘1)\n獎勵 冰涼碳酸飲料 x15(補HP,MP30%)， 聖誕禮物 x5\n右下角屋子 普奇的家\n[每日]北極熊普奇的採冰作業\n極地冰積木 x30(極地山谷III)、 冰背殼 x30(極地山谷II，III)\n獎勵 冰涼碳酸飲料 x15(補HP,MP30%)， 聖誕禮物 x5\n[每週]北極熊羅羅的星光梯…\n極地星星寶石 x30\n極地瓶蓋 x30",
+   "text": "每隻角色都可以解拿秘藥(滑雪板不用解)\n可獲得 經驗值獲得量2%的勳章，暴風成長秘藥x1，時裝極地冰飲寶特瓶\n—-----------------------------------------------------------------------------------\n中間屋子 羅羅的家\n[每日]北極熊羅羅的夜空巡邏\n極地綠水靈 x60 極地菇菇 x60(小山丘1)\n獎勵 冰涼碳酸飲料 x15(補HP,MP30%)， 聖誕禮物 x5\n右下角屋子 普奇的家\n[每日]北極熊普奇的採冰作業\n極地冰積木 x30(極地山谷III)、 冰背殼 x30(極地山谷II，III)\n獎勵 冰涼碳酸飲料 x15(補HP,MP30%)， 聖誕禮物 x5\n[每週]北極熊羅羅的星光梯…\n極地星星寶石 x30\n極地瓶蓋 x30",
    "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.u21o10beyjb8"
   },
   {
@@ -6839,7 +6839,7 @@
    "book": "",
    "quest": "北極村總材料",
    "place": "",
-   "text": "每日材料（1 份）\n極地冰積木：30 個\n冰背殼：30 個\n極地綠水靈：擊殺 60 隻\n極地菇菇：擊殺 60 隻\n每週材料（1 份）\n極地星星寶石：30 個\n極地瓶蓋：30 個\n星星方塊：30 個\n極地方塊：30 個\n—----------------------------------------------\n總材料（含每日＋每週）\n地圖左半邊\n星星罐：130 個",
+   "text": "每日材料（1 份）\n極地冰積木：30 個\n冰背殼：30 個\n極地綠水靈：擊殺 60 隻\n極地菇菇：擊殺 60 隻\n每週材料（1 份）\n極地星星寶石：30 個\n極地瓶蓋：30 個\n星星方塊：30 個\n極地方塊：30 個\n—----------------------------------------------\n總材料（不含每日每週）\n地圖左半邊\n• 星星罐：130 個",
    "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.vxfre0xdcp6a"
   },
   {
@@ -6848,7 +6848,7 @@
    "book": "",
    "quest": "北極村總材料",
    "place": "",
-   "text": "冰霜星星罐：110 個\n極地肥肥的蝴蝶結：10 個\n極地綠水靈的鈴鐺：10 個\n極地瓶蓋：130 個\n極地星星寶石：130 個\n地圖右半邊\n星星方塊：80 個\n極地方塊：80 個\n冰背殼：80 個\n極地冰積木：110 個\n溫暖的雪花結晶：100 個\n霜冰積木：40 個\n接任務才會掉的道具\n冬季極地果實：3 個 (任務道具)",
+   "text": "• 冰霜星星罐：110 個\n• 極地肥肥的蝴蝶結：10 個\n• 極地綠水靈的鈴鐺：10 個\n• 極地瓶蓋：100 個\n• 極地星星寶石：100 個\n地圖右半邊\n• 星星方塊：50 個\n• 極地方塊：50 個\n• 冰背殼：50 個\n• 極地冰積木：80 個\n• 溫暖的雪花結晶：100 個\n• 霜冰積木：40 個\n接任務才會掉的道具\n• 冬季極地果實：3 個（任務道具）",
    "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.vxfre0xdcp6a"
   },
   {
@@ -6857,7 +6857,7 @@
    "book": "",
    "quest": "北極村總材料",
    "place": "",
-   "text": "冰泉水：3 個 (任務道具)\n雪花糖：3 個 (任務道具)\n消耗\n礦泉水：1 個\n任務發放\n神秘的星星極地冰飲原液：1 個 (任務發放道具)\n需擊殺\n極地綠水靈：擊殺 60 隻\n極地菇菇：擊殺 60 隻\n極地海豹：擊殺 50 隻\n星星海豹：擊殺 50 隻",
+   "text": "• 冰泉水：3 個（任務道具）\n• 雪花糖：3 個（任務道具）\n消耗\n• 礦泉水：1 個\n任務發放\n• 神秘的星星極地冰飲原液：1 個（任務發放道具）\n需擊殺\n• 極地海豹：擊殺 50 隻\n• 星星海豹：擊殺 50 隻",
    "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.vxfre0xdcp6a"
   },
   {
@@ -13390,9 +13390,108 @@
    "book": "",
    "quest": "04 卡伊琳的命令",
    "place": "",
-   "before": "幻影好像有bug建議用其他隻接",
-   "text": "第2本·鯨魚號·Lv.10以上\n故事順序\n卡伊琳的命令\n開讀完罪的任務\n5/37\n卡伊琳的命令\n狩肥肥1\n狩肥肥2\n傳豬肉1\n傅豬肉2\n豬肉需要香草\n照乳牛\n需要人手的具恩\n故事摘要\n打倒人的海星\n這個故事還沒有結束。完成剩下的所有任務後\n10事情進展得還好哦？\n故事的大網就會記錄在這裡。\n11\n不是瞌睡做的事情嗎？\n12\n不好意思，剛才打瞌睡了\n13\n老學者的託1\n14老學者的託2\n15老學者的喝3\n返回目錄\n16黑巴克的慎怒",
-   "image": "img/ocr/a3b35dc6d52770f4613e4594a1809981.webp",
+   "before": "盜賊新手任務 裝備欄會爆炸",
+   "text": "第2本·鯨魚號·Lv.10以上\n故事順序\n卡伊琳的命令\n開完華的任務\n37/37\n卡伊琳的命合\n特肥肥1\n狩狐肥肥2\n傳豬肉1\n傅退豬肉2\n豬肉需要香草\nCLEAR\n照乳牛\n需要人手的具恩\n故事摘要\n打倒人的海星\n奉船長卡伊琳之命謝米歐的冒險家，答鹿\n10\n事情進展得還好？\n了湯寶寶、具恩、瞌睡費、老學者等鯨魚號船員\n11\n不是睦睡做的事情嗎？\n的請求，也完成了舒林茲的修燥。在助亞伯\n不好意思，剛打瞌睡了\n時，冒家找到了因魔力不足而成海豚模樣的\n13\n老學者的1\n鯨族王子夏爾，代替害蓋的夏爾把禮物送給卡\n14\n老學者的2\n伊琳。在答應追隨卡伊琳的瓦萊莉的請求時，還\n15\n老學者的託3\n返回目錄\n16\n黑巴克的慎怒",
+   "image": "img/ocr/d32ae05e8ea1187dd713a77ad70654cb.webp",
+   "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.6dl2qe9ik6zi"
+  },
+  {
+   "doc": "故事書任務攻略1~6本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
+   "book": "",
+   "quest": "04 卡伊琳的命令",
+   "place": "",
+   "before": "跟著箭頭走去海岸草叢區找謝米歐",
+   "text": "卡伊琳的命命\n等10以上\n卡伊琳那裡接受了要去助負責鯨魚號食情況的\n謝米歐的命令。然想指使我做困難一點的事情，\n但因為等級低只能做那種程度的事情。去找海岸草\n區的謝米歌。\n補價！！\n經驗值248\n無條件獲得\n褐色洛基頭巾1個",
+   "image": "img/ocr/5cce59a82591ffe55abba9aca45221aa.webp",
+   "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.6dl2qe9ik6zi"
+  },
+  {
+   "doc": "故事書任務攻略1~6本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
+   "book": "",
+   "quest": "04 卡伊琳的命令",
+   "place": "",
+   "before": "2 狩獵肥肥1 肥肥 x30隻",
+   "text": "狩肥肥1\n等級10以上\n去助謝米歐鯨魚號海邊狩肥肥吧。教訓胡用的\n肥肥就可以了。\n挑選胡鬧的肥肥30售教訓一下，就可以了吧？\n任務簡介\n肥肥0/30\n補價！！\n經值559",
+   "image": "img/ocr/b259481469ced8f2e2b5b42012b84266.webp",
+   "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.6dl2qe9ik6zi"
+  },
+  {
+   "doc": "故事書任務攻略1~6本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
+   "book": "",
+   "quest": "04 卡伊琳的命令",
+   "place": "",
+   "before": "3 狩獵肥肥2 緞帶肥肥 x30隻",
+   "text": "狩肥肥2\n等級10以上\n這次接受了打帶肥肥的任務。竟然一直都是猜怎\n看都覺得很不像話？那也是因為已經開始的事了\n就謝米歐吧。\n任務簡介\n鍛帶肥肥0/30",
+   "image": "img/ocr/b4ebda13565fb4cfb49c60850567af00.webp",
+   "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.6dl2qe9ik6zi"
+  },
+  {
+   "doc": "故事書任務攻略1~6本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
+   "book": "",
+   "quest": "04 卡伊琳的命令",
+   "place": "",
+   "before": "4 傳遞豬肉1 豬肉x20(任務道具)[藍色緞帶肥肥]",
+   "text": "傳退豬肉1\n等級10以上\n雖然抱持著一絲希望·果然是·接受了消減藍色\n帶肥肥，獲得到了肉的任務。\n消減藍色帶肥肥後，把豬肉20個拿去給謝米歐吧。\n任務簡介\n豬肉0/20",
+   "image": "img/ocr/2ebbed66f35e05bda1d316b0d79d838b.webp",
+   "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.6dl2qe9ik6zi"
+  },
+  {
+   "doc": "故事書任務攻略1~6本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
+   "book": "",
+   "quest": "04 卡伊琳的命令",
+   "place": "",
+   "before": "5 傳遞豬肉2 給湯寶寶(加加旁邊光點)",
+   "text": "博退豬肉2\n等級10以上\n米歐去跟鯨魚號最好的料理師溫寶寶拜一下\n把豬肉好好地包裝後拿給我了。溫實實在鯨魚號的餐\n廊中。",
+   "image": "img/ocr/79c5a25a745b6a3672b5c105a6009725.webp",
+   "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.6dl2qe9ik6zi"
+  },
+  {
+   "doc": "故事書任務攻略1~6本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
+   "book": "",
+   "quest": "04 卡伊琳的命令",
+   "place": "",
+   "before": "6 豬肉需要香草 滑鼠點擊草藥",
+   "text": "豬肉需要香草\n等級10以上\n湯寶實最高級肉料理需要搭配的調料，委我去\n探集在肥肥牧場的植物，中獲得藥草菜1個。\n肥肥牧場的香草，點擎就可以探取了。\n任務簡介\n藥草葉0/1",
+   "image": "img/ocr/2282e19c136bcb6a7d5ed65539657d9c.webp",
+   "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.6dl2qe9ik6zi"
+  },
+  {
+   "doc": "故事書任務攻略1~6本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
+   "book": "",
+   "quest": "04 卡伊琳的命令",
+   "place": "",
+   "before": "7 照顧乳牛 普攻敲牧草再點乳牛",
+   "text": "照顧乳牛\n等級10以上\n渴寶實香草是了，但以後叫我不僅要看也要看\n牛。\n任務簡介\n給小乳牛食乾草\n母牛的牛乳0/1",
+   "image": "img/ocr/3fa0001619e3340bfecec4df44e1dbd2.webp",
+   "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.6dl2qe9ik6zi"
+  },
+  {
+   "doc": "故事書任務攻略1~6本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
+   "book": "",
+   "quest": "04 卡伊琳的命令",
+   "place": "",
+   "before": "7 照顧乳牛 普攻敲牧草再點乳牛",
+   "text": "靈清漯工33/100\n青龍完全攻略玻\n土龍0/30\n德大的鯨魚號打\n小乳牛吃飯後，母牛給了牛奶。\n水母的身0/30\n照乳牛\n乳牛\n母牛的牛乳1/1\n停止對話\n確",
+   "image": "img/ocr/9a2b892d16100e482132ee2c1c1c41e9.webp",
+   "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.6dl2qe9ik6zi"
+  },
+  {
+   "doc": "故事書任務攻略1~6本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
+   "book": "",
+   "quest": "04 卡伊琳的命令",
+   "place": "",
+   "before": "8 需要人手的貝恩 去走廊左下角找貝恩",
+   "text": "需要人手的見恩\n等級10以上\n湯寶寶去找連飯都遺來不及吃的具恩拜他傅達食品\n為了工作連．都還來不及吃給具恩帶去便當。",
+   "image": "img/ocr/e0b6b52ede000523d041d55913ad7d74.webp",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.6dl2qe9ik6zi"
   },
   {
@@ -13412,7 +13511,7 @@
    "book": "",
    "quest": "04 卡伊琳的命令",
    "place": "",
-   "before": "10 事情進展得還好嗎?",
+   "before": "10 事情進展得還好嗎? 去外面找巴爾特",
    "text": "+1\n事情進展得還好？\n等級10以上\n本來視像海星這樣怪物的妨是巴爾特負青的事情\n但這吵的話巴爾特肯定是在玩，所以叫巴爾特\n去看一下。\n去找巴爾特看看吧。\n任務簡介\n補價！!！\n經值298\n無條件獲得\n任榜提醒\n放集",
    "image": "img/ocr/1d4a72b06c4219164d31816e23bd3fd5.webp",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.6dl2qe9ik6zi"
@@ -13423,7 +13522,7 @@
    "book": "",
    "quest": "04 卡伊琳的命令",
    "place": "",
-   "before": "11 不是瞌睡蟲做的事情嗎?",
+   "before": "11 不是瞌睡蟲做的事情嗎? 去黃色星星那張圖找瞌睡蟲",
    "text": "+\n不是睡做的事情？\n等級10以上\n去找瞌睡顯教訓一下吧。喜睡覺的瞌睡顯肯定在白\n色波浪碼頭熟睡當中。\n任務簡介\n補價！！\n經值298\n無條件獲得\n任榜提醒\n放集",
    "image": "img/ocr/f469bae84e97a8e9ff6d3797751a8986.webp",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.6dl2qe9ik6zi"
@@ -13456,7 +13555,7 @@
    "book": "",
    "quest": "04 卡伊琳的命令",
    "place": "",
-   "before": "14 老學者的囑託2 巨大的珍珠 x5",
+   "before": "14 老學者的囑託2 下面普攻敲貝殼 巨大的珍珠 x5",
    "text": "+\n老學者的囑2\n等級10以上\n老學者不是自己小，而是要做的事情太多了。\n問了他是什工作，注視著發光的珠子是老學者的任\n務··老學者還發光珠子的動力是珍珠，由於珍珠不\n，叫我忙去找回。\n珍珠可在動力機房的珍珠貝殼上找到。\n任務簡介\n巨大的珍珠0/5\n補價！！\n經值358\n放萊",
    "image": "img/ocr/bfca90493e2f73612faa1da8d8fd2387.webp",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.6dl2qe9ik6zi"
@@ -13467,7 +13566,7 @@
    "book": "",
    "quest": "04 卡伊琳的命令",
    "place": "",
-   "before": "15 老學者的囑託3",
+   "before": "15 老學者的囑託3 找黑巴克",
    "text": "老學者的囑3\n等級10以上\n老學者把自己努力完成任務的事實，傳達給在會室\n的黑巴克。去找會室的黑巴克告老學者之誠實的\n模樣。\n任務簡介\n補價！！\n經值429\n任榜提能\n放集",
    "image": "img/ocr/ef8f8b6f439156a586b8e7eae199af50.webp",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.6dl2qe9ik6zi"
@@ -13478,7 +13577,7 @@
    "book": "",
    "quest": "04 卡伊琳的命令",
    "place": "",
-   "before": "16 黑巴克的憤怒",
+   "before": "16 黑巴克的憤怒 隔壁右邊找萬人迷",
    "text": "黑巴克的怒\n等級10以上\n去找黑巴克傳告老學者的故事，他都不，就生氣\n地我怎都沒有肌肉呢。·肌肉有那重要？\n黑巴克不能容忍虛弱的海盜，要訓一下去找萬\n人迷看看吧\n任務簡介\n補價！！\n經值429\n土榜提配\n放",
    "image": "img/ocr/b50ed773a14882424ed3e81b711dc7f5.webp",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.6dl2qe9ik6zi"
@@ -13489,9 +13588,9 @@
    "book": "",
    "quest": "04 卡伊琳的命令",
    "place": "",
-   "before": "17 萬人迷的修煉1 百烈玉兔 x30",
-   "text": "+1\n萬人迷的修1\n等級10以上\n萬人迷派我去修場。\n首次修開始是與百烈玉兔的對決。\n萬人迷要與百烈玉兔30門一下。\n任務簡介\n百烈玉兔0/30\n補價！！\n經值1，073\n任榜提能\n放集",
-   "image": "img/ocr/08ad16789ab4b4546a1c5cc3d80c6dd4.webp",
+   "before": "17 萬人迷的修煉1 百烈玉兔海盜章魚 x30",
+   "text": "萬人迷的修煉1\n等級10以上\n萬人迷派我去修場。\n首次修燎開始是輿百烈玉兔的對決。\n萬人迷要輿百烈玉兔30售門一下。\n任務簡介\n海盜章魚5/30",
+   "image": "img/ocr/b6396c83b9cfa253170f57abe9886e98.webp",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.6dl2qe9ik6zi"
   },
   {
@@ -13500,7 +13599,7 @@
    "book": "",
    "quest": "04 卡伊琳的命令",
    "place": "",
-   "before": "18 萬人迷的修煉2 百烈玉兔 x30",
+   "before": "18 萬人迷的修煉2 百烈玉兔海盜章魚 x30",
    "text": "萬人迷的修2\n等級10以上\n這次也是與百烈玉兔的對決。\n跟前不久的感覺不太一樣啊·？這次不會是輕的吧\n萬人迷要與百烈玉兔30門一下。\n任務簡介\n補價！！\n經值1，288\n任榜提醒\n放萊",
    "image": "img/ocr/3407c0a2947be6fdddb23dd3b57d947b.webp",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.6dl2qe9ik6zi"
@@ -13511,7 +13610,7 @@
    "book": "",
    "quest": "04 卡伊琳的命令",
    "place": "",
-   "before": "19 新的任務",
+   "before": "19 新的任務 回去找黑巴克",
    "text": "新的任務\n等級10以上\n與萬人迷的修圓滿完成了。萬人迷要跟黑巴克報\n告這段期間的修過程。給黑巴克炫耀一下吧？\n任務簡介\n補價！！\n經值618\n無條件獲得\n任榜提醒\n放集",
    "image": "img/ocr/d2c43f30bc04270ac1ba4d13a4f460d7.webp",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.6dl2qe9ik6zi"
@@ -13522,7 +13621,7 @@
    "book": "",
    "quest": "04 卡伊琳的命令",
    "place": "",
-   "before": "20 負責重要任務的安培爾",
+   "before": "20 負責重要任務的安培爾 跟著箭頭走 找安培爾",
    "text": "負重要任務的安培爾\n等級10以上\n黑巴克對完成修後出來的樣子很滿意，所以分配任\n務了。這次任務是幫助任重要任務的安培爾·去\n找淺海的安培爾。\n安培爾是很有能力的船員。\n任務簡介\n補價！！\n經值618\n無條件獲得\n任榜提醒\n放萊",
    "image": "img/ocr/e6b5ec7fedbd78cb08058d015e4c7620.webp",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.6dl2qe9ik6zi"
@@ -13533,7 +13632,7 @@
    "book": "",
    "quest": "04 卡伊琳的命令",
    "place": "",
-   "before": "21 幫忙找回眼鏡吧 安培爾的眼鏡 x1",
+   "before": "21 幫忙找回眼鏡吧 打生氣的海星 安培爾的眼鏡 x1",
    "text": "+1\n幫忙找回眼鏡吧\n等級20以上\n不是很有能力·哪有什能力啊，被海星走眼\n鏡在地上爬的寒心模樣。應該是生氣的海星的所作所\n為·\n首先要找回眼鏡。\n任務簡介\n安培爾的眼鏡1/1\n補價！！\n經值618\n任榜提醒\n放萊",
    "image": "img/ocr/c01a0a76370524d17f6abcb937e6a3fa.webp",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.6dl2qe9ik6zi"
@@ -13555,7 +13654,18 @@
    "book": "",
    "quest": "04 卡伊琳的命令",
    "place": "",
-   "before": "23 幫助可憐的海豚",
+   "before": "順便打水母的身體 x30 解2-06-5",
+   "text": "mInImAF\n口\nWORLD\n北極旅行者\n海岸\n小浪海\n查理斯",
+   "image": "img/ocr/6c413f960e6df558fd8304a03b1c1b9b.webp",
+   "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.6dl2qe9ik6zi"
+  },
+  {
+   "doc": "故事書任務攻略1~6本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
+   "book": "",
+   "quest": "04 卡伊琳的命令",
+   "place": "",
+   "before": "23 幫助可憐的海豚 活力藥水 x1",
    "text": "助可的海豚\n等級20以上\n不明的海豚自己就是章爾族王子。因為缺少魔力才\n不能變身。能不能幫王子找個魔力藥水一瓶呢？\n活力藥水在附近雜貨店就能買到。\n任務簡介\n濃縮活力藥水0/1\n補價！！\n一7A\n任榜提配\n放集",
    "image": "img/ocr/e3f750e22d05d2105bbdba43ed1806fd.webp",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.6dl2qe9ik6zi"
@@ -13566,7 +13676,7 @@
    "book": "",
    "quest": "04 卡伊琳的命令",
    "place": "",
-   "before": "24 韋爾族王子在這裡",
+   "before": "24 韋爾族王子在這裡 左邊那張圖 淺海 找安培爾",
    "text": "+1\n章爾族王子在這裡\n等級20以上\n要來找查理斯王子，轉告給安培爾吧。\n任務簡介\n補價！！\n經值1,830\n任榜提醒\n放萊",
    "image": "img/ocr/9573988a6cec1b990bed68c02394b0aa.webp",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.6dl2qe9ik6zi"
@@ -13577,7 +13687,7 @@
    "book": "",
    "quest": "04 卡伊琳的命令",
    "place": "",
-   "before": "25 王子的囑託1",
+   "before": "25 王子的囑託1 打水母掉查理王子的禮物",
    "text": "+\n王子的囑1\n等級20以上\n查理斯王子遠海來到這裡，感覺很疲的樣子啊\n況且為了卡伊琳所備的禮物都丟在海水裡了，很沮\n喪的樣子幫查理斯王子打倒水母找回為了卡伊琳\n所準備的禮物吧。\n任務簡介\n查理王子的禮物0/1\n補價！！\n經值2.003\n放萊",
    "image": "img/ocr/176b6cdbbdeb837bd0239a45e2a7567e.webp",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.6dl2qe9ik6zi"
@@ -13588,7 +13698,7 @@
    "book": "",
    "quest": "04 卡伊琳的命令",
    "place": "",
-   "before": "26 王子的囑託1 查理王子的禮物 x1",
+   "before": "26 王子的囑託1 查理王子的禮物給卡伊琳",
    "text": "+\n王子的囑1\n等級20以上\n查理斯王子遠海來到這裡，感覺很疲的樣子啊\n況且為了卡伊琳所備的禮物都丟在海水裡了，很沮\n喪的樣子幫查理斯王子打倒水母找回為了卡伊琳\n所準備的禮物吧。\n任務簡介\n查理王子的禮物0/1\n補價！！\n經值2.003\n放萊",
    "image": "img/ocr/176b6cdbbdeb837bd0239a45e2a7567e.webp",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.6dl2qe9ik6zi"
@@ -13621,7 +13731,7 @@
    "book": "",
    "quest": "04 卡伊琳的命令",
    "place": "",
-   "before": "29 邪惡氣息分析 黑暗氣息 x1",
+   "before": "29 邪惡氣息分析 碼頭外面左上角找斯托納",
    "text": "+\n邪惡氣息分析\n等級20以上\n盲俠分析這氣息是斯托納的角色，鑲魚號碼頭斯\n託納助分析這邪惡氣息。\n任務簡介\n黑暗氣息1/1\n補價！!\n一估1\n土榜提能\n放萊",
    "image": "img/ocr/648680ee81749c71f7c3dbc4e16f99a3.webp",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.6dl2qe9ik6zi"
@@ -13632,7 +13742,7 @@
    "book": "",
    "quest": "04 卡伊琳的命令",
    "place": "",
-   "before": "30 瓦蕾莉的危險忠心1 酷水母的身體 x30",
+   "before": "酷水母的身體 x30 給小浪海的查理斯",
    "text": "瓦蕾莉的危忠心\n等級20以上\n瓦蕾莉的危忠心1\n到前不久查理斯王子向卡伊琳告白的消息後，表示\n很氣憤的瓦蕾莉！不太喜歡有人靠近尊敬的卡伊琳樣\n子。\n瓦蕾莉要確喜歡卡伊琳的人是不是小鬼，給查\n理斯王子帶去巨浪中樓息的酷水母的身體\n任務簡介\n酷水母的身體0/30\n補價！！\n經值2.884\n任榜提醒\n放萊",
    "image": "img/ocr/997771760ebdfda0c85cfebfac7e1ba5.webp",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.6dl2qe9ik6zi"
@@ -13643,7 +13753,7 @@
    "book": "",
    "quest": "04 卡伊琳的命令",
    "place": "",
-   "before": "31 瓦蕾莉的危險忠心2 木妖的眼睛 x1",
+   "before": "31 瓦蕾莉的危險忠心2 木妖的眼睛 x1 給查理斯",
    "text": "瓦蕾莉的危忠心\n等級20以上\n瓦雷莉的危忠心2\n這些還不能測試出來，瓦蕾莉這次找到可怕的木妖\n的眼睛給查理斯看吧。\n到瓦蕾莉的海岸找找木妖的眼球吧。尋找過程中放案\n的話，就等於是放案任務，得要重新開始啊\n任務簡介\n木妖的眼睛0/1\n補價！！\n經值3.461\n任榜提醒\n放集",
    "image": "img/ocr/47415b6d61799a30f8adc9237b3e0ce7.webp",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.6dl2qe9ik6zi"
@@ -13654,7 +13764,7 @@
    "book": "",
    "quest": "04 卡伊琳的命令",
    "place": "",
-   "before": "32 瓦蕾莉的危險忠心3 紅螃蟹鉗 x20",
+   "before": "32 瓦蕾莉的危險忠心3 紅螃蟹鉗 x20 給查理斯",
    "text": "+\n瓦蕾莉的危忠心\n等級20以上\n瓦蕾莉的危忠心3\n憤怒的瓦蕾莉拜這次找到的紅螃蟹要對查理斯\n王子狠狠地揭疤。不喜歡他，然是可以理解的，\n不遍必須要那樣？\n任務簡介\n紅螃蟹0/20\n補價！！\n一01\n放",
    "image": "img/ocr/38baaec4643e4f837268262b769de6a5.webp",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.6dl2qe9ik6zi"
@@ -13665,7 +13775,7 @@
    "book": "",
    "quest": "04 卡伊琳的命令",
    "place": "",
-   "before": "33 斯托納的歎息",
+   "before": "33 斯托納的歎息 去黃金海灘 宏螃蟹沙灘找布希",
    "text": "斯托納的欺息\n等級20以上\n斯托納果然斯托納不要被瓦蕾莉朦，把自己的\n事情做好即可，布希需要找助的人，就去那裡看看\n如何。\n去見布希吧。布希到紅螃蟹沙就能見到了。\n任務簡介\n補價！！\n經值1，661\n無條件獲得\n任榜提醒\n放萊",
    "image": "img/ocr/d159a923903322db5092973e1dce2349.webp",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.6dl2qe9ik6zi"
@@ -13687,9 +13797,31 @@
    "book": "",
    "quest": "04 卡伊琳的命令",
    "place": "",
+   "before": "番外 05 娃娃的委託 可可果實 x5",
+   "text": "娃娃的委\n等級20以上\n娃娃在賣椰子果汁，不過最近很難找到果實，所以叫\n我能不能忙去找椰子果實。椰子飲料是我也很喜款\n的飮料啊？\n椰子果實在黃金海的椰子樹一般攻撃擎打的話，就\n能獲得。\n任務簡介\n可可果實0/5",
+   "image": "img/ocr/2fca4e0975c5c5eda6a1d2ca3023bff1.webp",
+   "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.6dl2qe9ik6zi"
+  },
+  {
+   "doc": "故事書任務攻略1~6本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
+   "book": "",
+   "quest": "04 卡伊琳的命令",
+   "place": "",
    "before": "35 布希的委託2 青螃蟹 x50",
    "text": "布希的委2\n等級20以上\n繼紅螃蟹之後，青螃蟹的數量也決定要減少了\n為了居民的安全，所以不能耽啊。\n任務簡介\n青螃蟹0/50\n補價！！\n經值5316\n「布差的計付3：任整可準行\n任榜提醒\n放",
    "image": "img/ocr/550cdfda776ac4765592a75b111980ce.webp",
+   "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.6dl2qe9ik6zi"
+  },
+  {
+   "doc": "故事書任務攻略1~6本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
+   "book": "",
+   "quest": "04 卡伊琳的命令",
+   "place": "",
+   "before": "順便打 2-06-2 烏龜殼 x30",
+   "text": "0布希的委3\n等級20以上\n紅螃蟹和青螃蟹，決定減少烏的數量了。\n為了居民的安全，所以不能耽啊。\n任務簡介\n烏0/50",
+   "image": "img/ocr/8f04996ee15bf192d7e2918f45433ce2.webp",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.6dl2qe9ik6zi"
   },
   {
@@ -13712,6 +13844,17 @@
    "before": "05 奇怪的淨水器｜墮落城市",
    "text": "1\n奇怪的淨水器\n2\n奇怪的淨水器\n3\n奇怪的淨水器",
    "image": "img/ocr/2575c738c919cdd97a935394953896c1.webp",
+   "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.o5cbt3mw9emr"
+  },
+  {
+   "doc": "故事書任務攻略1~6本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
+   "book": "",
+   "quest": "05 奇怪的淨水器",
+   "place": "",
+   "before": "05 奇怪的淨水器｜墮落城市",
+   "text": "mInImAF\nWORLD\n鯨魚號\n上唇走廊",
+   "image": "img/ocr/aa77c8ce2679787b89b1e0eece7d2688.webp",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.o5cbt3mw9emr"
   },
   {
@@ -13764,6 +13907,17 @@
    "book": "",
    "quest": "06 漏洞的鯨魚號",
    "place": "",
+   "before": "1 漏洞的鯨魚號",
+   "text": "漏洞的鯨魚號\n等28以上\n為堵住船的洞，可用阿膠來修復。製作阿膠，只有巴\n勒圖才能做到。在實妮的力氣耗之前，得起聚找來\n阿膠。",
+   "image": "img/ocr/5ec0ec88ce913173059a47f611c6bda5.webp",
+   "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.8tu2hvpoz9u0"
+  },
+  {
+   "doc": "故事書任務攻略1~6本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
+   "book": "",
+   "quest": "06 漏洞的鯨魚號",
+   "place": "",
    "before": "2 製作阿膠 烏龜殼 x30",
    "text": "+H1\n製作阿膠\n等級28以上\n阿膠的主要材料可用烏殼來製作。阿膠的背甲可\n生活在黃金海沙上的烏上獲得。\n不知道船會什時候沉下去，所以最好提緊找來吧。\n任務簡介\n扁毅30/30\n補價！！\n經驗值1250\n任榜提醒\n放萊",
    "image": "img/ocr/aa8f07062a4feb5e36059ce7a2b1b989.webp",
@@ -13786,10 +13940,65 @@
    "book": "",
    "quest": "06 漏洞的鯨魚號",
    "place": "",
-   "before": "5 麗德大嬸的鯨魚號打掃",
+   "before": "5 麗德大嬸的鯨魚號打掃 水母的身體 x30[酷水母]",
    "text": "+\n麗德大的鯨魚號打\n等級23以上\n為給麗德大打方面製作容易打的帚，需要找\n來水母的身體\n0\n任務簡介\n水母的身體0/30\n補價！！\n經值4.310\n任榜提醒\n放集",
    "image": "img/ocr/a108dd32dfcf00e0134bddc26b5bd1b5.webp",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.8tu2hvpoz9u0"
+  },
+  {
+   "doc": "故事書任務攻略1~6本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
+   "book": "",
+   "quest": "「06 漏洞的鯨魚號」的副本",
+   "place": "",
+   "before": "06 漏洞的鯨魚號｜墮落城市",
+   "text": "1\n漏洞的鯨魚號\n2\n製作阿膠\n給寶妮帶去阿膠吧\n麗德大的鯨魚號打",
+   "image": "img/ocr/fc94fffa0215a7c35ddfdd984e47d0fe.webp",
+   "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.ncespt2rfxuv"
+  },
+  {
+   "doc": "故事書任務攻略1~6本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
+   "book": "",
+   "quest": "「06 漏洞的鯨魚號」的副本",
+   "place": "",
+   "before": "1 漏洞的鯨魚號",
+   "text": "漏洞的鯨魚號\n等28以上\n為堵住船的洞，可用阿膠來修復。製作阿膠，只有巴\n勒圖才能做到。在實妮的力氣耗之前，得起聚找來\n阿膠。",
+   "image": "img/ocr/5ec0ec88ce913173059a47f611c6bda5.webp",
+   "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.ncespt2rfxuv"
+  },
+  {
+   "doc": "故事書任務攻略1~6本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
+   "book": "",
+   "quest": "「06 漏洞的鯨魚號」的副本",
+   "place": "",
+   "before": "2 製作阿膠 烏龜殼 x30",
+   "text": "+H1\n製作阿膠\n等級28以上\n阿膠的主要材料可用烏殼來製作。阿膠的背甲可\n生活在黃金海沙上的烏上獲得。\n不知道船會什時候沉下去，所以最好提緊找來吧。\n任務簡介\n扁毅30/30\n補價！！\n經驗值1250\n任榜提醒\n放萊",
+   "image": "img/ocr/aa8f07062a4feb5e36059ce7a2b1b989.webp",
+   "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.ncespt2rfxuv"
+  },
+  {
+   "doc": "故事書任務攻略1~6本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
+   "book": "",
+   "quest": "「06 漏洞的鯨魚號」的副本",
+   "place": "",
+   "before": "3 給寶妮帶去阿膠吧 膠水 x1",
+   "text": "+1\n給寳妮帶去阿膠吧\n等級28以上\n巴勒圖製作的膠水帶給實妮\n提緊吧，不能拖延時間啊，因為船不知道什時候會\n沉下去呢。\n任務簡介\n膠水1/1\n補價！！\n經值820\n任榜提醒\n放集",
+   "image": "img/ocr/6123ced35152f707b0fbfa17cce096b1.webp",
+   "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.ncespt2rfxuv"
+  },
+  {
+   "doc": "故事書任務攻略1~6本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
+   "book": "",
+   "quest": "「06 漏洞的鯨魚號」的副本",
+   "place": "",
+   "before": "5 麗德大嬸的鯨魚號打掃 水母的身體 x30[酷水母]",
+   "text": "+\n麗德大的鯨魚號打\n等級23以上\n為給麗德大打方面製作容易打的帚，需要找\n來水母的身體\n0\n任務簡介\n水母的身體0/30\n補價！！\n經值4.310\n任榜提醒\n放集",
+   "image": "img/ocr/a108dd32dfcf00e0134bddc26b5bd1b5.webp",
+   "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.ncespt2rfxuv"
   },
   {
    "doc": "故事書任務攻略1~6本 by __zann.s",
@@ -17548,7 +17757,7 @@
    "book": "",
    "quest": "北極村12/17~1/28",
    "place": "",
-   "before": "可獲得 經驗值獲得量2%的勳章，暴風成長秘藥x1，時裝極地寶特瓶",
+   "before": "可獲得 經驗值獲得量2%的勳章，暴風成長秘藥x1，時裝極地冰飲寶特瓶",
    "text": "希望你在北極村玩得開心。迎再來玩喔月\nW\n取得\n北極旅行者動章1個\n北極熊GM\n暴風成長的秘藥1個\n極地冰飮寶特瓶1個",
    "image": "img/ocr/b1fa87ccdedc524160807f16bdb351b6.webp",
    "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.u21o10beyjb8"
@@ -17559,7 +17768,7 @@
    "book": "",
    "quest": "北極村12/17~1/28",
    "place": "",
-   "before": "可獲得 經驗值獲得量2%的勳章，暴風成長秘藥x1，時裝極地寶特瓶",
+   "before": "可獲得 經驗值獲得量2%的勳章，暴風成長秘藥x1，時裝極地冰飲寶特瓶",
    "text": "北極旅行者動章\n固有道具，無法交易\n可使用至2027年3月4日08點00分\nREQLEV:10\n諾！\nREQSTR:0\nREQDEX:0\nREQINT:0\nREQLUK:0\nREQ POP\n376\nITEMLEV\n150\nITEM EXP\n初心者\n劍士\n法師\n弓箭手\n盜賊\n海盜\n裝備分類：動章\n攻撃力：+3\n者\n魔力：+3\n·MaxHP:+100\nMaxMP:+100\n經值獲得量：+2%",
    "image": "img/ocr/35763075665d7af780ddb072b91d2e25.webp",
    "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.u21o10beyjb8"
