@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T02:09:24.240Z",
+ "updated": "2026-12-23T08:43:11.483Z",
  "sources": [
   {
    "name": "故事書任務攻略1~6本 by __zann.s",
@@ -4760,7 +4760,7 @@
    "book": "第4本｜無法送達的信",
    "quest": "6 鎖匠簡的冒險｜獅子王城",
    "place": "",
-   "text": "2 簡的弟弟",
+   "text": "2 簡的弟弟\n進入第一座塔",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.smjw41uvw246"
   },
   {
@@ -4769,7 +4769,7 @@
    "book": "第4本｜無法送達的信",
    "quest": "6 鎖匠簡的冒險｜獅子王城",
    "place": "",
-   "text": "3 第一座塔的鑰匙",
+   "text": "3 第一座塔的鑰匙\n克羅奇的頭盔 x10",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.smjw41uvw246"
   },
   {
@@ -4778,7 +4778,7 @@
    "book": "第4本｜無法送達的信",
    "quest": "6 鎖匠簡的冒險｜獅子王城",
    "place": "",
-   "text": "4 第二座塔的鑰匙",
+   "text": "4 第二座塔的鑰匙\n雷印迪奧的長槍 x10",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.smjw41uvw246"
   },
   {
@@ -4787,7 +4787,7 @@
    "book": "第4本｜無法送達的信",
    "quest": "6 鎖匠簡的冒險｜獅子王城",
    "place": "",
-   "text": "5 第三座塔的鑰匙",
+   "text": "5 第三座塔的鑰匙\n熊狼的晨星 x10",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.smjw41uvw246"
   },
   {
@@ -4913,7 +4913,7 @@
    "book": "第 4 本 ｜ 無法送達的信",
    "quest": "10 坎特的海底生物調查1｜水世界",
    "place": "",
-   "text": "1 坎特的海底生物調查1 綠海馬、黃金海馬、海膽細胞樣本各 x1",
+   "text": "10 坎特的海底生物調查1｜水世界\n(可以順便接坎特的提議幫寵物增加移動速度[跟角色同速])",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.9be98qygwsj6"
   },
   {
@@ -4922,7 +4922,7 @@
    "book": "第 4 本 ｜ 無法送達的信",
    "quest": "10 坎特的海底生物調查1｜水世界",
    "place": "",
-   "text": "2 坎特的海底生物調查2",
+   "text": "1 坎特的海底生物調查1\n海豚計程車>尖銳的四角地帶\n海膽細胞樣本 x1(四角地帶)\n綠海馬細胞樣本 x1(綠海藻之地的隱藏圖-魚兒休息地)\n黃金海馬細胞樣本 x1(綠海藻之地的隱藏圖-魚兒休息地)",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.9be98qygwsj6"
   },
   {
@@ -4931,7 +4931,16 @@
    "book": "第 4 本 ｜ 無法送達的信",
    "quest": "10 坎特的海底生物調查1｜水世界",
    "place": "",
-   "text": "3 坎特的海底生物調查3",
+   "text": "2 坎特的海底生物調查2\n一樣地圖右邊\n蒙面河豚細胞樣本 x1(東海岔道)\n花鯰魚細胞樣本 x1(大魚峽谷)\n泡泡魚細胞樣本 x1(大魚峽谷)",
+   "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.9be98qygwsj6"
+  },
+  {
+   "doc": "故事書任務攻略1~6本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
+   "book": "第 4 本 ｜ 無法送達的信",
+   "quest": "10 坎特的海底生物調查1｜水世界",
+   "place": "",
+   "text": "3 坎特的海底生物調查3\n地圖左半邊\n河豚細胞樣本 x1(水中峽谷)\n長牙海豹細胞樣本 x1(貝殼山丘)\n短牙海豹細胞樣本 x1(貝殼山丘)",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.9be98qygwsj6"
   },
   {
@@ -5181,117 +5190,126 @@
    "doc": "故事書任務攻略1~6本 by __zann.s",
    "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
    "book": "第5本｜時間塔裡的秘密",
-   "quest": "2 清理愛奧斯塔｜玩具城",
+   "quest": "2 清理愛奧斯塔｜玩具城 (感謝shouhua提供/ᐠ｡ꞈ｡ᐟ\\)",
    "place": "",
-   "text": "1 清理愛奧斯塔",
+   "text": "2 清理愛奧斯塔｜玩具城 (感謝shouhua提供/ᐠ｡ꞈ｡ᐟ\\)\n建議使用時空門與05-05拍照任務一起解，因為會一路向下",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.fvdpp3oerg6h"
   },
   {
    "doc": "故事書任務攻略1~6本 by __zann.s",
    "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
    "book": "第5本｜時間塔裡的秘密",
-   "quest": "2 清理愛奧斯塔｜玩具城",
+   "quest": "2 清理愛奧斯塔｜玩具城 (感謝shouhua提供/ᐠ｡ꞈ｡ᐟ\\)",
    "place": "",
-   "text": "2 馬賽爾的請託II",
+   "text": "1 清理愛奧斯塔\n找馬賽爾之託對話並要求 白色發條鼠*50 (左塔 97~100層)",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.fvdpp3oerg6h"
   },
   {
    "doc": "故事書任務攻略1~6本 by __zann.s",
    "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
    "book": "第5本｜時間塔裡的秘密",
-   "quest": "2 清理愛奧斯塔｜玩具城",
+   "quest": "2 清理愛奧斯塔｜玩具城 (感謝shouhua提供/ᐠ｡ꞈ｡ᐟ\\)",
    "place": "",
-   "text": "3 愛奧斯塔的清掃",
+   "text": "2 馬賽爾的請託II\n馬賽爾之託要求 黑色發條鼠*40 (95~98層)、黃蜘蛛*40 (?~94層)",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.fvdpp3oerg6h"
   },
   {
    "doc": "故事書任務攻略1~6本 by __zann.s",
    "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
    "book": "第5本｜時間塔裡的秘密",
-   "quest": "2 清理愛奧斯塔｜玩具城",
+   "quest": "2 清理愛奧斯塔｜玩具城 (感謝shouhua提供/ᐠ｡ꞈ｡ᐟ\\)",
    "place": "",
-   "text": "4 愛奧斯塔的威脅",
+   "text": "3 愛奧斯塔的清掃\n馬賽爾之託要求 粉紅色戰鬥機 x25 (31層)、特威德 x25 (9層)",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.fvdpp3oerg6h"
   },
   {
    "doc": "故事書任務攻略1~6本 by __zann.s",
    "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
    "book": "第5本｜時間塔裡的秘密",
-   "quest": "2 清理愛奧斯塔｜玩具城",
+   "quest": "2 清理愛奧斯塔｜玩具城 (感謝shouhua提供/ᐠ｡ꞈ｡ᐟ\\)",
    "place": "",
-   "text": "5 愛奧斯塔的和平",
+   "text": "4 愛奧斯塔的威脅\n馬賽爾之託要求 積木泥人王x25 (1~5層)、積木泥人x25 (4~8層)",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.fvdpp3oerg6h"
   },
   {
    "doc": "故事書任務攻略1~6本 by __zann.s",
    "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
    "book": "第5本｜時間塔裡的秘密",
-   "quest": "2 清理愛奧斯塔｜玩具城",
+   "quest": "2 清理愛奧斯塔｜玩具城 (感謝shouhua提供/ᐠ｡ꞈ｡ᐟ\\)",
    "place": "",
-   "text": "6 赫爾奧斯塔之託",
+   "text": "5 愛奧斯塔的和平\n馬賽爾之託要求 泥人領導者x1 (4層)",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.fvdpp3oerg6h"
   },
   {
    "doc": "故事書任務攻略1~6本 by __zann.s",
    "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
    "book": "第5本｜時間塔裡的秘密",
-   "quest": "3 玩具士兵的核桃｜玩具城",
+   "quest": "2 清理愛奧斯塔｜玩具城 (感謝shouhua提供/ᐠ｡ꞈ｡ᐟ\\)",
    "place": "",
-   "text": "1 玩具士兵的核桃",
+   "text": "6 赫爾奧斯塔之託\n找馬賽爾之託對話並要求 發條楓葉鼠 x20 (右塔)",
+   "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.fvdpp3oerg6h"
+  },
+  {
+   "doc": "故事書任務攻略1~6本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
+   "book": "第5本｜時間塔裡的秘密",
+   "quest": "3 玩具士兵的核桃｜玩具城 (感謝shouhua提供/ᐠ｡ꞈ｡ᐟ\\)",
+   "place": "",
+   "text": "1 玩具士兵的核桃\n找玩具士兵-迪布對話並要求 黑色發條鼠特殊掉落物好吃的核桃 x20 (左塔95~98層)",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.nb9n4pnb7ni"
   },
   {
    "doc": "故事書任務攻略1~6本 by __zann.s",
    "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
    "book": "第5本｜時間塔裡的秘密",
-   "quest": "3 玩具士兵的核桃｜玩具城",
+   "quest": "3 玩具士兵的核桃｜玩具城 (感謝shouhua提供/ᐠ｡ꞈ｡ᐟ\\)",
    "place": "",
-   "text": "2 玩偶之家",
+   "text": "2 玩偶之家\n玩具士兵-迪布要求 找鐘擺 (與 右邊NPC果伸對話進入隱藏地圖)\n找把手不同箱子屋子普攻(如附圖) 給 裡面NPC\n試誤法，從最下開始\n10進10出，接下來嘗試使用同張圖 AI模型辨識不同 (Gimini 氦 模型)\n以上都不是，代表場地隨機且沒有差異，所以採取固定普攻同一間房子 10%機率會抽到\n-> 正解",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.nb9n4pnb7ni"
   },
   {
    "doc": "故事書任務攻略1~6本 by __zann.s",
    "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
    "book": "第5本｜時間塔裡的秘密",
-   "quest": "3 玩具士兵的核桃｜玩具城",
+   "quest": "3 玩具士兵的核桃｜玩具城 (感謝shouhua提供/ᐠ｡ꞈ｡ᐟ\\)",
    "place": "",
-   "text": "3 壞掉的鐘塔",
+   "text": "3 壞掉的鐘塔\n找果伸對話並要求給 掛鐘(回城坐車到 時間通道 上一張地圖的左邊)",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.nb9n4pnb7ni"
   },
   {
    "doc": "故事書任務攻略1~6本 by __zann.s",
    "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
    "book": "第5本｜時間塔裡的秘密",
-   "quest": "3 玩具士兵的核桃｜玩具城",
+   "quest": "3 玩具士兵的核桃｜玩具城 (感謝shouhua提供/ᐠ｡ꞈ｡ᐟ\\)",
    "place": "",
-   "text": "4 掛鐘的危機",
+   "text": "4 掛鐘的危機\n掛鐘要求 鼬鼠鬧鐘特殊掉落物萬能鐘錶發條",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.nb9n4pnb7ni"
   },
   {
    "doc": "故事書任務攻略1~6本 by __zann.s",
    "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
    "book": "第5本｜時間塔裡的秘密",
-   "quest": "3 玩具士兵的核桃｜玩具城",
+   "quest": "3 玩具士兵的核桃｜玩具城 (感謝shouhua提供/ᐠ｡ꞈ｡ᐟ\\)",
    "place": "",
-   "text": "5 鐘擺遞送完成",
+   "text": "5 鐘擺遞送完成\n掛鐘對話並要求給 果伸",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.nb9n4pnb7ni"
   },
   {
    "doc": "故事書任務攻略1~6本 by __zann.s",
    "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
    "book": "第5本｜時間塔裡的秘密",
-   "quest": "3 玩具士兵的核桃｜玩具城",
+   "quest": "3 玩具士兵的核桃｜玩具城 (感謝shouhua提供/ᐠ｡ꞈ｡ᐟ\\)",
    "place": "",
-   "text": "6 迷路的士兵",
+   "text": "6 迷路的士兵\n找 迷路的士兵(94層) 對話並要求 蜘蛛網 x15 (94層)、舊的太陽鏡 x15 (91~92層)",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.nb9n4pnb7ni"
   },
   {
    "doc": "故事書任務攻略1~6本 by __zann.s",
    "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
    "book": "第5本｜時間塔裡的秘密",
-   "quest": "3 玩具士兵的核桃｜玩具城",
+   "quest": "3 玩具士兵的核桃｜玩具城 (感謝shouhua提供/ᐠ｡ꞈ｡ᐟ\\)",
    "place": "",
-   "text": "7 玩具的組合零件",
+   "text": "7 玩具的組合零件\n找 漢斯(玩具城往下走第三個地圖往左) 對話\n乾電池 x20、機器心臟 x20、齒輪 x30",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.nb9n4pnb7ni"
   },
   {
@@ -5345,7 +5363,7 @@
    "book": "第5本｜時間塔裡的秘密",
    "quest": "4 死守玩具城｜玩具城",
    "place": "",
-   "text": "6 尋找魔術道具",
+   "text": "6 尋找魔術道具\n飛機操縱桿 x1、詛咒娃娃 x100、小海豹玩偶 x100",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.a8v2nfdohb08"
   },
   {
@@ -5712,27 +5730,27 @@
    "doc": "故事書任務攻略1~6本 by __zann.s",
    "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
    "book": "第 6 本 ｜ 山那邊的村莊",
-   "quest": "2 失去記憶的少女｜地球防衛總部",
+   "quest": "2 失去記憶的少女｜地球防衛總部 (感謝shouhua提供/ᐠ｡ꞈ｡ᐟ\\)",
    "place": "",
-   "text": "1 失去記憶的少女",
+   "text": "1 失去記憶的少女\n找柯林對話並要求 找穿祕密幹員(村莊坐車到地球防衛總部)",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.negzfhmt02xy"
   },
   {
    "doc": "故事書任務攻略1~6本 by __zann.s",
    "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
    "book": "第 6 本 ｜ 山那邊的村莊",
-   "quest": "2 失去記憶的少女｜地球防衛總部",
+   "quest": "2 失去記憶的少女｜地球防衛總部 (感謝shouhua提供/ᐠ｡ꞈ｡ᐟ\\)",
    "place": "",
-   "text": "2 穿黑色衣服的男子",
+   "text": "2 穿黑色衣服的男子\n祕密幹員要求 馬堤安特殊掉落物記憶碎片*5",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.negzfhmt02xy"
   },
   {
    "doc": "故事書任務攻略1~6本 by __zann.s",
    "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
    "book": "第 6 本 ｜ 山那邊的村莊",
-   "quest": "2 失去記憶的少女｜地球防衛總部",
+   "quest": "2 失去記憶的少女｜地球防衛總部 (感謝shouhua提供/ᐠ｡ꞈ｡ᐟ\\)",
    "place": "",
-   "text": "3 找回的記憶",
+   "text": "3 找回的記憶\n祕密幹員要求 回玩具城村莊給柯林 (可坐車)",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.negzfhmt02xy"
   },
   {
@@ -6072,7 +6090,7 @@
    "doc": "故事書任務攻略1~6本 by __zann.s",
    "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
    "book": "第 6 本 ｜ 山那邊的村莊",
-   "quest": "11 兄弟倆的稻米搬運1｜童話村",
+   "quest": "11 兄弟倆的稻米搬運1｜童話村 (感謝shouhua提供/ᐠ｡ꞈ｡ᐟ\\)",
    "place": "",
    "text": "1 兄弟倆的稻米搬運1",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.eel1tmgqqeqz"
@@ -6081,7 +6099,7 @@
    "doc": "故事書任務攻略1~6本 by __zann.s",
    "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
    "book": "第 6 本 ｜ 山那邊的村莊",
-   "quest": "11 兄弟倆的稻米搬運1｜童話村",
+   "quest": "11 兄弟倆的稻米搬運1｜童話村 (感謝shouhua提供/ᐠ｡ꞈ｡ᐟ\\)",
    "place": "",
    "text": "2 兄弟倆的稻米搬運2",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.eel1tmgqqeqz"
@@ -6090,7 +6108,7 @@
    "doc": "故事書任務攻略1~6本 by __zann.s",
    "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
    "book": "第 6 本 ｜ 山那邊的村莊",
-   "quest": "11 兄弟倆的稻米搬運1｜童話村",
+   "quest": "11 兄弟倆的稻米搬運1｜童話村 (感謝shouhua提供/ᐠ｡ꞈ｡ᐟ\\)",
    "place": "",
    "text": "3 兄弟倆的稻米搬運3",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.eel1tmgqqeqz"
@@ -6099,7 +6117,7 @@
    "doc": "故事書任務攻略1~6本 by __zann.s",
    "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
    "book": "第 6 本 ｜ 山那邊的村莊",
-   "quest": "11 兄弟倆的稻米搬運1｜童話村",
+   "quest": "11 兄弟倆的稻米搬運1｜童話村 (感謝shouhua提供/ᐠ｡ꞈ｡ᐟ\\)",
    "place": "",
    "text": "4 兄弟倆的稻米搬運4",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.eel1tmgqqeqz"
@@ -6108,70 +6126,70 @@
    "doc": "故事書任務攻略1~6本 by __zann.s",
    "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
    "book": "第 6 本 ｜ 山那邊的村莊",
-   "quest": "11 兄弟倆的稻米搬運1｜童話村",
+   "quest": "11 兄弟倆的稻米搬運1｜童話村 (感謝shouhua提供/ᐠ｡ꞈ｡ᐟ\\)",
    "place": "",
-   "text": "5 兄弟情深",
+   "text": "5 兄弟情深\n之前解過了無法補齊，應該是兩兄弟來回跑就OK ->  得到 友愛的兩兄弟童話書 x1",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.eel1tmgqqeqz"
   },
   {
    "doc": "故事書任務攻略1~6本 by __zann.s",
    "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
    "book": "第 6 本 ｜ 山那邊的村莊",
-   "quest": "11 兄弟倆的稻米搬運1｜童話村",
+   "quest": "11 兄弟倆的稻米搬運1｜童話村 (感謝shouhua提供/ᐠ｡ꞈ｡ᐟ\\)",
    "place": "",
-   "text": "6 七誠的豬肉串",
+   "text": "6 七誠的豬肉串\n找七程對話並要求搗米棒 x5 -> 得到 豬肉串 x1   【童話村任務需兩串】",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.eel1tmgqqeqz"
   },
   {
    "doc": "故事書任務攻略1~6本 by __zann.s",
    "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
    "book": "第 6 本 ｜ 山那邊的村莊",
-   "quest": "11 兄弟倆的稻米搬運1｜童話村",
+   "quest": "11 兄弟倆的稻米搬運1｜童話村 (感謝shouhua提供/ᐠ｡ꞈ｡ᐟ\\)",
    "place": "",
-   "text": "7 七南的蕎麥蒟蒻",
+   "text": "7 七南的蕎麥蒟蒻\n找七程對話並要求老虎腳印 x5 -> 得到 蕎麥蒟蒻 x2",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.eel1tmgqqeqz"
   },
   {
    "doc": "故事書任務攻略1~6本 by __zann.s",
    "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
    "book": "第 6 本 ｜ 山那邊的村莊",
-   "quest": "11 兄弟倆的稻米搬運1｜童話村",
+   "quest": "11 兄弟倆的稻米搬運1｜童話村 (感謝shouhua提供/ᐠ｡ꞈ｡ᐟ\\)",
    "place": "",
-   "text": "8 被狐狸迷惑的年輕人",
+   "text": "8 被狐狸迷惑的年輕人\n找七南對話",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.eel1tmgqqeqz"
   },
   {
    "doc": "故事書任務攻略1~6本 by __zann.s",
    "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
    "book": "第 6 本 ｜ 山那邊的村莊",
-   "quest": "11 兄弟倆的稻米搬運1｜童話村",
+   "quest": "11 兄弟倆的稻米搬運1｜童話村 (感謝shouhua提供/ᐠ｡ꞈ｡ᐟ\\)",
    "place": "",
-   "text": "9 七誠的請託",
+   "text": "9 七誠的請託\n找七程對話並要求 三尾狐特殊掉落物小小線索 x1",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.eel1tmgqqeqz"
   },
   {
    "doc": "故事書任務攻略1~6本 by __zann.s",
    "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
    "book": "第 6 本 ｜ 山那邊的村莊",
-   "quest": "11 兄弟倆的稻米搬運1｜童話村",
+   "quest": "11 兄弟倆的稻米搬運1｜童話村 (感謝shouhua提供/ᐠ｡ꞈ｡ᐟ\\)",
    "place": "",
-   "text": "10 狐狸的威脅",
+   "text": "10 狐狸的威脅\n找山神對話 需解06-16-05~-07後 回來找山神",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.eel1tmgqqeqz"
   },
   {
    "doc": "故事書任務攻略1~6本 by __zann.s",
    "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
    "book": "第 6 本 ｜ 山那邊的村莊",
-   "quest": "11 兄弟倆的稻米搬運1｜童話村",
+   "quest": "11 兄弟倆的稻米搬運1｜童話村 (感謝shouhua提供/ᐠ｡ꞈ｡ᐟ\\)",
    "place": "",
-   "text": "11 還魂",
+   "text": "11 還魂\n找七誠對話並要求 九尾妖狐 x1+掉落物 x1 給 七南",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.eel1tmgqqeqz"
   },
   {
    "doc": "故事書任務攻略1~6本 by __zann.s",
    "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
    "book": "第 6 本 ｜ 山那邊的村莊",
-   "quest": "11 兄弟倆的稻米搬運1｜童話村",
+   "quest": "11 兄弟倆的稻米搬運1｜童話村 (感謝shouhua提供/ᐠ｡ꞈ｡ᐟ\\)",
    "place": "",
    "text": "12 友愛的兩兄弟童話書的整理",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.eel1tmgqqeqz"
@@ -6180,9 +6198,9 @@
    "doc": "故事書任務攻略1~6本 by __zann.s",
    "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
    "book": "第 6 本 ｜ 山那邊的村莊",
-   "quest": "11 兄弟倆的稻米搬運1｜童話村",
+   "quest": "11 兄弟倆的稻米搬運1｜童話村 (感謝shouhua提供/ᐠ｡ꞈ｡ᐟ\\)",
    "place": "",
-   "text": "13 狩獵狐狸",
+   "text": "13 狩獵狐狸\n找朴大爺對話並要求 三尾狐的尾巴 x33",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.eel1tmgqqeqz"
   },
   {
@@ -6216,198 +6234,198 @@
    "doc": "故事書任務攻略1~6本 by __zann.s",
    "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
    "book": "第 6 本 ｜ 山那邊的村莊",
-   "quest": "13 金銀斧｜童話村",
+   "quest": "13 金銀斧｜童話村 (感謝shouhua提供/ᐠ｡ꞈ｡ᐟ\\)",
    "place": "",
-   "text": "1 金銀斧",
+   "text": "1 金銀斧\n找山神(位置如下圖爬梯子往上)對話並 要求鐵斧 x1",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.24p4ipiw0u82"
   },
   {
    "doc": "故事書任務攻略1~6本 by __zann.s",
    "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
    "book": "第 6 本 ｜ 山那邊的村莊",
-   "quest": "13 金銀斧｜童話村",
+   "quest": "13 金銀斧｜童話村 (感謝shouhua提供/ᐠ｡ꞈ｡ᐟ\\)",
    "place": "",
-   "text": "2 鑑定斧頭",
+   "text": "2 鑑定斧頭\n拿 遺失的斧頭(黑斧木妖(此圖有)掉落物)\n與山神對話抽取「樵夫的鐵斧」(名稱必須一模一樣) (抽了50個) 純運氣\n->  得到 金銀斧故事書 x1",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.24p4ipiw0u82"
   },
   {
    "doc": "故事書任務攻略1~6本 by __zann.s",
    "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
    "book": "第 6 本 ｜ 山那邊的村莊",
-   "quest": "13 金銀斧｜童話村",
+   "quest": "13 金銀斧｜童話村 (感謝shouhua提供/ᐠ｡ꞈ｡ᐟ\\)",
    "place": "",
-   "text": "3 收集“金銀斧”故事書",
+   "text": "3 收集“金銀斧”故事書\n找懷茲對話並要求 金銀斧故事書 x1",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.24p4ipiw0u82"
   },
   {
    "doc": "故事書任務攻略1~6本 by __zann.s",
    "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
    "book": "第 6 本 ｜ 山那邊的村莊",
-   "quest": "14 成為日月的兄妹｜童話村",
+   "quest": "14 成為日月的兄妹｜童話村 (感謝shouhua提供/ᐠ｡ꞈ｡ᐟ\\)",
    "place": "",
-   "text": "1 成為日月的兄妹",
+   "text": "1 成為日月的兄妹\n小虎特殊掉落物堅固麻繩 x20\n黃金海馬特殊掉落物潤滑油 x1\n得到 成為日月的兄妹童話書 x1",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.q06qacnmlgi5"
   },
   {
    "doc": "故事書任務攻略1~6本 by __zann.s",
    "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
    "book": "第 6 本 ｜ 山那邊的村莊",
-   "quest": "14 成為日月的兄妹｜童話村",
+   "quest": "14 成為日月的兄妹｜童話村 (感謝shouhua提供/ᐠ｡ꞈ｡ᐟ\\)",
    "place": "",
-   "text": "2 成為日月的兄妹童話書的整理",
+   "text": "2 成為日月的兄妹童話書的整理\n找懷茲對話並要求 成為日月的兄妹童話書 x1",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.q06qacnmlgi5"
   },
   {
    "doc": "故事書任務攻略1~6本 by __zann.s",
    "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
    "book": "第 6 本 ｜ 山那邊的村莊",
-   "quest": "15 沈失銘的請託｜童話村",
+   "quest": "15 沈失銘的請託｜童話村 (感謝shouhua提供/ᐠ｡ꞈ｡ᐟ\\)",
    "place": "",
-   "text": "1 沈師銘的請託",
+   "text": "1 沈師銘的請託\n找沈師銘對話並要求 發條楓葉鼠特殊掉落物 x300\n(有增加掉落數量5~8個) ->  得到 孝女沈清童話書 x1",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.mgq9nfg0rd6k"
   },
   {
    "doc": "故事書任務攻略1~6本 by __zann.s",
    "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
    "book": "第 6 本 ｜ 山那邊的村莊",
-   "quest": "15 沈失銘的請託｜童話村",
+   "quest": "15 沈失銘的請託｜童話村 (感謝shouhua提供/ᐠ｡ꞈ｡ᐟ\\)",
    "place": "",
-   "text": "2 孝女沈清童話書的整理",
+   "text": "2 孝女沈清童話書的整理\n找懷茲對話並要求 孝女沈清童話書 x1",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.mgq9nfg0rd6k"
   },
   {
    "doc": "故事書任務攻略1~6本 by __zann.s",
    "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
    "book": "第 6 本 ｜ 山那邊的村莊",
-   "quest": "16 消滅鬼怪的準備｜童話村",
+   "quest": "16 消滅鬼怪的準備｜童話村 (感謝shouhua提供/ᐠ｡ꞈ｡ᐟ\\)",
    "place": "",
-   "text": "1 消滅鬼怪的準備",
+   "text": "1 消滅鬼怪的準備\n找朴大爺對話並要求 豬肉串 x1、蕎麥蒟蒻 x1 、榖茶 x1\n(皆為任務道具，分別為06-11-06、06-11-07、06-17-04)",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.rm8fcbfai2c8"
   },
   {
    "doc": "故事書任務攻略1~6本 by __zann.s",
    "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
    "book": "第 6 本 ｜ 山那邊的村莊",
-   "quest": "16 消滅鬼怪的準備｜童話村",
+   "quest": "16 消滅鬼怪的準備｜童話村 (感謝shouhua提供/ᐠ｡ꞈ｡ᐟ\\)",
    "place": "",
-   "text": "2 消滅鬼怪",
+   "text": "2 消滅鬼怪\n朴大爺要求 3鬼怪王+3掉落物 -> 得到 鬼怪故事童話書 x1",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.rm8fcbfai2c8"
   },
   {
    "doc": "故事書任務攻略1~6本 by __zann.s",
    "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
    "book": "第 6 本 ｜ 山那邊的村莊",
-   "quest": "16 消滅鬼怪的準備｜童話村",
+   "quest": "16 消滅鬼怪的準備｜童話村 (感謝shouhua提供/ᐠ｡ꞈ｡ᐟ\\)",
    "place": "",
-   "text": "3 鬼怪故事童話書的整理",
+   "text": "3 鬼怪故事童話書的整理\n找懷茲對話並要求 鬼怪故事童話書 x1",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.rm8fcbfai2c8"
   },
   {
    "doc": "故事書任務攻略1~6本 by __zann.s",
    "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
    "book": "第 6 本 ｜ 山那邊的村莊",
-   "quest": "16 消滅鬼怪的準備｜童話村",
+   "quest": "16 消滅鬼怪的準備｜童話村 (感謝shouhua提供/ᐠ｡ꞈ｡ᐟ\\)",
    "place": "",
-   "text": "4 狩獵老虎",
+   "text": "4 狩獵老虎\n找朴大爺對話並要求 虎傑 x8隻、虎皮 x8",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.rm8fcbfai2c8"
   },
   {
    "doc": "故事書任務攻略1~6本 by __zann.s",
    "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
    "book": "第 6 本 ｜ 山那邊的村莊",
-   "quest": "16 消滅鬼怪的準備｜童話村",
+   "quest": "16 消滅鬼怪的準備｜童話村 (感謝shouhua提供/ᐠ｡ꞈ｡ᐟ\\)",
    "place": "",
-   "text": "5 藍色鬼怪想要的東西",
+   "text": "5 藍色鬼怪想要的東西\n前置 狐狸的威脅(06-11-10)\n找藍色鬼怪對話並要求 榖茶 x1",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.rm8fcbfai2c8"
   },
   {
    "doc": "故事書任務攻略1~6本 by __zann.s",
    "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
    "book": "第 6 本 ｜ 山那邊的村莊",
-   "quest": "16 消滅鬼怪的準備｜童話村",
+   "quest": "16 消滅鬼怪的準備｜童話村 (感謝shouhua提供/ᐠ｡ꞈ｡ᐟ\\)",
    "place": "",
-   "text": "6 黃色鬼怪想要的東西",
+   "text": "6 黃色鬼怪想要的東西\n前置 狐狸的威脅(06-11-10)\n找黃色鬼怪對話並要求 豬肉串 x1",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.rm8fcbfai2c8"
   },
   {
    "doc": "故事書任務攻略1~6本 by __zann.s",
    "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
    "book": "第 6 本 ｜ 山那邊的村莊",
-   "quest": "16 消滅鬼怪的準備｜童話村",
+   "quest": "16 消滅鬼怪的準備｜童話村 (感謝shouhua提供/ᐠ｡ꞈ｡ᐟ\\)",
    "place": "",
-   "text": "7 綠色鬼怪想要的東西",
+   "text": "7 綠色鬼怪想要的東西\n前置 狐狸的威脅(06-11-10)\n找綠色鬼怪對話並要求 蕎麥蒟蒻 x1",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.rm8fcbfai2c8"
   },
   {
    "doc": "故事書任務攻略1~6本 by __zann.s",
    "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
    "book": "第 6 本 ｜ 山那邊的村莊",
-   "quest": "17 破底的甕｜童話村",
+   "quest": "17 破底的甕｜童話村 (感謝shouhua提供/ᐠ｡ꞈ｡ᐟ\\)",
    "place": "",
-   "text": "1 破底的甕",
+   "text": "1 破底的甕\n找小荳對話並要求 新甕 與蓮婆婆對話獲得(需前置06-18-02)",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.dojwz49ecp0t"
   },
   {
    "doc": "故事書任務攻略1~6本 by __zann.s",
    "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
    "book": "第 6 本 ｜ 山那邊的村莊",
-   "quest": "17 破底的甕｜童話村",
+   "quest": "17 破底的甕｜童話村 (感謝shouhua提供/ᐠ｡ꞈ｡ᐟ\\)",
    "place": "",
-   "text": "2 採艾蒿",
+   "text": "2 採艾蒿\n小荳要求 艾萵 x12 童話村野圖普攻敲掉",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.dojwz49ecp0t"
   },
   {
    "doc": "故事書任務攻略1~6本 by __zann.s",
    "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
    "book": "第 6 本 ｜ 山那邊的村莊",
-   "quest": "17 破底的甕｜童話村",
+   "quest": "17 破底的甕｜童話村 (感謝shouhua提供/ᐠ｡ꞈ｡ᐟ\\)",
    "place": "",
-   "text": "3 斷掉的木鋤頭",
+   "text": "3 斷掉的木鋤頭\n小荳要求 鬼怪特殊掉落物鋼鐵鋤 x1 ->  得到 小荳紅豆童話書 x1",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.dojwz49ecp0t"
   },
   {
    "doc": "故事書任務攻略1~6本 by __zann.s",
    "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
    "book": "第 6 本 ｜ 山那邊的村莊",
-   "quest": "17 破底的甕｜童話村",
+   "quest": "17 破底的甕｜童話村 (感謝shouhua提供/ᐠ｡ꞈ｡ᐟ\\)",
    "place": "",
-   "text": "4 小荳的穀茶",
+   "text": "4 小荳的穀茶\n前置斷掉的木鋤頭(03)\n小荳要求 三尾狐的尾巴 x3 -> 得到 榖茶 x5",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.dojwz49ecp0t"
   },
   {
    "doc": "故事書任務攻略1~6本 by __zann.s",
    "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
    "book": "第 6 本 ｜ 山那邊的村莊",
-   "quest": "17 破底的甕｜童話村",
+   "quest": "17 破底的甕｜童話村 (感謝shouhua提供/ᐠ｡ꞈ｡ᐟ\\)",
    "place": "",
-   "text": "5 小荳紅豆童話書的整理",
+   "text": "5 小荳紅豆童話書的整理\n找懷茲對話並要求 小荳紅豆童話書 x1",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.dojwz49ecp0t"
   },
   {
    "doc": "故事書任務攻略1~6本 by __zann.s",
    "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
    "book": "第 6 本 ｜ 山那邊的村莊",
-   "quest": "18 太公對老婆的疼愛｜童話村",
+   "quest": "18 太公對老婆的疼愛｜童話村 (感謝shouhua提供/ᐠ｡ꞈ｡ᐟ\\)",
    "place": "",
-   "text": "1 太公對老婆的疼愛",
+   "text": "1 太公對老婆的疼愛\n蝦肉 x20 給 蓮婆婆",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.dmee27dhthjw"
   },
   {
    "doc": "故事書任務攻略1~6本 by __zann.s",
    "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
    "book": "第 6 本 ｜ 山那邊的村莊",
-   "quest": "18 太公對老婆的疼愛｜童話村",
+   "quest": "18 太公對老婆的疼愛｜童話村 (感謝shouhua提供/ᐠ｡ꞈ｡ᐟ\\)",
    "place": "",
-   "text": "2 蓮婆婆的甕",
+   "text": "2 蓮婆婆的甕\n前置太宮對老婆的疼愛(01)、破底的甕(06-17-01)\n找蓮婆婆對話",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.dmee27dhthjw"
   },
   {
    "doc": "故事書任務攻略1~6本 by __zann.s",
    "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
    "book": "第 6 本 ｜ 山那邊的村莊",
-   "quest": "18 太公對老婆的疼愛｜童話村",
+   "quest": "18 太公對老婆的疼愛｜童話村 (感謝shouhua提供/ᐠ｡ꞈ｡ᐟ\\)",
    "place": "",
-   "text": "3 偷偷品嘗的海豹肉",
+   "text": "3 偷偷品嘗的海豹肉\n海豹肉 x15",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.dmee27dhthjw"
   },
   {
@@ -6452,7 +6470,7 @@
    "book": "第 6 本 ｜ 山那邊的村莊",
    "quest": "20 盧公的教誨1｜桃花仙境",
    "place": "",
-   "text": "4 盧公的考試\n盧公要求 功夫熊100隻、柔道熊貓100隻",
+   "text": "4 盧公的考試\n盧公要求 功夫熊100隻、柔道貓熊100隻",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.7418aoscjtt"
   },
   {
@@ -8126,7 +8144,7 @@
    "book": "第 8 本 ｜ 沙漠玫瑰",
    "quest": "04 與仲介商的交易｜瑪迦提亞城",
    "place": "",
-   "text": "10 線索 穿蒙特鳩披風\n影片連結\n人物要很近 判定點很小 有Bug\n如果點很久都沒有請放棄重接/重登\n每次重來判定位置都怪怪的會歪掉，所以需要花點時間點\n書桌，壁，畫框，回任務選選項4關於墜飾\n圖片僅供參考",
+   "text": "10 線索\n穿蒙特鳩披風 影片連結\n12/23回報點擊問題好像修好了\n點擊的時候請點物品的正中央\n人物要很近 判定點還是很小\n如果點很久都沒有請放棄重接/重登\n每次重來判定位置都怪怪的會歪掉，所以需要花點時間點\n書桌，壁，畫框，回任務選 選項4關於墜飾\n圖片僅供參考",
    "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.dznuwdyxmh9l"
   },
   {
@@ -8153,7 +8171,7 @@
    "book": "第 8 本 ｜ 沙漠玫瑰",
    "quest": "04 與仲介商的交易｜瑪迦提亞城",
    "place": "",
-   "text": "16 特力的好友\n穿卡帕萊特披風，去冰原雪域找流浪煉金術師\n—----------------------------------------------------------------",
+   "text": "16 特力的好友\n穿卡帕萊特披風，去冰原雪域找流浪煉金術師\n—----------------------------------------------------------------\n派溫系列任務",
    "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.dznuwdyxmh9l"
   },
   {
@@ -8207,7 +8225,7 @@
    "book": "第 8 本 ｜ 沙漠玫瑰",
    "quest": "04 與仲介商的交易｜瑪迦提亞城",
    "place": "",
-   "text": "19 派溫所知道的事情\n派溫接任務直接傳到特利的研究室",
+   "text": "19 派溫所知道的事情\n派溫接任務直接傳到特利的研究室\n—--------------------------------------",
    "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.dznuwdyxmh9l"
   },
   {
@@ -10603,6 +10621,51 @@
    "place": "",
    "text": "可以給沒圖騰的號去解 使用期限30天 每周只能做一次\n歡迎提供其他圖騰數值圖片",
    "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.2ea104g5mqld"
+  },
+  {
+   "doc": "故事書任務攻略7~10本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
+   "book": "",
+   "quest": "冰騎士的詛咒前置任務",
+   "place": "",
+   "text": "關於前置",
+   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.dyti8me2ju8d"
+  },
+  {
+   "doc": "故事書任務攻略7~10本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
+   "book": "",
+   "quest": "冰騎士的詛咒前置任務",
+   "place": "",
+   "text": "1 寂靜的古城\n左邊燈泡接取 會直接傳送到獅子王城門口\n走去第四座塔調查完後再走回門口",
+   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.dyti8me2ju8d"
+  },
+  {
+   "doc": "故事書任務攻略7~10本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
+   "book": "",
+   "quest": "冰騎士的詛咒前置任務",
+   "place": "",
+   "text": "2 獅子王城之調查2\n打怪掉凝固的黑色物質 x200(順便撿淨化的圖騰 x50)\n推薦打要塞巨人 高城牆or最高城牆\n可以順便解騎士的捲軸(凡雷恩)",
+   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.dyti8me2ju8d"
+  },
+  {
+   "doc": "故事書任務攻略7~10本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
+   "book": "",
+   "quest": "冰騎士的詛咒前置任務",
+   "place": "",
+   "text": "3 獅子王之城調查3\n淨化的圖騰 x50",
+   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.dyti8me2ju8d"
+  },
+  {
+   "doc": "故事書任務攻略7~10本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
+   "book": "",
+   "quest": "冰騎士的詛咒前置任務",
+   "place": "",
+   "text": "4 獅子王之城調查4\n第一座塔找簡接任務打亞尼\n(打第一座塔就好，左邊克羅奇的頭盔x10)\n相關任務 4-6\n即可完成組隊任務的前置\n關於組隊",
+   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.dyti8me2ju8d"
   },
   {
    "doc": "故事書任務攻略1~6本 by __zann.s",
