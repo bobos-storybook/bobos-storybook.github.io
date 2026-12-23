@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T10:24:29.967Z",
+ "updated": "2026-12-23T19:15:22.173Z",
  "sources": [
   {
    "name": "故事書任務攻略1~6本 by __zann.s",
@@ -8072,7 +8072,7 @@
    "book": "第 8 本 ｜ 沙漠玫瑰",
    "quest": "04 與仲介商的交易｜瑪迦提亞城",
    "place": "",
-   "text": "43 被排斥的研究與蒙特鳩\n穿蒙特鳩披風接，羅密歐組隊相關任務 王關左上角小怪會掉書",
+   "text": "43 被排斥的研究與蒙特鳩\n穿蒙特鳩披風接，羅密歐組隊相關任務 王關左上角小怪會掉書\r(不要接被排斥的研究與卡帕萊特的!卡帕萊特是打茱麗葉組隊!\n接了會接不到蒙特鳩任務，請記得放棄任務重接)",
    "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.dznuwdyxmh9l"
   },
   {
@@ -8396,7 +8396,7 @@
    "book": "第 8 本 ｜ 沙漠玫瑰",
    "quest": "04 與仲介商的交易｜瑪迦提亞城",
    "place": "",
-   "text": "44 被排斥的研究與卡帕萊特(不用解)",
+   "text": "44 被排斥的研究與卡帕萊特(不用解)\n完成後可以把披風丟掉了",
    "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.dznuwdyxmh9l"
   },
   {
@@ -10547,7 +10547,7 @@
    "book": "",
    "quest": "豫園 週任務 委託公告欄",
    "place": "",
-   "text": "委託公告欄 每週四刷新\n40個 可換 白衣卷軸5%\n260個 可換 瑪瑙蘋果",
+   "text": "委託公告欄 每週四刷新\n40個 可換 白衣卷軸5%(不可交易)<可以跟原本的疊起來\n260個 可換 瑪瑙蘋果",
    "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.b9kryqvudacc"
   },
   {
@@ -10664,7 +10664,7 @@
    "book": "",
    "quest": "冰騎士的詛咒前置任務",
    "place": "",
-   "text": "4 獅子王之城調查4\n第一座塔找簡接任務打亞尼\n(打第一座塔就好，左邊克羅奇的頭盔x10)\n相關任務 4-6\n即可完成組隊任務的前置\n關於組隊",
+   "text": "4 獅子王之城調查4\n第一座塔找簡接任務打亞尼\n(打第一座塔就好，左邊克羅奇的頭盔x10)\n相關任務 4-6\n即可完成組隊任務的前置\n關於組隊\n跟著他走保護他 走兩張地圖 不能離太遠 超過30秒會直接失敗出去\n然後打王 結束",
    "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.dyti8me2ju8d"
   },
   {
@@ -12576,7 +12576,7 @@
    "book": "",
    "quest": "13 英雄所用過的舊戰劍",
    "place": "",
-   "before": "1 勇士之村右上角找麥吉",
+   "before": "勇士之村右上角找麥吉",
    "text": "第1本·勇士之村·Lv.50以上\n故事順序\n英雄所用過的舊劍\n開請完的任務\n0/5\n英雄所用過的蓄\n變吉的委\n巴洛古的封印\n寫給師父的信\n對弟子的囑咐\n敢妨凝我，我對不會恕！\n可進行的任務\n英雄所用過的舊劍\n在背後話",
    "image": "img/ocr/9cafba3a17886f042ad1164a9d9e2247.webp",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.idqkas3htx0i"
@@ -12620,7 +12620,7 @@
    "book": "",
    "quest": "13 英雄所用過的舊戰劍",
    "place": "",
-   "before": "2 麥吉的委託 接完後 再點一次麥吉 「我想阻止巴洛古復活」找武英",
+   "before": "接完後 再點一次麥吉 「我想阻止巴洛古復活」找武英",
    "text": "不久前太陽西方岩石山降落時我感受到已經遺忘很久的感覺。就像是\n·巴洛古呼召我的感覺··我無法忘懷這不祥的感覺。所以吩咐我的徒弟武\n英去調查奇幻村地下城。\n吉\n之前\n下調\n停止對話\n敢妨我，我對不會恕！\n可進行的任務\n在背後話\n誰行中的任務\n吉的委(進行中)\n吉\n其他\n我想阻止巴洛古復活。\n下固D\n什？想挑巴洛古的封印？像你這種小隨便挑可是會失去實貴性\n命的..算了，這不關我的事。手續費需要10000楓，這點應該有吧？\n吉",
    "image": "img/ocr/cd4f74377272783420f59c14fc9b364c.webp",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.idqkas3htx0i"
@@ -12719,7 +12719,7 @@
    "book": "",
    "quest": "14 危機的菇菇王國",
    "place": "",
-   "before": "6 菇菇森林探險(3) 魔法大臣>思卡斯",
+   "before": "魔法大臣>思卡斯",
    "text": "得要快點奪回王宮才可以\n可進行的任務\n菇菇森林探險_（3）\n魔法大臣",
    "image": "img/ocr/ca78cfb09f48355cafded42a98536c4e.webp",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.9qn1gcx0u6fu"
@@ -12851,7 +12851,7 @@
    "book": "",
    "quest": "14 危機的菇菇王國",
    "place": "",
-   "before": "15 詹姆士的下落(1) 一直往右走到中央城塔",
+   "before": "一直往右走到中央城塔",
    "text": "詹姆士的下落（1）\n等級30以上\n尋找躲在城堡內的詹姆士。\n任務簡介\n找躲在城堡內的詹姆士\n補價！！\n經驗值1,600\n可準行「詹姆十的下落（2）：任路",
    "image": "img/ocr/718ef6768b82ff7c14417fc000c66b4b.webp",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.9qn1gcx0u6fu"
@@ -12862,7 +12862,7 @@
    "book": "",
    "quest": "14 危機的菇菇王國",
    "place": "",
-   "before": "15 詹姆士的下落(1) 一直往右走到中央城塔",
+   "before": "一直往右走到中央城塔",
    "text": "菇菇王國中央城塔\nWORLD\n請快點！\n可完成的任務\n詹姆士\n詹姆士的下落（1）（可完成）\n下調D\n停止對話\n確韶\n任務提醒（2/5）\nAUTO\n阻止結婚\n葛雷雪吉拉和企鵝國王0/1\n黃金雪吉拉和企鵝國王0/1\n純白雪吉拉和企鵝國王0/1\n調物資（2）\nβ\n斷裂的簷25/25\n阿里山的守者",
    "image": "img/ocr/6f8cb845335eac524800dfd10c6f577f.webp",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.9qn1gcx0u6fu"
@@ -12895,7 +12895,7 @@
    "book": "",
    "quest": "14 危機的菇菇王國",
    "place": "",
-   "before": "19 調撥物資(2) 斷裂的槍 x25",
+   "before": "斷裂的槍 x25",
    "text": "調物資（1）\n調物資（2）\n等級30以上\n等級30以上\n請在瑪天路1等的場所消減頭盔企鵝王，且收集壤\n請去消減瑪天路4等場所出現的親衛隧企鵝王，且\n掉的頭盔25個，轉交給警衛隧長。\n收集拿來斷裂的槍25個。\n親衛隧企王(Lv.34)\n頭盔企鵝王（Lv.33）\n任務簡介\n任務簡介\n請去消減瑪天路4等場所出現的親隧企鵝王，\n請在瑪天路1等的場所消減頭盔企鵝王，且收集\n且收集拿來斷裂的槍25個。\n掉的頭盔25個，轉交給警衛隧長。\n斷裂的簷0/25\n壞掉的頭盔0/25",
    "image": "img/ocr/470aa8f51758923a46b2a2580633ec27.webp",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.9qn1gcx0u6fu"
@@ -12917,7 +12917,7 @@
    "book": "",
    "quest": "14 危機的菇菇王國",
    "place": "",
-   "before": "20 阻止結婚 拿到鑰匙後跳到 1-15菲歐娜在哪",
+   "before": "拿到鑰匙後跳到 1-15菲歐娜在哪",
    "text": "阻止結婚\n等級30以上\n請清除企鵝王跟衛隧長雪吉拉3兄弟\n1.打倒企鵝國王（只有組隧（1~6人）可以入場/等級：30以上）\n一直刷直到三售都有拿到匙\n這是結婚會場匙！這樣就能進入關著菲歐娜公主的結婚會場了\n任務簡介\n請清除企鵝王跟衛隧長雪吉拉3兄弟。\n葛雷雪吉拉和企鵝國王0/1\n黃金雪吉拉和企鵝國王0/1\n純白雪吉拉和企鵝國王0/1",
    "image": "img/ocr/d2b1ac77f0bd00b1c57aacec1e774f78.webp",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.9qn1gcx0u6fu"
@@ -12928,7 +12928,7 @@
    "book": "",
    "quest": "14 危機的菇菇王國",
    "place": "",
-   "before": "21 王國的象徵 最後才回掉",
+   "before": "最後才回掉",
    "text": "王國的象徽\n等級30以上\n請找回被偷走的菇菇王國的象微，交給樹木大臣\n蚨菇國王\n法大臣\n任務提醒（3/5）\nAUTO\n木大臣\n阻止結婚區\n葛雷雪吉拉和企鵝國王\n黃金雪吉拉和企鵝圓王\n1/1\n純白雪吉拉和企鵝國王\n任務簡介\n王國的象微\nX\n菇菇王國的玉重\n1/1\n請找回被偷走的菇菇王國的象微，交給樹木大臣\n真相大白\n總理大臣的微章\n1/1\n菇菇王國的玉重0/1\n企鵝圍王的皇冠1/1",
    "image": "img/ocr/b0a5cc03807a639e154787be8b6aac2e.webp",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.9qn1gcx0u6fu"
@@ -12972,7 +12972,7 @@
    "book": "",
    "quest": "15 菲歐娜在哪？",
    "place": "",
-   "before": "再次與公主對話就有找回的玉璽任務了!!!!!!!!!!!!!!!!!!",
+   "before": "2 陰謀背景",
    "text": "嗚嗚··\n可進行的任務\n謀背景\n菲歐娜",
    "image": "img/ocr/70a6dfa9dd50871c30f5848e9098a2c4.webp",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.r18zksy3cec9"
@@ -12983,7 +12983,7 @@
    "book": "",
    "quest": "15 菲歐娜在哪？",
    "place": "",
-   "before": "再次與公主對話就有找回的玉璽任務了!!!!!!!!!!!!!!!!!!",
+   "before": "2 陰謀背景",
    "text": "嗚·\n可進行的任務\n公主的真相\n再次點撃必主\n找回的玉壐\n菲歐娜\n就有找回的玉了\n下調\n停止對話\n不要！不要！不要操\n確\n公主\n怪物對決高手",
    "image": "img/ocr/adb7e1262de7490c11c54f59221aec6b.webp",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.r18zksy3cec9"
@@ -13049,7 +13049,7 @@
    "book": "",
    "quest": "15 菲歐娜在哪？",
    "place": "",
-   "before": "6 企鵝國王的訂單 回完上面這些任務後再接",
+   "before": "回完上面這些任務後再接",
    "text": "口\n企鵝國王的訂單\n等級30以上\n清除企鵝王的餘\n叛徒菇菇仔0/50\n毒菇0/50\n中毒的肥肥0/50\n頭盔企鵝王0/50\n親衛隧企鵝王0/50\n任務簡介\n清除企鵝王的餘\n叛徒菇菇仔0/50\n毒菇0/50\n中毒的肥肥0/50",
    "image": "img/ocr/76abb1041b7eab5b2f979b752f949934.webp",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.r18zksy3cec9"
@@ -20672,7 +20672,7 @@
    "book": "",
    "quest": "04 與仲介商的交易",
    "place": "",
-   "before": "穿蒙特鳩披風接，羅密歐組隊相關任務 王關左上角小怪會掉書",
+   "before": "接了會接不到蒙特鳩任務，請記得放棄任務重接)",
    "text": "你快點表明身分！你到底是屬於蒙特？還是卡帕萊特？我聲明，若你\n說出的答案是卡帕萊特，我可是不會你平安離開這裡·請你慎選答案！\n可進行的任務\n清穿\n蒙特鳩的披風\n無法交易\n·生命金的問題點\nREQLEV135\n被排斥的研究與蒙特\nREQSTR:0\n派登\nREQ DEX : 0\n追行中的任務\nREQ INT2018\nREQLUK:0\n協助派登的研究(進行中）\nREQPOP\n生命金的問題點\n被排斤的研究與蒙特鳩\n等級85以上\n等級85以上\n派登很生氣地表示，瑪迦提亞城村莊外的沙漠地鼠數\n派登到，他開始對曾提出鑲蒙特和卡帕萊特相結\n量日漸增加，希望可以替他消減掉沙漠地鼠150g。\n合的奇妙研究，而遭到排斥的鍊金術師一貓利塔的研\n究結果感到興趣，希望希望他取得利塔的研究書\n沙漠地鼠0/150\n後交給他。若想要拿到那東西，得先找出知道貓利塔\n行的人\n鑫密歐組隧任務王關左上角\n沙漠地鼠(Lv.77)\n小怪會掉\n利塔的研究書0/1",
    "image": "img/ocr/3ab710058d650aa4d6c3fa049972a168.webp",
    "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.dznuwdyxmh9l"
@@ -25117,17 +25117,6 @@
    "quest": "冰騎士的詛咒前置任務",
    "place": "",
    "before": "關於組隊",
-   "text": "冰人\n小凡\n冰騎士的組咒",
-   "image": "img/ocr/4c6d71fde4a7aa246cb3a8a39d8149ce.webp",
-   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.dyti8me2ju8d"
-  },
-  {
-   "doc": "故事書任務攻略7~10本 by __zann.s",
-   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
-   "book": "",
-   "quest": "冰騎士的詛咒前置任務",
-   "place": "",
-   "before": "關於組隊",
    "text": "融俊想變得勇敢。他想成為大家都同的勇敢的人，被冰騎士欺而\n中了咒，變成了那副模樣。請我的朋友俊！如果不起快解除咒，\n俊不定也會像冰士一樣失去人心。\n等級：120以上\n限制時間：20分鐘\n參加人數：3-6人\n小凡\n挑次數：每角色每3次\n獲得道具：\n冷冰冰的冰碎片",
    "image": "img/ocr/be7def18d8a8ab81c0903968dea14596.webp",
    "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.dyti8me2ju8d"
@@ -25141,6 +25130,17 @@
    "before": "關於組隊",
    "text": "消減冰弱士就能獲得冷冰冰的冰碎片。我把它加工後，可以做成\n冰騎士冰耳環或冰騎士的鍵雪鞋。只要你消減冰驕士解除咒，再把冷\n冰冰的冰碎片帶來，我就你做。\nH\n冰髓土冰耳環-冷冰冰的冰碎片4個\n冰士的鎖鍵雪鞋-冷冰冰的冰碎片2個",
    "image": "img/ocr/55d70e5e023c3e4e53ed6f4e79366433.webp",
+   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.dyti8me2ju8d"
+  },
+  {
+   "doc": "故事書任務攻略7~10本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
+   "book": "",
+   "quest": "冰騎士的詛咒前置任務",
+   "place": "",
+   "before": "然後打王 結束",
+   "text": "不要走太遠。跟我一起走吧.·\n換周造成著",
+   "image": "img/ocr/442c65b137b80bcf0d90436035883a1e.webp",
    "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.dyti8me2ju8d"
   }
  ]
