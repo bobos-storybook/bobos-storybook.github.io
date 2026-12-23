@@ -1769,8 +1769,8 @@
 "tab": "t.9qn1gcx0u6fu",
 "title": "14 危機的菇菇王國",
 "i": 1,
-"hash": "adb7e1262de7490c11c54f59221aec6b",
-"before": "出來 拔掉寵物，再進去拯救菲歐娜，打掉總理大臣，不要撿玉璽，點公主就有任務了"
+"hash": "f1db1915a0abd99006f589d7bf4a2f05",
+"before": "燈泡接取 按接受直接傳送到菇菇王國"
 },
 {
 "doc": "故事書任務攻略1~6本 by __zann.s",
@@ -1778,8 +1778,8 @@
 "tab": "t.9qn1gcx0u6fu",
 "title": "14 危機的菇菇王國",
 "i": 2,
-"hash": "f1db1915a0abd99006f589d7bf4a2f05",
-"before": "1 危機的菇菇王國 燈泡接取 按接受直接傳送到菇菇王國"
+"hash": "f68a762966cc2180a52ec2984bed6272",
+"before": "變種芽孢 x50+50(備用)"
 },
 {
 "doc": "故事書任務攻略1~6本 by __zann.s",
@@ -1787,8 +1787,8 @@
 "tab": "t.9qn1gcx0u6fu",
 "title": "14 危機的菇菇王國",
 "i": 3,
-"hash": "f68a762966cc2180a52ec2984bed6272",
-"before": "2 勇士的考試 變種芽孢 x50+50"
+"hash": "afcafba74654feb9d24d30fa6f5ed79e",
+"before": "警衛隊長>樹木大臣"
 },
 {
 "doc": "故事書任務攻略1~6本 by __zann.s",
@@ -1796,8 +1796,8 @@
 "tab": "t.9qn1gcx0u6fu",
 "title": "14 危機的菇菇王國",
 "i": 4,
-"hash": "afcafba74654feb9d24d30fa6f5ed79e",
-"before": "3 事情內幕 警衛隊長>樹木大臣"
+"hash": "ac4db8c7e507bb7f8ba8484290a14348",
+"before": "一直往右走到菇菇森林深處"
 },
 {
 "doc": "故事書任務攻略1~6本 by __zann.s",
@@ -1805,8 +1805,8 @@
 "tab": "t.9qn1gcx0u6fu",
 "title": "14 危機的菇菇王國",
 "i": 5,
-"hash": "ac4db8c7e507bb7f8ba8484290a14348",
-"before": "4 菇菇森林探險(1) 一直往右走到菇菇森林深處"
+"hash": "fcbef82e8fed4ba8b7bc4d907da1930c",
+"before": "一直往右走到菇菇森林深處"
 },
 {
 "doc": "故事書任務攻略1~6本 by __zann.s",
@@ -1814,8 +1814,8 @@
 "tab": "t.9qn1gcx0u6fu",
 "title": "14 危機的菇菇王國",
 "i": 6,
-"hash": "fcbef82e8fed4ba8b7bc4d907da1930c",
-"before": "4 菇菇森林探險(1) 一直往右走到菇菇森林深處"
+"hash": "d7cc51b7ef42fdc0cbdba6576e61a5c9",
+"before": "樹木大臣>魔法大臣"
 },
 {
 "doc": "故事書任務攻略1~6本 by __zann.s",
@@ -1823,15 +1823,6 @@
 "tab": "t.9qn1gcx0u6fu",
 "title": "14 危機的菇菇王國",
 "i": 7,
-"hash": "d7cc51b7ef42fdc0cbdba6576e61a5c9",
-"before": "5 菇菇森林探險(2) 樹木大臣>魔法大臣"
-},
-{
-"doc": "故事書任務攻略1~6本 by __zann.s",
-"docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
-"tab": "t.9qn1gcx0u6fu",
-"title": "14 危機的菇菇王國",
-"i": 8,
 "hash": "ca78cfb09f48355cafded42a98536c4e",
 "before": "6 菇菇森林探險(3) 魔法大臣>思卡斯"
 },
@@ -1840,9 +1831,18 @@
 "docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
 "tab": "t.9qn1gcx0u6fu",
 "title": "14 危機的菇菇王國",
-"i": 9,
+"i": 8,
 "hash": "a67b94c6758113802155f92444bd59cb",
-"before": "7 彩色菇菇芽孢(1) 毒菇傘 x30"
+"before": "毒菇傘 x30"
+},
+{
+"doc": "故事書任務攻略1~6本 by __zann.s",
+"docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
+"tab": "t.9qn1gcx0u6fu",
+"title": "14 危機的菇菇王國",
+"i": 9,
+"hash": "299e4913caf00c4483d9912e2cc96dc9",
+"before": "變種芽孢 x50"
 },
 {
 "doc": "故事書任務攻略1~6本 by __zann.s",
@@ -1850,8 +1850,8 @@
 "tab": "t.9qn1gcx0u6fu",
 "title": "14 危機的菇菇王國",
 "i": 10,
-"hash": "299e4913caf00c4483d9912e2cc96dc9",
-"before": "8 彩色菇菇芽孢(2) 變種芽孢 x50"
+"hash": "c54fc7e49808d06c18934a2278255f9a",
+"before": "給 魔法大臣"
 },
 {
 "doc": "故事書任務攻略1~6本 by __zann.s",
@@ -1860,7 +1860,7 @@
 "title": "14 危機的菇菇王國",
 "i": 11,
 "hash": "c54fc7e49808d06c18934a2278255f9a",
-"before": "9 彩色菇菇芽孢(3) 給 魔法大臣 不要跟布魯斯一起接，回完任務在接"
+"before": "給 弓箭手村布魯斯"
 },
 {
 "doc": "故事書任務攻略1~6本 by __zann.s",
@@ -1868,8 +1868,8 @@
 "tab": "t.9qn1gcx0u6fu",
 "title": "14 危機的菇菇王國",
 "i": 12,
-"hash": "c54fc7e49808d06c18934a2278255f9a",
-"before": "10 跟布魯斯的友情 給 弓箭手村布魯斯"
+"hash": "cc13ddf84c2ef252d70e69e93477f233",
+"before": "魔法大臣>樹木大臣"
 },
 {
 "doc": "故事書任務攻略1~6本 by __zann.s",
@@ -1877,8 +1877,8 @@
 "tab": "t.9qn1gcx0u6fu",
 "title": "14 危機的菇菇王國",
 "i": 13,
-"hash": "cc13ddf84c2ef252d70e69e93477f233",
-"before": "11 跨越城牆(1) 魔法大臣>樹木大臣"
+"hash": "13445db4a644a133678672f0941cdf54",
+"before": "岔路右上光點 調查完可以回上一張下面光點打豬豬(13任務)"
 },
 {
 "doc": "故事書任務攻略1~6本 by __zann.s",
@@ -1886,8 +1886,8 @@
 "tab": "t.9qn1gcx0u6fu",
 "title": "14 危機的菇菇王國",
 "i": 14,
-"hash": "13445db4a644a133678672f0941cdf54",
-"before": "12 跨越城牆(2) 岔路右上光點 調查完可以回上一張下面光點打豬豬(13任務)"
+"hash": "a2862715a58ee43185b4c9866549caeb",
+"before": "岔路右上光點 調查完可以回上一張下面光點打豬豬(13任務)"
 },
 {
 "doc": "故事書任務攻略1~6本 by __zann.s",
@@ -1895,8 +1895,8 @@
 "tab": "t.9qn1gcx0u6fu",
 "title": "14 危機的菇菇王國",
 "i": 15,
-"hash": "a2862715a58ee43185b4c9866549caeb",
-"before": "12 跨越城牆(2) 岔路右上光點 調查完可以回上一張下面光點打豬豬(13任務)"
+"hash": "2d3f3a73ce28869ab9df77db1025e429",
+"before": "岔路右上光點 調查完可以回上一張下面光點打豬豬(13任務)"
 },
 {
 "doc": "故事書任務攻略1~6本 by __zann.s",
@@ -1904,8 +1904,8 @@
 "tab": "t.9qn1gcx0u6fu",
 "title": "14 危機的菇菇王國",
 "i": 16,
-"hash": "2d3f3a73ce28869ab9df77db1025e429",
-"before": "12 跨越城牆(2) 岔路右上光點 調查完可以回上一張下面光點打豬豬(13任務)"
+"hash": "8009b0978deada425fe0d2b7835c131e",
+"before": "岔路右下光點 筆陡的下坡2 中毒的肥肥尾巴 x30>魔法大臣"
 },
 {
 "doc": "故事書任務攻略1~6本 by __zann.s",
@@ -1913,8 +1913,8 @@
 "tab": "t.9qn1gcx0u6fu",
 "title": "14 危機的菇菇王國",
 "i": 17,
-"hash": "8009b0978deada425fe0d2b7835c131e",
-"before": "13 跨越城牆(3) 岔路右下光點 筆陡的下坡2 中毒的肥肥尾巴 x30>魔法大臣"
+"hash": "f64075696c2fc19326b7b7e36f97cf9c",
+"before": "獲得荊棘解除劑，到城牆外包包點兩下藤蔓刺去除劑(感覺有點lag 多點了幾下)"
 },
 {
 "doc": "故事書任務攻略1~6本 by __zann.s",
@@ -1922,8 +1922,8 @@
 "tab": "t.9qn1gcx0u6fu",
 "title": "14 危機的菇菇王國",
 "i": 18,
-"hash": "f64075696c2fc19326b7b7e36f97cf9c",
-"before": "14 跨越城牆(4) 獲得荊棘解除劑"
+"hash": "1aa928456c44d378cd927e5e06b67bbc",
+"before": "獲得荊棘解除劑，到城牆外包包點兩下藤蔓刺去除劑(感覺有點lag 多點了幾下)"
 },
 {
 "doc": "故事書任務攻略1~6本 by __zann.s",
@@ -1931,15 +1931,6 @@
 "tab": "t.9qn1gcx0u6fu",
 "title": "14 危機的菇菇王國",
 "i": 19,
-"hash": "1aa928456c44d378cd927e5e06b67bbc",
-"before": "14 跨越城牆(4) 獲得荊棘解除劑"
-},
-{
-"doc": "故事書任務攻略1~6本 by __zann.s",
-"docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
-"tab": "t.9qn1gcx0u6fu",
-"title": "14 危機的菇菇王國",
-"i": 20,
 "hash": "718ef6768b82ff7c14417fc000c66b4b",
 "before": "15 詹姆士的下落(1) 一直往右走到中央城塔"
 },
@@ -1948,7 +1939,7 @@
 "docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
 "tab": "t.9qn1gcx0u6fu",
 "title": "14 危機的菇菇王國",
-"i": 21,
+"i": 20,
 "hash": "6f8cb845335eac524800dfd10c6f577f",
 "before": "15 詹姆士的下落(1) 一直往右走到中央城塔"
 },
@@ -1957,7 +1948,7 @@
 "docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
 "tab": "t.9qn1gcx0u6fu",
 "title": "14 危機的菇菇王國",
-"i": 22,
+"i": 21,
 "hash": "854685012024e24ca1b1a56b2fc9138a",
 "before": "卡片比任務道具好掉=="
 },
@@ -1966,7 +1957,7 @@
 "docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
 "tab": "t.9qn1gcx0u6fu",
 "title": "14 危機的菇菇王國",
-"i": 23,
+"i": 22,
 "hash": "07e9f28e9e31a0188f8400c1a21d9766",
 "before": "17 詹姆士的下落(3)"
 },
@@ -1975,7 +1966,7 @@
 "docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
 "tab": "t.9qn1gcx0u6fu",
 "title": "14 危機的菇菇王國",
-"i": 24,
+"i": 23,
 "hash": "470aa8f51758923a46b2a2580633ec27",
 "before": "19 調撥物資(2) 斷裂的槍 x25"
 },
@@ -1984,7 +1975,7 @@
 "docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
 "tab": "t.9qn1gcx0u6fu",
 "title": "14 危機的菇菇王國",
-"i": 25,
+"i": 24,
 "hash": "677c0363474d9c071f38222bb2cf8413",
 "before": "這邊打完先回去菇菇王國接 20 阻止結婚+21 王國的象徵"
 },
@@ -1993,7 +1984,7 @@
 "docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
 "tab": "t.9qn1gcx0u6fu",
 "title": "14 危機的菇菇王國",
-"i": 26,
+"i": 25,
 "hash": "d2b1ac77f0bd00b1c57aacec1e774f78",
 "before": "20 阻止結婚 拿到鑰匙後跳到 1-15菲歐娜在哪"
 },
@@ -2002,7 +1993,7 @@
 "docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
 "tab": "t.9qn1gcx0u6fu",
 "title": "14 危機的菇菇王國",
-"i": 27,
+"i": 26,
 "hash": "b0a5cc03807a639e154787be8b6aac2e",
 "before": "21 王國的象徵 最後才回掉"
 },
@@ -4430,6 +4421,51 @@
 {
 "doc": "故事書任務攻略1~6本 by __zann.s",
 "docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
+"tab": "t.smjw41uvw246",
+"title": "6 鎖匠簡的冒險",
+"i": 1,
+"hash": "abc9cec1ddf23cf3ed41c94b59172b33",
+"before": "1 鎖匠簡的冒險"
+},
+{
+"doc": "故事書任務攻略1~6本 by __zann.s",
+"docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
+"tab": "t.smjw41uvw246",
+"title": "6 鎖匠簡的冒險",
+"i": 2,
+"hash": "fe6eab9a882955797138c41187941b44",
+"before": "進入第一座塔"
+},
+{
+"doc": "故事書任務攻略1~6本 by __zann.s",
+"docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
+"tab": "t.smjw41uvw246",
+"title": "6 鎖匠簡的冒險",
+"i": 3,
+"hash": "f2ee69de5e87ca9cc99221deb15db8b1",
+"before": "克羅奇的頭盔 x10"
+},
+{
+"doc": "故事書任務攻略1~6本 by __zann.s",
+"docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
+"tab": "t.smjw41uvw246",
+"title": "6 鎖匠簡的冒險",
+"i": 4,
+"hash": "a03af1259ff9d27ac77c1762e67f0511",
+"before": "雷印迪奧的長槍 x10"
+},
+{
+"doc": "故事書任務攻略1~6本 by __zann.s",
+"docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
+"tab": "t.smjw41uvw246",
+"title": "6 鎖匠簡的冒險",
+"i": 5,
+"hash": "d2ae3bb47386f0249e0255da39afa87c",
+"before": "熊狼的晨星 x10"
+},
+{
+"doc": "故事書任務攻略1~6本 by __zann.s",
+"docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
 "tab": "t.85qrl99fjq9i",
 "title": "7 哭泣的王妃",
 "i": 0,
@@ -4550,8 +4586,44 @@
 "tab": "t.9be98qygwsj6",
 "title": "10 坎特的海底生物調查1",
 "i": 0,
+"hash": "c21e802f5ca7ebb3ca4931af4786f435",
+"before": "10 坎特的海底生物調查1｜水世界"
+},
+{
+"doc": "故事書任務攻略1~6本 by __zann.s",
+"docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
+"tab": "t.9be98qygwsj6",
+"title": "10 坎特的海底生物調查1",
+"i": 1,
+"hash": "0f7733da5157deaa5409cb65d8f2276e",
+"before": "(可以順便接坎特的提議幫寵物增加移動速度[跟角色同速])"
+},
+{
+"doc": "故事書任務攻略1~6本 by __zann.s",
+"docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
+"tab": "t.9be98qygwsj6",
+"title": "10 坎特的海底生物調查1",
+"i": 2,
 "hash": "28a8db5b148bad5d47437efc4a9aa258",
-"before": "1 坎特的海底生物調查1 綠海馬、黃金海馬、海膽細胞樣本各 x1"
+"before": "黃金海馬細胞樣本 x1(綠海藻之地的隱藏圖-魚兒休息地)"
+},
+{
+"doc": "故事書任務攻略1~6本 by __zann.s",
+"docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
+"tab": "t.9be98qygwsj6",
+"title": "10 坎特的海底生物調查1",
+"i": 3,
+"hash": "7291d2f18d6e40c0edb1be4191258f5f",
+"before": "泡泡魚細胞樣本 x1(大魚峽谷)"
+},
+{
+"doc": "故事書任務攻略1~6本 by __zann.s",
+"docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
+"tab": "t.9be98qygwsj6",
+"title": "10 坎特的海底生物調查1",
+"i": 4,
+"hash": "bf60e947f33010850ed368e3418fbcae",
+"before": "短牙海豹細胞樣本 x1(貝殼山丘)"
 },
 {
 "doc": "故事書任務攻略1~6本 by __zann.s",
@@ -5280,7 +5352,61 @@
 "title": "2 清理愛奧斯塔",
 "i": 0,
 "hash": "c113102825c8dc75d690056222b3140c",
-"before": "2 清理愛奧斯塔｜玩具城"
+"before": "2 清理愛奧斯塔｜玩具城 (感謝shouhua提供/ᐠ｡ꞈ｡ᐟ\\)"
+},
+{
+"doc": "故事書任務攻略1~6本 by __zann.s",
+"docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
+"tab": "t.fvdpp3oerg6h",
+"title": "2 清理愛奧斯塔",
+"i": 1,
+"hash": "23e369bab8a88fb80cfa044eb13c3cf4",
+"before": "找馬賽爾之託對話並要求 白色發條鼠*50 (左塔 97~100層)"
+},
+{
+"doc": "故事書任務攻略1~6本 by __zann.s",
+"docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
+"tab": "t.fvdpp3oerg6h",
+"title": "2 清理愛奧斯塔",
+"i": 2,
+"hash": "1fc4d4a7b28d3b3989a77bb6d25b53ea",
+"before": "馬賽爾之託要求 黑色發條鼠*40 (95~98層)、黃蜘蛛*40 (?~94層)"
+},
+{
+"doc": "故事書任務攻略1~6本 by __zann.s",
+"docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
+"tab": "t.fvdpp3oerg6h",
+"title": "2 清理愛奧斯塔",
+"i": 3,
+"hash": "9ff40bc8eccca591dc9295e9f0726f93",
+"before": "馬賽爾之託要求 粉紅色戰鬥機 x25 (31層)、特威德 x25 (9層)"
+},
+{
+"doc": "故事書任務攻略1~6本 by __zann.s",
+"docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
+"tab": "t.fvdpp3oerg6h",
+"title": "2 清理愛奧斯塔",
+"i": 4,
+"hash": "7897f7f755f0dd38311fa11181dc25d2",
+"before": "馬賽爾之託要求 積木泥人王x25 (1~5層)、積木泥人x25 (4~8層)"
+},
+{
+"doc": "故事書任務攻略1~6本 by __zann.s",
+"docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
+"tab": "t.fvdpp3oerg6h",
+"title": "2 清理愛奧斯塔",
+"i": 5,
+"hash": "355066c17b11c537f5c8b32a6c3fa093",
+"before": "馬賽爾之託要求 泥人領導者x1 (4層)"
+},
+{
+"doc": "故事書任務攻略1~6本 by __zann.s",
+"docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
+"tab": "t.fvdpp3oerg6h",
+"title": "2 清理愛奧斯塔",
+"i": 6,
+"hash": "b40892f57492c2bee28135537a227f50",
+"before": "找馬賽爾之託對話並要求 發條楓葉鼠 x20 (右塔)"
 },
 {
 "doc": "故事書任務攻略1~6本 by __zann.s",
@@ -5289,7 +5415,187 @@
 "title": "3 玩具士兵的核桃",
 "i": 0,
 "hash": "ee38dcb6d8ad8b95d3eec675c271d995",
-"before": "3 玩具士兵的核桃｜玩具城"
+"before": "3 玩具士兵的核桃｜玩具城 (感謝shouhua提供/ᐠ｡ꞈ｡ᐟ\\)"
+},
+{
+"doc": "故事書任務攻略1~6本 by __zann.s",
+"docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
+"tab": "t.nb9n4pnb7ni",
+"title": "3 玩具士兵的核桃",
+"i": 1,
+"hash": "4ca54a04f38a07b20f14686bb7b98fc2",
+"before": "找玩具士兵-迪布對話並要求 黑色發條鼠特殊掉落物好吃的核桃 x20 (左塔95~98層)"
+},
+{
+"doc": "故事書任務攻略1~6本 by __zann.s",
+"docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
+"tab": "t.nb9n4pnb7ni",
+"title": "3 玩具士兵的核桃",
+"i": 2,
+"hash": "d774440df45073bd1b017d15eb7bdc7e",
+"before": "找把手不同箱子屋子普攻(如附圖) 給 裡面NPC"
+},
+{
+"doc": "故事書任務攻略1~6本 by __zann.s",
+"docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
+"tab": "t.nb9n4pnb7ni",
+"title": "3 玩具士兵的核桃",
+"i": 3,
+"hash": "bf98cb33625033a94c9dbc21bdd1a512",
+"before": "找把手不同箱子屋子普攻(如附圖) 給 裡面NPC"
+},
+{
+"doc": "故事書任務攻略1~6本 by __zann.s",
+"docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
+"tab": "t.nb9n4pnb7ni",
+"title": "3 玩具士兵的核桃",
+"i": 4,
+"hash": "df24d759d4fd70452f45f1a9e739f0a4",
+"before": "試誤法，從最下開始"
+},
+{
+"doc": "故事書任務攻略1~6本 by __zann.s",
+"docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
+"tab": "t.nb9n4pnb7ni",
+"title": "3 玩具士兵的核桃",
+"i": 5,
+"hash": "5337081b9080c5b7676e436ebc469f68",
+"before": "試誤法，從最下開始"
+},
+{
+"doc": "故事書任務攻略1~6本 by __zann.s",
+"docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
+"tab": "t.nb9n4pnb7ni",
+"title": "3 玩具士兵的核桃",
+"i": 6,
+"hash": "22c489229b18f913b3c79e1297caff5e",
+"before": "試誤法，從最下開始"
+},
+{
+"doc": "故事書任務攻略1~6本 by __zann.s",
+"docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
+"tab": "t.nb9n4pnb7ni",
+"title": "3 玩具士兵的核桃",
+"i": 7,
+"hash": "5197053d24ce4aa52a43c8d273c87e08",
+"before": "試誤法，從最下開始"
+},
+{
+"doc": "故事書任務攻略1~6本 by __zann.s",
+"docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
+"tab": "t.nb9n4pnb7ni",
+"title": "3 玩具士兵的核桃",
+"i": 8,
+"hash": "cc73830b6682f5f0f400a4d1a6550a12",
+"before": "試誤法，從最下開始"
+},
+{
+"doc": "故事書任務攻略1~6本 by __zann.s",
+"docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
+"tab": "t.nb9n4pnb7ni",
+"title": "3 玩具士兵的核桃",
+"i": 9,
+"hash": "3b8776019ceb6fa0eb31f8858b40b37d",
+"before": "試誤法，從最下開始"
+},
+{
+"doc": "故事書任務攻略1~6本 by __zann.s",
+"docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
+"tab": "t.nb9n4pnb7ni",
+"title": "3 玩具士兵的核桃",
+"i": 10,
+"hash": "476536a84e18090cf379b3deeacf8715",
+"before": "試誤法，從最下開始"
+},
+{
+"doc": "故事書任務攻略1~6本 by __zann.s",
+"docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
+"tab": "t.nb9n4pnb7ni",
+"title": "3 玩具士兵的核桃",
+"i": 11,
+"hash": "d0337c2e3a34d254fe71fc65a229fa50",
+"before": "試誤法，從最下開始"
+},
+{
+"doc": "故事書任務攻略1~6本 by __zann.s",
+"docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
+"tab": "t.nb9n4pnb7ni",
+"title": "3 玩具士兵的核桃",
+"i": 12,
+"hash": "e006104ae05a53a349713148aa30a480",
+"before": "試誤法，從最下開始"
+},
+{
+"doc": "故事書任務攻略1~6本 by __zann.s",
+"docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
+"tab": "t.nb9n4pnb7ni",
+"title": "3 玩具士兵的核桃",
+"i": 13,
+"hash": "7810cf663dd9b04e8f163f7c4994d230",
+"before": "試誤法，從最下開始"
+},
+{
+"doc": "故事書任務攻略1~6本 by __zann.s",
+"docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
+"tab": "t.nb9n4pnb7ni",
+"title": "3 玩具士兵的核桃",
+"i": 14,
+"hash": "284ec198eec77ed14b5eadb00f888780",
+"before": "10進10出，接下來嘗試使用同張圖 AI模型辨識不同 (Gimini 氦 模型)"
+},
+{
+"doc": "故事書任務攻略1~6本 by __zann.s",
+"docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
+"tab": "t.nb9n4pnb7ni",
+"title": "3 玩具士兵的核桃",
+"i": 15,
+"hash": "1af6b3fd73d9f32934a5c2d87129e777",
+"before": "-> 正解"
+},
+{
+"doc": "故事書任務攻略1~6本 by __zann.s",
+"docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
+"tab": "t.nb9n4pnb7ni",
+"title": "3 玩具士兵的核桃",
+"i": 16,
+"hash": "b32ebd7fb9b83f8c90c426b51606f06b",
+"before": "找果伸對話並要求給 掛鐘(回城坐車到 時間通道 上一張地圖的左邊)"
+},
+{
+"doc": "故事書任務攻略1~6本 by __zann.s",
+"docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
+"tab": "t.nb9n4pnb7ni",
+"title": "3 玩具士兵的核桃",
+"i": 17,
+"hash": "67941a1e073c8bd17d40cb0327df75bf",
+"before": "掛鐘要求 鼬鼠鬧鐘特殊掉落物萬能鐘錶發條"
+},
+{
+"doc": "故事書任務攻略1~6本 by __zann.s",
+"docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
+"tab": "t.nb9n4pnb7ni",
+"title": "3 玩具士兵的核桃",
+"i": 18,
+"hash": "770bd518a7bdd2f85758453661bf3c2f",
+"before": "掛鐘對話並要求給 果伸"
+},
+{
+"doc": "故事書任務攻略1~6本 by __zann.s",
+"docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
+"tab": "t.nb9n4pnb7ni",
+"title": "3 玩具士兵的核桃",
+"i": 19,
+"hash": "1a79a9d898d3475cececd1696c1ea5a0",
+"before": "找 迷路的士兵(94層) 對話並要求 蜘蛛網 x15 (94層)、舊的太陽鏡 x15 (91~92層)"
+},
+{
+"doc": "故事書任務攻略1~6本 by __zann.s",
+"docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
+"tab": "t.nb9n4pnb7ni",
+"title": "3 玩具士兵的核桃",
+"i": 20,
+"hash": "860262fe4a318d6b289f85d3d45b583f",
+"before": "乾電池 x20、機器心臟 x20、齒輪 x30"
 },
 {
 "doc": "故事書任務攻略1~6本 by __zann.s",
@@ -5299,6 +5605,15 @@
 "i": 0,
 "hash": "84603a046acca2de60a6c3d0ff2b7cbc",
 "before": "4 死守玩具城｜玩具城"
+},
+{
+"doc": "故事書任務攻略1~6本 by __zann.s",
+"docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
+"tab": "t.a8v2nfdohb08",
+"title": "4 死守玩具城",
+"i": 1,
+"hash": "72157fbf7dd3fd3afa327c7000e42a59",
+"before": "飛機操縱桿 x1、詛咒娃娃 x100、小海豹玩偶 x100"
 },
 {
 "doc": "故事書任務攻略1~6本 by __zann.s",
@@ -5424,7 +5739,43 @@
 "title": "2 失去記憶的少女",
 "i": 0,
 "hash": "feff6090eb5c50f5c112eb9c4e90a14a",
-"before": "2 失去記憶的少女｜地球防衛總部"
+"before": "2 失去記憶的少女｜地球防衛總部 (感謝shouhua提供/ᐠ｡ꞈ｡ᐟ\\)"
+},
+{
+"doc": "故事書任務攻略1~6本 by __zann.s",
+"docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
+"tab": "t.negzfhmt02xy",
+"title": "2 失去記憶的少女",
+"i": 1,
+"hash": "9f413e0c4b20f2ba7ad4bace2766f25a",
+"before": "找柯林對話並要求 找穿祕密幹員(村莊坐車到地球防衛總部)"
+},
+{
+"doc": "故事書任務攻略1~6本 by __zann.s",
+"docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
+"tab": "t.negzfhmt02xy",
+"title": "2 失去記憶的少女",
+"i": 2,
+"hash": "a00724f9117f099f8449dd18fc9a44c2",
+"before": "找柯林對話並要求 找穿祕密幹員(村莊坐車到地球防衛總部)"
+},
+{
+"doc": "故事書任務攻略1~6本 by __zann.s",
+"docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
+"tab": "t.negzfhmt02xy",
+"title": "2 失去記憶的少女",
+"i": 3,
+"hash": "cd3e3db04d8c73279e2a172d12a93424",
+"before": "祕密幹員要求 馬堤安特殊掉落物記憶碎片*5"
+},
+{
+"doc": "故事書任務攻略1~6本 by __zann.s",
+"docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
+"tab": "t.negzfhmt02xy",
+"title": "2 失去記憶的少女",
+"i": 4,
+"hash": "cb8bba52f7faf1b0ac4c24f477597630",
+"before": "祕密幹員要求 回玩具城村莊給柯林 (可坐車)"
 },
 {
 "doc": "故事書任務攻略1~6本 by __zann.s",
@@ -5514,7 +5865,7 @@
 "title": "11 兄弟倆的稻米搬運1",
 "i": 0,
 "hash": "6c77a4662805068264e4ec77b4ced4e9",
-"before": "11 兄弟倆的稻米搬運1｜童話村"
+"before": "11 兄弟倆的稻米搬運1｜童話村 (感謝shouhua提供/ᐠ｡ꞈ｡ᐟ\\)"
 },
 {
 "doc": "故事書任務攻略1~6本 by __zann.s",
@@ -5522,8 +5873,62 @@
 "tab": "t.eel1tmgqqeqz",
 "title": "11 兄弟倆的稻米搬運1",
 "i": 1,
+"hash": "cfc648ac1f0b1e1c381182712f370eda",
+"before": "找七程對話並要求 三尾狐特殊掉落物小小線索 x1"
+},
+{
+"doc": "故事書任務攻略1~6本 by __zann.s",
+"docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
+"tab": "t.eel1tmgqqeqz",
+"title": "11 兄弟倆的稻米搬運1",
+"i": 2,
+"hash": "ac006a10ccca237faef534dc84096d5b",
+"before": "找山神對話 需解06-16-05~-07後 回來找山神"
+},
+{
+"doc": "故事書任務攻略1~6本 by __zann.s",
+"docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
+"tab": "t.eel1tmgqqeqz",
+"title": "11 兄弟倆的稻米搬運1",
+"i": 3,
+"hash": "959c868779fefb313a6f699a4c16a859",
+"before": "找山神對話 需解06-16-05~-07後 回來找山神"
+},
+{
+"doc": "故事書任務攻略1~6本 by __zann.s",
+"docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
+"tab": "t.eel1tmgqqeqz",
+"title": "11 兄弟倆的稻米搬運1",
+"i": 4,
+"hash": "a65fd51033dd3122689995c479cd42f8",
+"before": "找山神對話 需解06-16-05~-07後 回來找山神"
+},
+{
+"doc": "故事書任務攻略1~6本 by __zann.s",
+"docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
+"tab": "t.eel1tmgqqeqz",
+"title": "11 兄弟倆的稻米搬運1",
+"i": 5,
+"hash": "1a07c4827681de76d8fb4c345ca554f1",
+"before": "找七誠對話並要求 九尾妖狐 x1+掉落物 x1 給 七南"
+},
+{
+"doc": "故事書任務攻略1~6本 by __zann.s",
+"docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
+"tab": "t.eel1tmgqqeqz",
+"title": "11 兄弟倆的稻米搬運1",
+"i": 6,
 "hash": "8a084ebe331486d45df1c48df9c4067e",
 "before": "12 友愛的兩兄弟童話書的整理"
+},
+{
+"doc": "故事書任務攻略1~6本 by __zann.s",
+"docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
+"tab": "t.eel1tmgqqeqz",
+"title": "11 兄弟倆的稻米搬運1",
+"i": 7,
+"hash": "b8fb7489b463173cf1d2cd81ea656372",
+"before": "找朴大爺對話並要求 三尾狐的尾巴 x33"
 },
 {
 "doc": "故事書任務攻略1~6本 by __zann.s",
@@ -5577,7 +5982,52 @@
 "title": "13 金銀斧",
 "i": 0,
 "hash": "38eee1dbccd18654e5c8a49ed5b0399d",
-"before": "13 金銀斧｜童話村"
+"before": "13 金銀斧｜童話村 (感謝shouhua提供/ᐠ｡ꞈ｡ᐟ\\)"
+},
+{
+"doc": "故事書任務攻略1~6本 by __zann.s",
+"docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
+"tab": "t.24p4ipiw0u82",
+"title": "13 金銀斧",
+"i": 1,
+"hash": "b99f635f1545cb98cb242f0336417c23",
+"before": "找山神(位置如下圖爬梯子往上)對話並 要求鐵斧 x1"
+},
+{
+"doc": "故事書任務攻略1~6本 by __zann.s",
+"docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
+"tab": "t.24p4ipiw0u82",
+"title": "13 金銀斧",
+"i": 2,
+"hash": "097f8bee1f0602fa3b87ec42bb9d0805",
+"before": "找山神(位置如下圖爬梯子往上)對話並 要求鐵斧 x1"
+},
+{
+"doc": "故事書任務攻略1~6本 by __zann.s",
+"docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
+"tab": "t.24p4ipiw0u82",
+"title": "13 金銀斧",
+"i": 3,
+"hash": "b683224d6e05f962f2db1d75e21c5cce",
+"before": "->  得到 金銀斧故事書 x1"
+},
+{
+"doc": "故事書任務攻略1~6本 by __zann.s",
+"docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
+"tab": "t.24p4ipiw0u82",
+"title": "13 金銀斧",
+"i": 4,
+"hash": "78d2da773ca3197d6295a5a72b95d231",
+"before": "->  得到 金銀斧故事書 x1"
+},
+{
+"doc": "故事書任務攻略1~6本 by __zann.s",
+"docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
+"tab": "t.24p4ipiw0u82",
+"title": "13 金銀斧",
+"i": 5,
+"hash": "83c27adaae7b95d3cc4ebe7d0ca0408d",
+"before": "找懷茲對話並要求 金銀斧故事書 x1"
 },
 {
 "doc": "故事書任務攻略1~6本 by __zann.s",
@@ -5586,7 +6036,25 @@
 "title": "14 成為日月的兄妹",
 "i": 0,
 "hash": "0c27832d828660a3d5df83c8b0ee7d35",
-"before": "14 成為日月的兄妹｜童話村"
+"before": "14 成為日月的兄妹｜童話村 (感謝shouhua提供/ᐠ｡ꞈ｡ᐟ\\)"
+},
+{
+"doc": "故事書任務攻略1~6本 by __zann.s",
+"docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
+"tab": "t.q06qacnmlgi5",
+"title": "14 成為日月的兄妹",
+"i": 1,
+"hash": "ccb3fb89e2f7ef7c216669c21e28e11c",
+"before": "得到 成為日月的兄妹童話書 x1"
+},
+{
+"doc": "故事書任務攻略1~6本 by __zann.s",
+"docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
+"tab": "t.q06qacnmlgi5",
+"title": "14 成為日月的兄妹",
+"i": 2,
+"hash": "bfed1990d76ac1f441609090bc65ea75",
+"before": "找懷茲對話並要求 成為日月的兄妹童話書 x1"
 },
 {
 "doc": "故事書任務攻略1~6本 by __zann.s",
@@ -5595,7 +6063,25 @@
 "title": "15 沈失銘的請託",
 "i": 0,
 "hash": "31c5e947ee8680a8801a508f01f00705",
-"before": "15 沈失銘的請託｜童話村"
+"before": "15 沈失銘的請託｜童話村 (感謝shouhua提供/ᐠ｡ꞈ｡ᐟ\\)"
+},
+{
+"doc": "故事書任務攻略1~6本 by __zann.s",
+"docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
+"tab": "t.mgq9nfg0rd6k",
+"title": "15 沈失銘的請託",
+"i": 1,
+"hash": "47cf87a602b210ff91736fe7b133112d",
+"before": "(有增加掉落數量5~8個) ->  得到 孝女沈清童話書 x1"
+},
+{
+"doc": "故事書任務攻略1~6本 by __zann.s",
+"docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
+"tab": "t.mgq9nfg0rd6k",
+"title": "15 沈失銘的請託",
+"i": 2,
+"hash": "24fad0293838f7fc370f0a1d485ce0c8",
+"before": "找懷茲對話並要求 孝女沈清童話書 x1"
 },
 {
 "doc": "故事書任務攻略1~6本 by __zann.s",
@@ -5604,7 +6090,106 @@
 "title": "16 消滅鬼怪的準備",
 "i": 0,
 "hash": "a0f64411ad95b66c1aaab5b51ecf8e33",
-"before": "16 消滅鬼怪的準備｜童話村"
+"before": "16 消滅鬼怪的準備｜童話村 (感謝shouhua提供/ᐠ｡ꞈ｡ᐟ\\)"
+},
+{
+"doc": "故事書任務攻略1~6本 by __zann.s",
+"docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
+"tab": "t.rm8fcbfai2c8",
+"title": "16 消滅鬼怪的準備",
+"i": 1,
+"hash": "08486afb20787ebbca5842f0b87198a3",
+"before": "(皆為任務道具，分別為06-11-06、06-11-07、06-17-04)"
+},
+{
+"doc": "故事書任務攻略1~6本 by __zann.s",
+"docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
+"tab": "t.rm8fcbfai2c8",
+"title": "16 消滅鬼怪的準備",
+"i": 2,
+"hash": "e09e93d0c4259634ddbed904ffc7d3ab",
+"before": "朴大爺要求 3鬼怪王+3掉落物 -> 得到 鬼怪故事童話書 x1"
+},
+{
+"doc": "故事書任務攻略1~6本 by __zann.s",
+"docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
+"tab": "t.rm8fcbfai2c8",
+"title": "16 消滅鬼怪的準備",
+"i": 3,
+"hash": "959c868779fefb313a6f699a4c16a859",
+"before": "朴大爺要求 3鬼怪王+3掉落物 -> 得到 鬼怪故事童話書 x1"
+},
+{
+"doc": "故事書任務攻略1~6本 by __zann.s",
+"docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
+"tab": "t.rm8fcbfai2c8",
+"title": "16 消滅鬼怪的準備",
+"i": 4,
+"hash": "5f6f496b0d9ed11497222277e9157bc9",
+"before": "朴大爺要求 3鬼怪王+3掉落物 -> 得到 鬼怪故事童話書 x1"
+},
+{
+"doc": "故事書任務攻略1~6本 by __zann.s",
+"docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
+"tab": "t.rm8fcbfai2c8",
+"title": "16 消滅鬼怪的準備",
+"i": 5,
+"hash": "07b2cc159effc74610c87aec4b366dad",
+"before": "朴大爺要求 3鬼怪王+3掉落物 -> 得到 鬼怪故事童話書 x1"
+},
+{
+"doc": "故事書任務攻略1~6本 by __zann.s",
+"docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
+"tab": "t.rm8fcbfai2c8",
+"title": "16 消滅鬼怪的準備",
+"i": 6,
+"hash": "cba3deddb0c1f3aeba554340ea832b51",
+"before": "朴大爺要求 3鬼怪王+3掉落物 -> 得到 鬼怪故事童話書 x1"
+},
+{
+"doc": "故事書任務攻略1~6本 by __zann.s",
+"docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
+"tab": "t.rm8fcbfai2c8",
+"title": "16 消滅鬼怪的準備",
+"i": 7,
+"hash": "23adb98a4c1fd4e998130fe64ce5e8bd",
+"before": "找懷茲對話並要求 鬼怪故事童話書 x1"
+},
+{
+"doc": "故事書任務攻略1~6本 by __zann.s",
+"docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
+"tab": "t.rm8fcbfai2c8",
+"title": "16 消滅鬼怪的準備",
+"i": 8,
+"hash": "58f4fef583f66ebe3ae2bb8a5cda1fe7",
+"before": "找朴大爺對話並要求 虎傑 x8隻、虎皮 x8"
+},
+{
+"doc": "故事書任務攻略1~6本 by __zann.s",
+"docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
+"tab": "t.rm8fcbfai2c8",
+"title": "16 消滅鬼怪的準備",
+"i": 9,
+"hash": "8219bfcb92f68ed8695364aad513650d",
+"before": "找藍色鬼怪對話並要求 榖茶 x1"
+},
+{
+"doc": "故事書任務攻略1~6本 by __zann.s",
+"docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
+"tab": "t.rm8fcbfai2c8",
+"title": "16 消滅鬼怪的準備",
+"i": 10,
+"hash": "0fb139618b54bf5a9d1d33cf360bbea3",
+"before": "找黃色鬼怪對話並要求 豬肉串 x1"
+},
+{
+"doc": "故事書任務攻略1~6本 by __zann.s",
+"docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
+"tab": "t.rm8fcbfai2c8",
+"title": "16 消滅鬼怪的準備",
+"i": 11,
+"hash": "fb783bb936775861843dec941627d7c9",
+"before": "找綠色鬼怪對話並要求 蕎麥蒟蒻 x1"
 },
 {
 "doc": "故事書任務攻略1~6本 by __zann.s",
@@ -5613,7 +6198,61 @@
 "title": "17 破底的甕",
 "i": 0,
 "hash": "a9969951896dcf63e89e51538c9b6692",
-"before": "17 破底的甕｜童話村"
+"before": "17 破底的甕｜童話村 (感謝shouhua提供/ᐠ｡ꞈ｡ᐟ\\)"
+},
+{
+"doc": "故事書任務攻略1~6本 by __zann.s",
+"docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
+"tab": "t.dojwz49ecp0t",
+"title": "17 破底的甕",
+"i": 1,
+"hash": "9e59228cef786fb19beda40a1c85bdfb",
+"before": "找小荳對話並要求 新甕 與蓮婆婆對話獲得(需前置06-18-02)"
+},
+{
+"doc": "故事書任務攻略1~6本 by __zann.s",
+"docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
+"tab": "t.dojwz49ecp0t",
+"title": "17 破底的甕",
+"i": 2,
+"hash": "703a4f4e5c70343497884959210ae860",
+"before": "小荳要求 艾萵 x12 童話村野圖普攻敲掉"
+},
+{
+"doc": "故事書任務攻略1~6本 by __zann.s",
+"docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
+"tab": "t.dojwz49ecp0t",
+"title": "17 破底的甕",
+"i": 3,
+"hash": "2b3a8b006aa47ce6f30412a20300ba32",
+"before": "小荳要求 艾萵 x12 童話村野圖普攻敲掉"
+},
+{
+"doc": "故事書任務攻略1~6本 by __zann.s",
+"docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
+"tab": "t.dojwz49ecp0t",
+"title": "17 破底的甕",
+"i": 4,
+"hash": "bd5c595d73975b744bd2d9183e77487e",
+"before": "小荳要求 鬼怪特殊掉落物鋼鐵鋤 x1 ->  得到 小荳紅豆童話書 x1"
+},
+{
+"doc": "故事書任務攻略1~6本 by __zann.s",
+"docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
+"tab": "t.dojwz49ecp0t",
+"title": "17 破底的甕",
+"i": 5,
+"hash": "38984e6b03c8c0a6924c8d813adfc657",
+"before": "小荳要求 三尾狐的尾巴 x3 -> 得到 榖茶 x5"
+},
+{
+"doc": "故事書任務攻略1~6本 by __zann.s",
+"docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
+"tab": "t.dojwz49ecp0t",
+"title": "17 破底的甕",
+"i": 6,
+"hash": "b0f7351bb7b694319798e58872615832",
+"before": "找懷茲對話並要求 小荳紅豆童話書 x1"
 },
 {
 "doc": "故事書任務攻略1~6本 by __zann.s",
@@ -5622,7 +6261,34 @@
 "title": "18 太公對老婆的疼愛",
 "i": 0,
 "hash": "d70ada6faff18e981931ffc95449b41e",
-"before": "18 太公對老婆的疼愛｜童話村"
+"before": "18 太公對老婆的疼愛｜童話村 (感謝shouhua提供/ᐠ｡ꞈ｡ᐟ\\)"
+},
+{
+"doc": "故事書任務攻略1~6本 by __zann.s",
+"docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
+"tab": "t.dmee27dhthjw",
+"title": "18 太公對老婆的疼愛",
+"i": 1,
+"hash": "c1b5d690c57e7318dbfe9686adc1f5a3",
+"before": "蝦肉 x20 給 蓮婆婆"
+},
+{
+"doc": "故事書任務攻略1~6本 by __zann.s",
+"docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
+"tab": "t.dmee27dhthjw",
+"title": "18 太公對老婆的疼愛",
+"i": 2,
+"hash": "a94056a42a6918851ea96b2a59191997",
+"before": "找蓮婆婆對話"
+},
+{
+"doc": "故事書任務攻略1~6本 by __zann.s",
+"docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
+"tab": "t.dmee27dhthjw",
+"title": "18 太公對老婆的疼愛",
+"i": 3,
+"hash": "34e3dfc13e2334cd8806d07184628e79",
+"before": "海豹肉 x15"
 },
 {
 "doc": "故事書任務攻略1~6本 by __zann.s",
@@ -5695,6 +6361,33 @@
 "i": 0,
 "hash": "92a765254963aeeda3432d629ab08e76",
 "before": "22 神仙的卷軸1｜桃花仙境"
+},
+{
+"doc": "故事書任務攻略1~6本 by __zann.s",
+"docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
+"tab": "t.3202lho2tuod",
+"title": "22 神仙的卷軸1",
+"i": 1,
+"hash": "1abe349104809a5af7587e8eebc8fee2",
+"before": "1 神仙的卷軸1"
+},
+{
+"doc": "故事書任務攻略1~6本 by __zann.s",
+"docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
+"tab": "t.3202lho2tuod",
+"title": "22 神仙的卷軸1",
+"i": 2,
+"hash": "1abe349104809a5af7587e8eebc8fee2",
+"before": "2 神仙的卷軸2"
+},
+{
+"doc": "故事書任務攻略1~6本 by __zann.s",
+"docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
+"tab": "t.3202lho2tuod",
+"title": "22 神仙的卷軸1",
+"i": 3,
+"hash": "1abe349104809a5af7587e8eebc8fee2",
+"before": "3 神仙的卷軸3"
 },
 {
 "doc": "故事書任務攻略1~6本 by __zann.s",
@@ -6603,7 +7296,7 @@
 "title": "08 謠言",
 "i": 2,
 "hash": "ef995c3fe6e02e88e2cb125e893b8c4a",
-"before": "2 在接 未來之門 給一瓶萬能藥"
+"before": "給一瓶萬能藥"
 },
 {
 "doc": "故事書任務攻略7~10本 by __zann.s",
@@ -6612,7 +7305,7 @@
 "title": "08 謠言",
 "i": 3,
 "hash": "e88227741acb8dd0d17ef34de83d1d8b",
-"before": "3 在接 這裡是哪裡?!右邊第一扇門再往右走 被破壞的弓箭手村"
+"before": "右邊第一扇門再往右走 被破壞的弓箭手村"
 },
 {
 "doc": "故事書任務攻略7~10本 by __zann.s",
@@ -6639,7 +7332,7 @@
 "title": "08 謠言",
 "i": 6,
 "hash": "db405194e6173380c401c4207ebfa21d",
-"before": "28 要塞襲擊II  正式C 500隻 (要170等) 掉落物留150解32任務"
+"before": "正式C 500隻 (要170等) 掉落物留150解32任務"
 },
 {
 "doc": "故事書任務攻略7~10本 by __zann.s",
@@ -6648,7 +7341,7 @@
 "title": "08 謠言",
 "i": 7,
 "hash": "927ece8fd843a52be1bbb850f59ce3bc",
-"before": "29 要塞襲擊III 正式D 500隻 掉落物留100解32任務"
+"before": "正式D 500隻 掉落物留100解32任務"
 },
 {
 "doc": "故事書任務攻略7~10本 by __zann.s",
@@ -6657,7 +7350,7 @@
 "title": "08 謠言",
 "i": 8,
 "hash": "a5e03da338fcd35e8fe5babf692bd628",
-"before": "30 要塞襲擊IV 正式E 500隻 掉落物留200解33任務"
+"before": "正式E 500隻 掉落物留200解33任務"
 },
 {
 "doc": "故事書任務攻略7~10本 by __zann.s",
@@ -6666,7 +7359,7 @@
 "title": "08 謠言",
 "i": 9,
 "hash": "06b25aacba21e4740b4c64bd9964ffc7",
-"before": "31 找回的笑容 打正式騎士B 會掉書"
+"before": "打正式騎士B 會掉書"
 },
 {
 "doc": "故事書任務攻略7~10本 by __zann.s",
@@ -6675,7 +7368,7 @@
 "title": "08 謠言",
 "i": 10,
 "hash": "9ecf1541c34d6af7d32f1e4bb849b3d4",
-"before": "32 麻煩 手套 x100(正式D)、頭巾(正式C) x150"
+"before": "手套 x100(正式D)、頭巾(正式C) x150"
 },
 {
 "doc": "故事書任務攻略7~10本 by __zann.s",
@@ -6684,7 +7377,7 @@
 "title": "08 謠言",
 "i": 11,
 "hash": "63244eb3b14793d150ec1542f2e83261",
-"before": "33 猶塔的護帶 騎士團的肩甲x200 (正式E)"
+"before": "騎士團的肩甲x200 (正式E)"
 },
 {
 "doc": "故事書任務攻略7~10本 by __zann.s",
@@ -6693,7 +7386,7 @@
 "title": "08 謠言",
 "i": 12,
 "hash": "964c44340cb983d12b3f34b13f09f960",
-"before": "34 騎士團處置 I 上級A x500"
+"before": "上級A x500"
 },
 {
 "doc": "故事書任務攻略7~10本 by __zann.s",
@@ -6702,7 +7395,7 @@
 "title": "08 謠言",
 "i": 13,
 "hash": "98811e9a2846496b677e0777ec14fead",
-"before": "35 騎士團處置 II 上級B x500"
+"before": "上級B x500"
 },
 {
 "doc": "故事書任務攻略7~10本 by __zann.s",
@@ -6711,7 +7404,7 @@
 "title": "08 謠言",
 "i": 14,
 "hash": "24af79a52979e2ff0d2f6ffcd59cc020",
-"before": "39 強大的武器 強力魔力的短杖 x1 ( 上級B)"
+"before": "強力魔力的短杖 x1 ( 上級B)"
 },
 {
 "doc": "故事書任務攻略7~10本 by __zann.s",
@@ -6720,7 +7413,7 @@
 "title": "08 謠言",
 "i": 15,
 "hash": "03e0a8b0d8ec670bf2f6556087118686",
-"before": "40 小安的誤會 強力弓箭 x1 (上級D) 比克．愛德華接 給小安"
+"before": "強力弓箭 x1 (上級D) 比克．愛德華接 給小安"
 },
 {
 "doc": "故事書任務攻略7~10本 by __zann.s",
@@ -6729,7 +7422,7 @@
 "title": "08 謠言",
 "i": 16,
 "hash": "27ba27ecb46f79af8b67d6f6eb257285",
-"before": "41 相配的武器 華麗的劍 X1(上級E )"
+"before": "華麗的劍 X1(上級E )"
 },
 {
 "doc": "故事書任務攻略7~10本 by __zann.s",
@@ -6738,7 +7431,7 @@
 "title": "08 謠言",
 "i": 17,
 "hash": "663847722a5a064ccf850d243f758b69",
-"before": "42 被孤立的村莊 走過去右邊光點 跳完成任務 再回家卷軸"
+"before": "走過去右邊光點 跳完成任務 再回家卷軸"
 },
 {
 "doc": "故事書任務攻略7~10本 by __zann.s",
@@ -6747,7 +7440,7 @@
 "title": "08 謠言",
 "i": 18,
 "hash": "46790a553e023f0df9546e3711a444a9",
-"before": "42 被孤立的村莊 走過去右邊光點 跳完成任務 再回家卷軸"
+"before": "走過去右邊光點 跳完成任務 再回家卷軸"
 },
 {
 "doc": "故事書任務攻略7~10本 by __zann.s",
@@ -6756,7 +7449,7 @@
 "title": "08 謠言",
 "i": 19,
 "hash": "d30ed0d3bdfa9ecd4660b4e20686ed62",
-"before": "42 被孤立的村莊 走過去右邊光點 跳完成任務 再回家卷軸"
+"before": "走過去右邊光點 跳完成任務 再回家卷軸"
 },
 {
 "doc": "故事書任務攻略7~10本 by __zann.s",
@@ -6801,7 +7494,7 @@
 "title": "08 謠言",
 "i": 24,
 "hash": "4de8c840f89c9c687d1de38017bbb0fc",
-"before": "45 那因哈特 上級騎士團處置 上級ABCDE各100隻"
+"before": "上級騎士團處置 上級ABCDE各100隻"
 },
 {
 "doc": "故事書任務攻略7~10本 by __zann.s",
@@ -6819,7 +7512,7 @@
 "title": "08 謠言",
 "i": 26,
 "hash": "cb48bd5f3d9e6d0afc9b21f523c15248",
-"before": "47 西格諾斯庭園 走到底會跳通知在訊息欄內"
+"before": "走到底會跳通知在訊息欄內"
 },
 {
 "doc": "故事書任務攻略7~10本 by __zann.s",
@@ -6828,7 +7521,7 @@
 "title": "08 謠言",
 "i": 27,
 "hash": "975ee5164f035bebf81fd2da72a24ff2",
-"before": "47 西格諾斯庭園 走到底會跳通知在訊息欄內"
+"before": "走到底會跳通知在訊息欄內"
 },
 {
 "doc": "故事書任務攻略7~10本 by __zann.s",
@@ -6837,7 +7530,7 @@
 "title": "08 謠言",
 "i": 28,
 "hash": "944a4085664298b8d34e27959904236f",
-"before": "47 西格諾斯庭園 走到底會跳通知在訊息欄內"
+"before": "走到底會跳通知在訊息欄內"
 },
 {
 "doc": "故事書任務攻略7~10本 by __zann.s",
@@ -6846,7 +7539,7 @@
 "title": "08 謠言",
 "i": 29,
 "hash": "06d053fe4aa80d08392da67444bd3029",
-"before": "47 西格諾斯庭園 走到底會跳通知在訊息欄內"
+"before": "走到底會跳通知在訊息欄內"
 },
 {
 "doc": "故事書任務攻略7~10本 by __zann.s",
@@ -6999,7 +7692,7 @@
 "title": "01 學習納希文化",
 "i": 0,
 "hash": "0187437f5d6db0a4c73ad41cfbc6336d",
-"before": "1 學習納希的文化 納希民宅 巴伊倫接>納希宮殿中間的水點一下>巴伊倫回"
+"before": "納希民宅 巴伊倫接>納希宮殿中間的水點一下>巴伊倫回"
 },
 {
 "doc": "故事書任務攻略7~10本 by __zann.s",
@@ -7062,7 +7755,7 @@
 "title": "01 學習納希文化",
 "i": 7,
 "hash": "7a1ef117372b618fdc285279d50eb0dc",
-"before": "9 為姐姐準備的禮物 仙人掌花 x20>宮殿 沙惠拉吉德 獲得鋰母礦 x5"
+"before": "仙人掌花 x20>宮殿 沙惠拉吉德 獲得鋰母礦 x5"
 },
 {
 "doc": "故事書任務攻略7~10本 by __zann.s",
@@ -7071,7 +7764,7 @@
 "title": "01 學習納希文化",
 "i": 8,
 "hash": "50e63339483b67b31d6ab24fd4580cf0",
-"before": "9 為姐姐準備的禮物 仙人掌花 x20>宮殿 沙惠拉吉德 獲得鋰母礦 x5"
+"before": "仙人掌花 x20>宮殿 沙惠拉吉德 獲得鋰母礦 x5"
 },
 {
 "doc": "故事書任務攻略7~10本 by __zann.s",
@@ -7080,7 +7773,7 @@
 "title": "01 學習納希文化",
 "i": 9,
 "hash": "5029018c59bd37782b137f13070bddb7",
-"before": "10 舞女的鈴鐺聲 蛇鈴鐺 x20"
+"before": "蛇鈴鐺 x20"
 },
 {
 "doc": "故事書任務攻略7~10本 by __zann.s",
@@ -7089,7 +7782,7 @@
 "title": "01 學習納希文化",
 "i": 10,
 "hash": "4a961cdbc6d57d4a1e662d38c1bdd96d",
-"before": "10 舞女的鈴鐺聲 蛇鈴鐺 x20"
+"before": "蛇鈴鐺 x20"
 },
 {
 "doc": "故事書任務攻略7~10本 by __zann.s",
@@ -7098,7 +7791,7 @@
 "title": "01 學習納希文化",
 "i": 11,
 "hash": "55460c6f4a921a5b808c567c7ca39165",
-"before": "11 舞女的劍舞 民宅門口回任務"
+"before": "民宅門口回任務"
 },
 {
 "doc": "故事書任務攻略7~10本 by __zann.s",
@@ -7107,7 +7800,7 @@
 "title": "01 學習納希文化",
 "i": 12,
 "hash": "9c55244840b63d9af6df4af84fb6daa3",
-"before": "12 製造華麗的劍 貓眼石 x4(任務道具不好打)、禿鷹的啄 x30"
+"before": "貓眼石 x4(任務道具不好打)、禿鷹的啄 x30"
 },
 {
 "doc": "故事書任務攻略7~10本 by __zann.s",
@@ -7170,7 +7863,7 @@
 "title": "01 學習納希文化",
 "i": 19,
 "hash": "11c79416c1d40e9abe1a361f0440967b",
-"before": "18 沙影團員的委託 ?! 1 仙人掌的莖 x30"
+"before": "仙人掌的莖 x30"
 },
 {
 "doc": "故事書任務攻略7~10本 by __zann.s",
@@ -7179,7 +7872,7 @@
 "title": "01 學習納希文化",
 "i": 20,
 "hash": "67f577b65d8c0307332d7bd1c0626178",
-"before": "19 沙影團員的委託 ?! 2"
+"before": "仙人掌的刺 x50"
 },
 {
 "doc": "故事書任務攻略7~10本 by __zann.s",
@@ -7188,7 +7881,7 @@
 "title": "01 學習納希文化",
 "i": 21,
 "hash": "d63a43c0c68cbc2f71035d5d95992657",
-"before": "20 沙影團員的委託 ?! 3 (皇后那張圖右手邊那堆寶物)"
+"before": "(皇后那張圖右手邊那堆寶物)"
 },
 {
 "doc": "故事書任務攻略7~10本 by __zann.s",
@@ -7197,7 +7890,7 @@
 "title": "01 學習納希文化",
 "i": 22,
 "hash": "0f48a4ffde66741232735f032f09635c",
-"before": "20 沙影團員的委託 ?! 3 (皇后那張圖右手邊那堆寶物)"
+"before": "(皇后那張圖右手邊那堆寶物)"
 },
 {
 "doc": "故事書任務攻略7~10本 by __zann.s",
@@ -7260,7 +7953,7 @@
 "title": "01 學習納希文化",
 "i": 29,
 "hash": "dc77383a3355abc29890b33ee2a86f5c",
-"before": "25 帶有弓的男子 蘋果 x10 雞蛋 x10 紅蘿蔔 x50[公砂兔]"
+"before": "蘋果 x10 雞蛋 x10 紅蘿蔔 x50[公砂兔]"
 },
 {
 "doc": "故事書任務攻略7~10本 by __zann.s",
@@ -7287,7 +7980,7 @@
 "title": "01 學習納希文化",
 "i": 32,
 "hash": "3bdfb6a55b4edbac247145953a460a60",
-"before": "28 帶有鐵錘的男子 沙漠蛇 x100隻"
+"before": "沙漠蛇 x100隻"
 },
 {
 "doc": "故事書任務攻略7~10本 by __zann.s",
@@ -7359,7 +8052,7 @@
 "title": "01 學習納希文化",
 "i": 40,
 "hash": "b23f159b20afad205cbe9edf80d4c144",
-"before": "36 任務完成! 到定點在變身>45 搶奪王妃的絲綢"
+"before": "到定點在變身>45 搶奪王妃的絲綢"
 },
 {
 "doc": "故事書任務攻略7~10本 by __zann.s",
@@ -7368,7 +8061,7 @@
 "title": "01 學習納希文化",
 "i": 41,
 "hash": "e2bbc4e073d567e3014a02b5c550441b",
-"before": "37 對善行的適當的獎勵 西琳>回熾熱沙漠洞穴點寶箱領獎勵"
+"before": "西琳>回熾熱沙漠洞穴點寶箱領獎勵"
 },
 {
 "doc": "故事書任務攻略7~10本 by __zann.s",
@@ -7377,7 +8070,7 @@
 "title": "01 學習納希文化",
 "i": 42,
 "hash": "3e538dd80489ab7a8acabe8364549992",
-"before": "37 對善行的適當的獎勵 西琳>回熾熱沙漠洞穴點寶箱領獎勵"
+"before": "西琳>回熾熱沙漠洞穴點寶箱領獎勵"
 },
 {
 "doc": "故事書任務攻略7~10本 by __zann.s",
@@ -7386,7 +8079,7 @@
 "title": "01 學習納希文化",
 "i": 43,
 "hash": "52f442bddaa5b524827af901ebfabbb6",
-"before": "38 米奇里的好習慣 玩具城或童話村買 青銅弓箭 x10000"
+"before": "玩具城或童話村買 青銅弓箭 x10000"
 },
 {
 "doc": "故事書任務攻略7~10本 by __zann.s",
@@ -7395,7 +8088,7 @@
 "title": "01 學習納希文化",
 "i": 44,
 "hash": "1c871757d6f45e9c9b1fbbf9494e475f",
-"before": "38 米奇里的好習慣 玩具城或童話村買 青銅弓箭 x10000"
+"before": "玩具城或童話村買 青銅弓箭 x10000"
 },
 {
 "doc": "故事書任務攻略7~10本 by __zann.s",
@@ -7404,7 +8097,7 @@
 "title": "01 學習納希文化",
 "i": 45,
 "hash": "8db29be601f0be7aca4387b73d7e59cd",
-"before": "40 與提肯的交易 付50000楓幣給提肯"
+"before": "付50000楓幣給提肯"
 },
 {
 "doc": "故事書任務攻略7~10本 by __zann.s",
@@ -7467,7 +8160,7 @@
 "title": "01 學習納希文化",
 "i": 52,
 "hash": "36226b53765d4e6e570a36c5d4c75244",
-"before": "44 提肯的髮根"
+"before": "耳罩 x10"
 },
 {
 "doc": "故事書任務攻略7~10本 by __zann.s",
@@ -7494,7 +8187,7 @@
 "title": "02 愛玫瑰花的小王子",
 "i": 1,
 "hash": "c43b0396b3df7422da5e33fb7df3ef1f",
-"before": "1 愛玫瑰花的小王子 乾旱沙漠接取，沙漠露珠 x5(仙人掌都有)"
+"before": "乾旱沙漠接取，沙漠露珠 x5(仙人掌都有)"
 },
 {
 "doc": "故事書任務攻略7~10本 by __zann.s",
@@ -7503,7 +8196,7 @@
 "title": "02 愛玫瑰花的小王子",
 "i": 2,
 "hash": "bf812d98033006fe0250619a9c7f3315",
-"before": "2 愛星星的小王子 狐蒙打 望遠鏡 x20"
+"before": "狐蒙打 望遠鏡 x20"
 },
 {
 "doc": "故事書任務攻略7~10本 by __zann.s",
@@ -7575,7 +8268,7 @@
 "title": "03 羅密歐的禮物",
 "i": 5,
 "hash": "1d8311a98090f36a01c25aad9da61b56",
-"before": "1 羅密歐的禮物 五月露水 x20"
+"before": "五月露水 x20"
 },
 {
 "doc": "故事書任務攻略7~10本 by __zann.s",
@@ -7584,7 +8277,7 @@
 "title": "03 羅密歐的禮物",
 "i": 6,
 "hash": "18a99714a1c9266ddd39e40f915b4ede",
-"before": "1 羅密歐的禮物 五月露水 x20"
+"before": "五月露水 x20"
 },
 {
 "doc": "故事書任務攻略7~10本 by __zann.s",
@@ -7701,7 +8394,7 @@
 "title": "04 與仲介商的交易",
 "i": 0,
 "hash": "1bd6ee64aba2cfc28499003b2d0468df",
-"before": "1 與仲介商的交易 10000楓幣"
+"before": "10000楓幣"
 },
 {
 "doc": "故事書任務攻略7~10本 by __zann.s",
@@ -7710,7 +8403,7 @@
 "title": "04 與仲介商的交易",
 "i": 1,
 "hash": "207e01e9d1eca03a5bcc9ed0c884c559",
-"before": "4 卡帕萊特協會長的考驗 黑水晶母礦 x2"
+"before": "黑水晶母礦 x2"
 },
 {
 "doc": "故事書任務攻略7~10本 by __zann.s",
@@ -7737,7 +8430,7 @@
 "title": "04 與仲介商的交易",
 "i": 4,
 "hash": "9a45f36a7e390c4bab1da38640d08b20",
-"before": "5 卡帕萊特的披風 ➡️右邊光點找麥德回答問題 選項4.1.3"
+"before": "➡️右邊光點找麥德回答問題 選項4.1.3"
 },
 {
 "doc": "故事書任務攻略7~10本 by __zann.s",
@@ -7755,7 +8448,7 @@
 "title": "04 與仲介商的交易",
 "i": 6,
 "hash": "3ab710058d650aa4d6c3fa049972a168",
-"before": "43 被排斥的研究與蒙特鳩 穿蒙特鳩披風，羅密歐組隊相關任務 王關左上角小怪會掉書"
+"before": "穿蒙特鳩披風接，羅密歐組隊相關任務 王關左上角小怪會掉書"
 },
 {
 "doc": "故事書任務攻略7~10本 by __zann.s",
@@ -7764,7 +8457,7 @@
 "title": "04 與仲介商的交易",
 "i": 7,
 "hash": "961ca777c03eedd210e0a19642104925",
-"before": "41 生命鍊成的必要性 穿卡帕萊特披風沙漠毒蠍 x80，蠍子毒針 x40"
+"before": "穿卡帕萊特披風沙漠毒蠍 x80，蠍子毒針 x40"
 },
 {
 "doc": "故事書任務攻略7~10本 by __zann.s",
@@ -7773,7 +8466,7 @@
 "title": "04 與仲介商的交易",
 "i": 8,
 "hash": "6f6f0ee97b06b0bcf168cf68545e06e5",
-"before": "7 妨礙卡帕萊特 穿蒙特鳩披風，強化鋰礦穆太 x200"
+"before": "穿蒙特鳩披風，強化鋰礦穆太 x200"
 },
 {
 "doc": "故事書任務攻略7~10本 by __zann.s",
@@ -7782,7 +8475,7 @@
 "title": "04 與仲介商的交易",
 "i": 9,
 "hash": "63b026f5ea40a470b21d7ec884bc5dac",
-"before": "12 打敗洛伊德 穿卡帕萊特披風 ，洛伊德 x80"
+"before": "穿卡帕萊特披風 ，洛伊德 x80"
 },
 {
 "doc": "故事書任務攻略7~10本 by __zann.s",
@@ -7827,7 +8520,7 @@
 "title": "04 與仲介商的交易",
 "i": 14,
 "hash": "f5a5f75b5c95c28fa2f0052296386fd8",
-"before": "書桌，壁，畫框，回任務選選項4關於墜飾"
+"before": "圖片僅供參考"
 },
 {
 "doc": "故事書任務攻略7~10本 by __zann.s",
@@ -7836,7 +8529,7 @@
 "title": "04 與仲介商的交易",
 "i": 15,
 "hash": "4ff8cb450b6896f181d1434dd0dd46d8",
-"before": "書桌，壁，畫框，回任務選選項4關於墜飾"
+"before": "圖片僅供參考"
 },
 {
 "doc": "故事書任務攻略7~10本 by __zann.s",
@@ -7845,7 +8538,7 @@
 "title": "04 與仲介商的交易",
 "i": 16,
 "hash": "6051d15a821fd29567557509e4d7ca6f",
-"before": "14 麥德的考驗 穿卡帕萊特披風，哈們庫魯 x100"
+"before": "穿卡帕萊特披風，哈們庫魯 x100"
 },
 {
 "doc": "故事書任務攻略7~10本 by __zann.s",
@@ -7854,7 +8547,7 @@
 "title": "04 與仲介商的交易",
 "i": 17,
 "hash": "a9115c0e99661b57e6f4c5e7306a9b95",
-"before": "15 仲介商的情報 穿卡帕萊特披風，找仲介商付五萬楓幣"
+"before": "穿卡帕萊特披風，找仲介商付五萬楓幣"
 },
 {
 "doc": "故事書任務攻略7~10本 by __zann.s",
@@ -7863,7 +8556,7 @@
 "title": "04 與仲介商的交易",
 "i": 18,
 "hash": "9bbf406116971bbabf46ab7f951862aa",
-"before": "16 特力的好友穿卡帕萊特披風，去冰原雪域找流浪煉金術師"
+"before": "穿卡帕萊特披風，去冰原雪域找流浪煉金術師"
 },
 {
 "doc": "故事書任務攻略7~10本 by __zann.s",
@@ -7872,7 +8565,7 @@
 "title": "04 與仲介商的交易",
 "i": 19,
 "hash": "0dea3c4fa41e1f823cead2f7653a21f1",
-"before": "16 特力的好友穿卡帕萊特披風，去冰原雪域找流浪煉金術師"
+"before": "穿卡帕萊特披風，去冰原雪域找流浪煉金術師"
 },
 {
 "doc": "故事書任務攻略7~10本 by __zann.s",
@@ -7881,7 +8574,7 @@
 "title": "04 與仲介商的交易",
 "i": 20,
 "hash": "1123422acf2cd5696989ea184fb0b1a7",
-"before": "17 幽靈派溫 左邊燈泡接任務 派溫回任務"
+"before": "左邊燈泡接任務 派溫回任務"
 },
 {
 "doc": "故事書任務攻略7~10本 by __zann.s",
@@ -7890,7 +8583,7 @@
 "title": "04 與仲介商的交易",
 "i": 21,
 "hash": "4e3402ef7c712859ac8537dc053f85d8",
-"before": "38 派溫的通行證 打老頭就會掉"
+"before": "打老頭就會掉"
 },
 {
 "doc": "故事書任務攻略7~10本 by __zann.s",
@@ -7899,7 +8592,7 @@
 "title": "04 與仲介商的交易",
 "i": 22,
 "hash": "1c91b56bd461429eef76d77b8c2e4a9c",
-"before": "39 尋找密碼 出入證 x100"
+"before": "出入證 x100"
 },
 {
 "doc": "故事書任務攻略7~10本 by __zann.s",
@@ -7917,7 +8610,7 @@
 "title": "04 與仲介商的交易",
 "i": 24,
 "hash": "6b968e9a6bbdd569177603e4ff8b6c18",
-"before": "18 派溫的實驗室 賽伊迪x200"
+"before": "賽伊迪x200"
 },
 {
 "doc": "故事書任務攻略7~10本 by __zann.s",
@@ -7935,7 +8628,7 @@
 "title": "04 與仲介商的交易",
 "i": 26,
 "hash": "e991154ec2ee59c014343564f2763865",
-"before": "21 菲莉亞的墜飾 特力家的相框裡獲得銀墬飾，調查地下書房。"
+"before": "特力家的相框裡獲得銀墬飾，調查地下書房。"
 },
 {
 "doc": "故事書任務攻略7~10本 by __zann.s",
@@ -7944,7 +8637,7 @@
 "title": "04 與仲介商的交易",
 "i": 27,
 "hash": "a695747b6c0ce665b247666d587e2d8e",
-"before": "21 菲莉亞的墜飾 特力家的相框裡獲得銀墬飾，調查地下書房。"
+"before": "特力家的相框裡獲得銀墬飾，調查地下書房。"
 },
 {
 "doc": "故事書任務攻略7~10本 by __zann.s",
@@ -7989,7 +8682,7 @@
 "title": "04 與仲介商的交易",
 "i": 32,
 "hash": "96cb2662873d708aee88d962ac278ee3",
-"before": "23 秘密書的鑰匙 選項 書，銀飾放進去"
+"before": "選項 書，銀飾放進去"
 },
 {
 "doc": "故事書任務攻略7~10本 by __zann.s",
@@ -8025,7 +8718,7 @@
 "title": "04 與仲介商的交易",
 "i": 36,
 "hash": "b0065e9ecf7afa54c20bdf6380b069ee",
-"before": "25 特力的真相 找亞凱斯特"
+"before": "找亞凱斯特"
 },
 {
 "doc": "故事書任務攻略7~10本 by __zann.s",
@@ -8034,7 +8727,7 @@
 "title": "04 與仲介商的交易",
 "i": 37,
 "hash": "430db8aaca85bfec6383581938d212eb",
-"before": "26 隱藏的字句 哈摩斯庫拉的血 x1(任務道具)"
+"before": "哈摩斯庫拉的血 x1(任務道具)"
 },
 {
 "doc": "故事書任務攻略7~10本 by __zann.s",
@@ -8043,7 +8736,7 @@
 "title": "04 與仲介商的交易",
 "i": 38,
 "hash": "7fdcb25910531504ddadc1c5229c880d",
-"before": "26 隱藏的字句 哈摩斯庫拉的血 x1(任務道具)"
+"before": "哈摩斯庫拉的血 x1(任務道具)"
 },
 {
 "doc": "故事書任務攻略7~10本 by __zann.s",
@@ -8133,7 +8826,7 @@
 "title": "04 與仲介商的交易",
 "i": 48,
 "hash": "68ee3ee4708c6aba8cdc3786daeac8a1",
-"before": "33 特力的願望 燈泡接任務直接傳送到隱藏圖"
+"before": "燈泡接任務直接傳送到隱藏圖"
 },
 {
 "doc": "故事書任務攻略7~10本 by __zann.s",
@@ -8232,7 +8925,7 @@
 "title": "04 與仲介商的交易",
 "i": 59,
 "hash": "2bea380a47e8d7e2181a52c8c81100fb",
-"before": "32 為了菲莉亞  結局只需要選一個就好 有+名聲跟特水"
+"before": "結局只需要選一個就好 有+名聲跟特水"
 },
 {
 "doc": "故事書任務攻略7~10本 by __zann.s",
@@ -8268,7 +8961,7 @@
 "title": "05 琪妮的洛伊德研究",
 "i": 1,
 "hash": "3c89adf88beb708e226c4acad209a3b9",
-"before": "1 琪妮的洛伊德研究  電線捆 x80"
+"before": "電線捆 x80"
 },
 {
 "doc": "故事書任務攻略7~10本 by __zann.s",
@@ -8277,7 +8970,7 @@
 "title": "05 琪妮的洛伊德研究",
 "i": 2,
 "hash": "85f2c2294f74841bbb0a036dfcf6a3f4",
-"before": "2 琪妮的奈歐洛伊德研究 插頭 x160"
+"before": "插頭 x160"
 },
 {
 "doc": "故事書任務攻略7~10本 by __zann.s",
@@ -8313,7 +9006,7 @@
 "title": "05 琪妮的洛伊德研究",
 "i": 6,
 "hash": "4b3af66e0a9be9124cb9c95cf97b8df0",
-"before": "琪妮的禮物(不在任務裡?) 鋼鐵碎片 x100、強化版鋼鐵碎片 x100"
+"before": "鋼鐵碎片 x100、強化版鋼鐵碎片 x100"
 },
 {
 "doc": "故事書任務攻略7~10本 by __zann.s",
@@ -10860,7 +11553,7 @@
 "title": "14 田地收割",
 "i": 7,
 "hash": "8ff207511b1773f22dc5b6dc67212b06",
-"before": "非故事書任務 非凡設計師 天魔殭屍服裝、帽子碎片 各10個 可獲得5個天魔殭屍變身藥水"
+"before": "番外69 非凡設計師 天魔殭屍服裝、帽子碎片 各10個 可獲得5個天魔殭屍變身藥水"
 },
 {
 "doc": "故事書任務攻略7~10本 by __zann.s",
@@ -10869,7 +11562,7 @@
 "title": "14 田地收割",
 "i": 8,
 "hash": "f9cd18a7aafefe9e177800fa1bd4f7a4",
-"before": "非故事書任務 非凡設計師 天魔殭屍服裝、帽子碎片 各10個 可獲得5個天魔殭屍變身藥水"
+"before": "番外69 非凡設計師 天魔殭屍服裝、帽子碎片 各10個 可獲得5個天魔殭屍變身藥水"
 },
 {
 "doc": "故事書任務攻略7~10本 by __zann.s",
@@ -10977,7 +11670,7 @@
 "title": "17 殭屍符咒回收",
 "i": 1,
 "hash": "1d6225a549c660443924663eb416c4ca",
-"before": "1 殭屍符咒回收 老舊的殭屍符咒 x50"
+"before": "老舊的殭屍符咒 x50"
 },
 {
 "doc": "故事書任務攻略7~10本 by __zann.s",
@@ -10986,7 +11679,7 @@
 "title": "17 殭屍符咒回收",
 "i": 2,
 "hash": "45ed6b5330bc72082ce5f19afeb4f5ab",
-"before": "2 破舊的殭屍符咒 老舊的殭屍符咒 x100"
+"before": "老舊的殭屍符咒 x100"
 },
 {
 "doc": "故事書任務攻略7~10本 by __zann.s",
@@ -10995,7 +11688,7 @@
 "title": "17 殭屍符咒回收",
 "i": 3,
 "hash": "2a4d0f577a9036028e040344c3f7622f",
-"before": "3 藥用殭屍毒 殭屍毒液 x100"
+"before": "殭屍毒液 x100"
 },
 {
 "doc": "故事書任務攻略7~10本 by __zann.s",
@@ -11004,7 +11697,7 @@
 "title": "17 殭屍符咒回收",
 "i": 4,
 "hash": "8906bc758fbdf89d6f8c64471c57f0c5",
-"before": "4 天魔殭屍符咒 天魔殭屍符咒x5"
+"before": "天魔殭屍符咒x5"
 },
 {
 "doc": "故事書任務攻略7~10本 by __zann.s",
@@ -11193,7 +11886,7 @@
 "title": "番外-豫園69-71",
 "i": 6,
 "hash": "9a22f6213f0e47d09043310cf1c22cc5",
-"before": "70 1南京路巡邏"
+"before": "70 南京路巡邏"
 },
 {
 "doc": "故事書任務攻略7~10本 by __zann.s",
@@ -11220,7 +11913,7 @@
 "title": "番外-豫園69-71",
 "i": 9,
 "hash": "4eff42eeb70892575329b85a69d76bcc",
-"before": "1 外灘治安維護計畫 殭屍 x200隻 經驗 1153293"
+"before": "殭屍 x200隻 經驗 1153293"
 },
 {
 "doc": "故事書任務攻略7~10本 by __zann.s",
@@ -11229,7 +11922,7 @@
 "title": "番外-豫園69-71",
 "i": 10,
 "hash": "f7793ce2e2c9098e9806030c0bdba456",
-"before": "1 外灘治安維護計畫 殭屍 x200隻 經驗 1153293"
+"before": "殭屍 x200隻 經驗 1153293"
 },
 {
 "doc": "故事書任務攻略7~10本 by __zann.s",
@@ -11247,7 +11940,7 @@
 "title": "古董交易/兌換30天圖騰",
 "i": 0,
 "hash": "8a96449189d458b2db16767a69262222",
-"before": ""
+"before": "歡迎提供其他圖騰數值圖片"
 },
 {
 "doc": "故事書任務攻略7~10本 by __zann.s",
@@ -11256,7 +11949,7 @@
 "title": "古董交易/兌換30天圖騰",
 "i": 1,
 "hash": "b40311194ebdeeefbbf2fd7e2c7ad0fe",
-"before": ""
+"before": "歡迎提供其他圖騰數值圖片"
 },
 {
 "doc": "故事書任務攻略7~10本 by __zann.s",
@@ -11265,7 +11958,7 @@
 "title": "古董交易/兌換30天圖騰",
 "i": 2,
 "hash": "43088fda31d7a67ad01b0c4dc0894ff6",
-"before": ""
+"before": "歡迎提供其他圖騰數值圖片"
 },
 {
 "doc": "故事書任務攻略7~10本 by __zann.s",
@@ -11274,7 +11967,7 @@
 "title": "古董交易/兌換30天圖騰",
 "i": 3,
 "hash": "f5be663db7fba75c7384f893264de486",
-"before": ""
+"before": "歡迎提供其他圖騰數值圖片"
 },
 {
 "doc": "故事書任務攻略7~10本 by __zann.s",
@@ -11283,7 +11976,7 @@
 "title": "古董交易/兌換30天圖騰",
 "i": 4,
 "hash": "80d5731036e793f4bfceb29417f7aa43",
-"before": ""
+"before": "歡迎提供其他圖騰數值圖片"
 },
 {
 "doc": "故事書任務攻略7~10本 by __zann.s",
@@ -11292,6 +11985,132 @@
 "title": "古董交易/兌換30天圖騰",
 "i": 5,
 "hash": "2eaba43e01a375ad61d621289a4c21db",
+"before": "歡迎提供其他圖騰數值圖片"
+},
+{
+"doc": "故事書任務攻略7~10本 by __zann.s",
+"docId": "1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw",
+"tab": "t.dyti8me2ju8d",
+"title": "冰騎士的詛咒前置任務",
+"i": 0,
+"hash": "330cf9304ed8f3bf6717b0fe90065f5c",
 "before": ""
+},
+{
+"doc": "故事書任務攻略7~10本 by __zann.s",
+"docId": "1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw",
+"tab": "t.dyti8me2ju8d",
+"title": "冰騎士的詛咒前置任務",
+"i": 1,
+"hash": "f85ce46aeac0fb801498e951c56c7caf",
+"before": "左邊燈泡接取 會直接傳送到獅子王城門口"
+},
+{
+"doc": "故事書任務攻略7~10本 by __zann.s",
+"docId": "1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw",
+"tab": "t.dyti8me2ju8d",
+"title": "冰騎士的詛咒前置任務",
+"i": 2,
+"hash": "4183607a340fb6fba0a626a5de31477b",
+"before": "左邊燈泡接取 會直接傳送到獅子王城門口"
+},
+{
+"doc": "故事書任務攻略7~10本 by __zann.s",
+"docId": "1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw",
+"tab": "t.dyti8me2ju8d",
+"title": "冰騎士的詛咒前置任務",
+"i": 3,
+"hash": "52d70b60149d3edfc98837cf34eecdcc",
+"before": "走去第四座塔調查完後再走回門口"
+},
+{
+"doc": "故事書任務攻略7~10本 by __zann.s",
+"docId": "1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw",
+"tab": "t.dyti8me2ju8d",
+"title": "冰騎士的詛咒前置任務",
+"i": 4,
+"hash": "037fd0f3afddffab9c35113d6793696f",
+"before": "走去第四座塔調查完後再走回門口"
+},
+{
+"doc": "故事書任務攻略7~10本 by __zann.s",
+"docId": "1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw",
+"tab": "t.dyti8me2ju8d",
+"title": "冰騎士的詛咒前置任務",
+"i": 5,
+"hash": "8d572c09dca8015745e7c15e210a70ac",
+"before": "走去第四座塔調查完後再走回門口"
+},
+{
+"doc": "故事書任務攻略7~10本 by __zann.s",
+"docId": "1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw",
+"tab": "t.dyti8me2ju8d",
+"title": "冰騎士的詛咒前置任務",
+"i": 6,
+"hash": "b4aec83ea2a7963ee20e856aafd1bf17",
+"before": "可以順便解騎士的捲軸(凡雷恩)"
+},
+{
+"doc": "故事書任務攻略7~10本 by __zann.s",
+"docId": "1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw",
+"tab": "t.dyti8me2ju8d",
+"title": "冰騎士的詛咒前置任務",
+"i": 7,
+"hash": "bc0a0fda97ee347a703244c84aa87fba",
+"before": "可以順便解騎士的捲軸(凡雷恩)"
+},
+{
+"doc": "故事書任務攻略7~10本 by __zann.s",
+"docId": "1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw",
+"tab": "t.dyti8me2ju8d",
+"title": "冰騎士的詛咒前置任務",
+"i": 8,
+"hash": "1cad89ba40f1141e8c5ae51b35db7b8d",
+"before": "淨化的圖騰 x50"
+},
+{
+"doc": "故事書任務攻略7~10本 by __zann.s",
+"docId": "1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw",
+"tab": "t.dyti8me2ju8d",
+"title": "冰騎士的詛咒前置任務",
+"i": 9,
+"hash": "68d17b8b2bc355542a5df36156a7f8ab",
+"before": "相關任務 4-6"
+},
+{
+"doc": "故事書任務攻略7~10本 by __zann.s",
+"docId": "1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw",
+"tab": "t.dyti8me2ju8d",
+"title": "冰騎士的詛咒前置任務",
+"i": 10,
+"hash": "dc031b948036bb4cb778228a41373b48",
+"before": "相關任務 4-6"
+},
+{
+"doc": "故事書任務攻略7~10本 by __zann.s",
+"docId": "1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw",
+"tab": "t.dyti8me2ju8d",
+"title": "冰騎士的詛咒前置任務",
+"i": 11,
+"hash": "4c6d71fde4a7aa246cb3a8a39d8149ce",
+"before": "關於組隊"
+},
+{
+"doc": "故事書任務攻略7~10本 by __zann.s",
+"docId": "1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw",
+"tab": "t.dyti8me2ju8d",
+"title": "冰騎士的詛咒前置任務",
+"i": 12,
+"hash": "be7def18d8a8ab81c0903968dea14596",
+"before": "關於組隊"
+},
+{
+"doc": "故事書任務攻略7~10本 by __zann.s",
+"docId": "1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw",
+"tab": "t.dyti8me2ju8d",
+"title": "冰騎士的詛咒前置任務",
+"i": 13,
+"hash": "55d70e5e023c3e4e53ed6f4e79366433",
+"before": "關於組隊"
 }
 ]
