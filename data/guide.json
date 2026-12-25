@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T10:51:50.760Z",
+ "updated": "2026-12-25T18:57:12.028Z",
  "sources": [
   {
    "name": "故事書任務攻略1~6本 by __zann.s",
@@ -9557,7 +9557,7 @@
    "book": "",
    "quest": "第10本｜旅行者的手冊(下)",
    "place": "",
-   "text": "破掉的太陽眼鏡 x100 (旅客殭屍)\n老舊的殭屍符咒 x200 (殭屍)\n殭屍毒液 x100(毒殭屍)\n天魔殭屍符咒x5\n天魔殭屍服裝、帽子碎片 各10個\n豫園回家卷軸 x1\n糯米 x40  紅豆 x30(農場普攻獲得)",
+   "text": "破掉的太陽眼鏡 x100 (旅客殭屍)\n老舊的殭屍符咒 x200 (殭屍)\n殭屍毒液 x100(毒殭屍)\n天魔殭屍符咒x5\n天魔殭屍服裝、帽子碎片 各10個\n豫園回家卷軸 x1\n糯米 x40  紅豆 x30(農場普攻獲得)\n如果你是所有材料已準備好的\n可以接到以下任務一併開始打\n鬧鬼系列\n農場系列\n殭屍系列",
    "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.q130l0nirjxb"
   },
   {
@@ -9566,7 +9566,7 @@
    "book": "第10本｜旅行者的手冊(下)",
    "quest": "01 鄭長老的召喚｜少林寺(115等)",
    "place": "",
-   "text": "01 鄭長老的召喚｜少林寺(115等)\n(回報狂狼有BUG 呼喚我的名字2 會卡住 請換角色來解)\n去之前記得先買一罐 解毒劑 !!!!!!!!!!!!!!!",
+   "text": "01 鄭長老的召喚｜少林寺(115等)\n(回報狂狼勇士有BUG 呼喚我的名字2 會卡住 請換角色來解)\n出發之前記得先買一罐 解毒劑 !!!!(嵩山村雜貨商人)",
    "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.g6xludb6b7mu"
   },
   {
@@ -9881,8 +9881,17 @@
    "book": "第10本｜旅行者的手冊(下)",
    "quest": "02 妖怪珠介紹｜嵩山村",
    "place": "",
-   "text": "13 為了妖怪研究 所有珠子打完後 回任務 經驗549840",
+   "text": "13 為了妖怪研究\n所有珠子打完後 回任務 經驗549840",
    "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.mgzraofwb1kk"
+  },
+  {
+   "doc": "故事書任務攻略7~10本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
+   "book": "第10本｜旅行者的手冊(下)",
+   "quest": "03 通往上海的路｜嵩山村",
+   "place": "",
+   "text": "03 通往上海的路｜嵩山村\n豫園地區速解法",
+   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.x9f25kc26fao"
   },
   {
    "doc": "故事書任務攻略7~10本 by __zann.s",
@@ -9908,7 +9917,7 @@
    "book": "第10本｜旅行者的手冊(下)",
    "quest": "04 站住!例行盤查!｜豫園",
    "place": "",
-   "text": "04 站住!例行盤查!｜豫園\n記得先去雜貨商人買豫園回城卷軸x1",
+   "text": "04 站住!例行盤查!｜豫園\n記得先去雜貨商人買豫園回城卷軸\n(嵩山村可直接傳去豫園)",
    "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.ycfhxp7x1s8h"
   },
   {
@@ -19187,6 +19196,17 @@
    "book": "",
    "quest": "04 摩伊拉的行蹤",
    "place": "",
+   "before": "村長接任務 生命之穴找籠子裡的摩伊拉",
+   "text": "龍的載爭\n等級120以上\n摩伊拉的行\n神木村的村長塔塔曼輿魔法師摩伊拉交情很好，但是\n最近因為摩伊拉訊全無，村長塔塔曼感到有點心。\n摩伊拉同時也與米納爾森林的龍族有密切開係，前不\n久接到能族面臨危的消息而前去忙，但自此以後\n就完全沒到她的任何訊息。看似和平的米納爾森林\n龍族他們到底面臨什度樣的危機，而摩伊拉到底身\n在何處呢？也許在能森林某處找得到他也不定",
+   "image": "img/ocr/de779d05bcbbda27ef6c280b0f8bb910.webp",
+   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.t5i0vm7xdlwi"
+  },
+  {
+   "doc": "故事書任務攻略7~10本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
+   "book": "",
+   "quest": "04 摩伊拉的行蹤",
+   "place": "",
    "before": "+鋰礦石x1+鋼鐵x1",
    "text": "製作變身秘藥\n掉的短刀1個\n等級80以上\n鋼鐵1個\n石1個\n摩伊拉··若想要再次製作變身秘藥，需要去搜集所\n需的材料·接下來·將摩伊拉所的材料集齊全後\n，在去找她好了！\n龍族士的精髓1/1\n噴火龍卡角\n雙刀龍士（Lv.142）\n肩護帶152/1\n物可3個\n各1\n火龍的集音器3/1\n首次不適用\n摩斯\n的龍皮10/10\nx10三色翼能）\n會被系統吃掉\n惡龍的短刀1/1\n武器合成術師\n【任務道具】",
    "image": "img/ocr/07b3fa4a97b8ef653df086b4590aae88.webp",
@@ -23068,9 +23088,42 @@
    "doc": "故事書任務攻略7~10本 by __zann.s",
    "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
    "book": "",
+   "quest": "第10本｜旅行者的手冊(下)",
+   "place": "",
+   "before": "鬧鬼系列",
+   "text": "[每通留版]恢復南京路秩序\n鬧鬼的招牌\n2/200\n購物屁\n6/200\n南京路大除\n鬼的自行車\n7/100\n鬼的招牌\n1/100\n鬼的紅燈\n19/100\n南京路治安維護計書\n鬼的自行車\n7/50\n鬼的招牌1/50\n鬼的紅燈\n19/50\n南京路巡選\n鬼的自行車\n0/30\n鬼的招牌\n0/30\n鬧鬼的紅燈\n17/30",
+   "image": "img/ocr/afa6fe7a431efb47f8a82bc2374e6866.webp",
+   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.q130l0nirjxb"
+  },
+  {
+   "doc": "故事書任務攻略7~10本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
+   "book": "",
+   "quest": "第10本｜旅行者的手冊(下)",
+   "place": "",
+   "before": "農場系列",
+   "text": "任務提醒（3/5）\nAUTO\nX\n[每調留言版]上海郊外大除\n兜猛的羊\n0/150\n狂暴的黑山羊\n0/150\n狂暴的耕牛\n0/150\n郊外牧場整頓\n狂暴的黑山羊\n0/50\n粗暴的牛\n0/50\n狂暴的耕牛\n0/50\n蚣？哇啊！\nX\n巨型蛤\n0/1",
+   "image": "img/ocr/2a6ded2737eb9f0749540ff5b67bd1fe.webp",
+   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.q130l0nirjxb"
+  },
+  {
+   "doc": "故事書任務攻略7~10本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
+   "book": "",
+   "quest": "第10本｜旅行者的手冊(下)",
+   "place": "",
+   "before": "殭屍系列",
+   "text": "非凡的設計師\n天魔疆晟服裝碎片\n1/10\n天魔驪晟帽子碎片\n1/10\n疆對小豆粥3\n捕獲的不安\n0/10\n被困住了！\n購物疆\n5/100\n外治安護計\n1/200",
+   "image": "img/ocr/169db1dc4be15deec1de9384d4f55549.webp",
+   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.q130l0nirjxb"
+  },
+  {
+   "doc": "故事書任務攻略7~10本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
+   "book": "",
    "quest": "01 鄭長老的召喚",
    "place": "",
-   "before": "去之前記得先買一罐 解毒劑 !!!!!!!!!!!!!!!",
+   "before": "出發之前記得先買一罐 解毒劑 !!!!(嵩山村雜貨商人)",
    "text": "解毒劑",
    "image": "img/ocr/eea731673028253201970864855dd4a3.webp",
    "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.g6xludb6b7mu"
@@ -23081,7 +23134,7 @@
    "book": "",
    "quest": "01 鄭長老的召喚",
    "place": "",
-   "before": "去之前記得先買一罐 解毒劑 !!!!!!!!!!!!!!!",
+   "before": "出發之前記得先買一罐 解毒劑 !!!!(嵩山村雜貨商人)",
    "text": "第10本·少林等·Lv.115以上\n故事順序\n鄭長老的召喚\n開饋完果的任務\n21/21\n長老的召喚\n被走的書信\n我不是妖怪啦\n玄慈方丈的蔓慮\n妖怪退散\n調查藏經閣\n滑稽的\n大除\n故事摘要\n妖怪\n受到嵩山村鄭長老召喚的冒家，寧回了被盜賊\n找秘密書庫\n走的書信，交給了少林寺的玄慈方丈。冒險家\n我也想穿漂亮的鞋子\n調查妖怪橫行的藏經關，替秘密書庫的妖怪三人\n呼喚我的名字1\n粗取了名字，遺做了人臉面具送給他們。然而玄\n九尾妖狐唯一的愛\n慈方丈把妖怪們吸進自己體內，變成了妖怪，穿\n14\n呼喚我的名字2\n遇通往其他世界的門消失了。少林寺至今仍發留\n15\n妖怪的自卑感\n返回目\n16\n裂作面具",
    "image": "img/ocr/faa66de7b3550d129f0d5e28a94c1875.webp",
    "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.g6xludb6b7mu"
@@ -23532,7 +23585,7 @@
    "book": "",
    "quest": "02 妖怪珠介紹",
    "place": "",
-   "before": "13 為了妖怪研究 所有珠子打完後 回任務 經驗549840",
+   "before": "所有珠子打完後 回任務 經驗549840",
    "text": "研究需要妖怪寶珠，你意忙？\n可完成的任務\n為了妖怪研究（可完成）\n札拉克",
    "image": "img/ocr/cd1151d00dc5aab9ee8f0dcc2a299ca6.webp",
    "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.mgzraofwb1kk"
@@ -23543,7 +23596,7 @@
    "book": "",
    "quest": "02 妖怪珠介紹",
    "place": "",
-   "before": "13 為了妖怪研究 所有珠子打完後 回任務 經驗549840",
+   "before": "所有珠子打完後 回任務 經驗549840",
    "text": "追些是我至今收集的收藏品中最珍惜的束西。這是感謝你忙研究的回融\n別客氯，收下吧。\n取得\n札拉克\n黃昏之露30個\n經驗值\n549840 exp",
    "image": "img/ocr/d68971aa5d2a191621099754b9a0b64d.webp",
    "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.mgzraofwb1kk"
@@ -23609,7 +23662,7 @@
    "book": "",
    "quest": "04 站住!例行盤查!",
    "place": "",
-   "before": "記得先去雜貨商人買豫園回城卷軸x1",
+   "before": "(嵩山村可直接傳去豫園)",
    "text": "第10本·豫圓·Lv.155以上\n故事順序\n站住！例行盤查\n開饋完果的任務\n4/4\n站住！例行盤查！\n簡單的考1\n簡單的考2\n敬迎來到上海！\nCLEAR\n故事摘要\n冒家接受了守腰九曲橘的陳龍盛查，通過了向\n料理達人黃露領取小豆粥和大蒜的考。了\n罩上海的局雲與疆是的威後，冒險家便在豫\n圓留了下來。",
    "image": "img/ocr/326ff9b84f6736f76865a9b4ea8180f7.webp",
    "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.ycfhxp7x1s8h"
@@ -24666,85 +24719,30 @@
    "quest": "豫園 週任務 委託公告欄",
    "place": "",
    "before": "260個 可換 瑪瑙蘋果",
-   "text": "第一，任何人都可以接取委。\n第二，部分委要豫圓的故事更進一步才能接取。只要衡頔把疆\n藻作進行到底，外濰的委也會開放\n第三，委公告上會貼出[每遇留版】委。每四可以重新接取，完\n成每調委的次數累積起來，就能我這裡取豫圓稽號\n趙先生",
-   "image": "img/ocr/a54b11ba1b90bddb098750ea9dc00e32.webp",
-   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.b9kryqvudacc"
-  },
-  {
-   "doc": "故事書任務攻略7~10本 by __zann.s",
-   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
-   "book": "",
-   "quest": "豫園 週任務 委託公告欄",
-   "place": "",
-   "before": "260個 可換 瑪瑙蘋果",
-   "text": "完成委就能獲得經驗值。獲得的量依委難度而定。特別是完成[每調留\n言版委的話，還能獲得\n豫圓硬，收集到的可以向黑市的\n劉亦菲、馮貂風換取珍貴物品。\n趙先生",
-   "image": "img/ocr/05d5412d53d4b3d99a917394dc495a96.webp",
-   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.b9kryqvudacc"
-  },
-  {
-   "doc": "故事書任務攻略7~10本 by __zann.s",
-   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
-   "book": "",
-   "quest": "豫園 週任務 委託公告欄",
-   "place": "",
-   "before": "260個 可換 瑪瑙蘋果",
-   "text": "還有一個小提示！豫圍的居民們也常常會各自委工作，到村子裡四處走\n走，跟他們搭話看看吧。居民的請只能接受一次，完成一項後就會有下\n一填請託。\n趙先生\n之前\n下調",
-   "image": "img/ocr/b91ca7efb7a90d64dc6ffa9d95c2b9b9.webp",
-   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.b9kryqvudacc"
-  },
-  {
-   "doc": "故事書任務攻略7~10本 by __zann.s",
-   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
-   "book": "",
-   "quest": "豫園 週任務 委託公告欄",
-   "place": "",
-   "before": "260個 可換 瑪瑙蘋果",
-   "text": "現在委公告上貼著每調委[上海郊外大除]。跟留言版話就能接\n取。\n趙先生\n·之前\n下調",
-   "image": "img/ocr/e6f6e95b6ce72b4a06a37cba88ed5a66.webp",
-   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.b9kryqvudacc"
-  },
-  {
-   "doc": "故事書任務攻略7~10本 by __zann.s",
-   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
-   "book": "",
-   "quest": "豫園 週任務 委託公告欄",
-   "place": "",
-   "before": "260個 可換 瑪瑙蘋果",
-   "text": "（領取了委託報酬\n豫固硬10個。至今完成的每調委為1次\n去找超先生的話，可以依累次數領取豫固號\n委公告榴",
-   "image": "img/ocr/05be49e641fabe7350caeaebc9934fa7.webp",
-   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.b9kryqvudacc"
-  },
-  {
-   "doc": "故事書任務攻略7~10本 by __zann.s",
-   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
-   "book": "",
-   "quest": "豫園 週任務 委託公告欄",
-   "place": "",
-   "before": "260個 可換 瑪瑙蘋果",
-   "text": "領取了委報酬\n豫圍硬15個。至今完成的每調委為2次\n去找趙先生的話，可以依累次數領取豫圍號\n委公告",
-   "image": "img/ocr/2540211d339c8cf945706308d8769308.webp",
-   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.b9kryqvudacc"
-  },
-  {
-   "doc": "故事書任務攻略7~10本 by __zann.s",
-   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
-   "book": "",
-   "quest": "豫園 週任務 委託公告欄",
-   "place": "",
-   "before": "260個 可換 瑪瑙蘋果",
-   "text": "領取了委託報酬\n豫園硬15個。至今完成的每調委為3次\n去找趙先生的話，可以依累次數領取豫圍號\n委公告",
-   "image": "img/ocr/4d1b90b423410254b44fc57a4fd4dfc7.webp",
-   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.b9kryqvudacc"
-  },
-  {
-   "doc": "故事書任務攻略7~10本 by __zann.s",
-   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
-   "book": "",
-   "quest": "豫園 週任務 委託公告欄",
-   "place": "",
-   "before": "260個 可換 瑪瑙蘋果",
    "text": "我會依照你完成留言版每調委的次數，發給你豫固號。你到目前為止\n完成的每調委是1次。要領哪一個號？\n豫圍造訪者（需完成每調委3次）\neeee\n趙先生\n豫園居民\n（需完成每調委12次）\n豫圍英雄\n（需完成每調委30次）",
    "image": "img/ocr/9fb8996298196ac9bdcaf530b57e0376.webp",
+   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.b9kryqvudacc"
+  },
+  {
+   "doc": "故事書任務攻略7~10本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
+   "book": "",
+   "quest": "豫園 週任務 委託公告欄",
+   "place": "",
+   "before": "260個 可換 瑪瑙蘋果",
+   "text": "+豫圓種號3種+\n豫園造者\n豫園居民\n豫固英雄\nMapleStar\nMapleStar\nMapleStar\nceee\n號\ncece\n號\n豫園造訪者\n豫圓居民\n豫園英雄\n最大HP·MP\n+100,+1%\n最大HP·MP\n+200,+2%\n最大HP·MP\n+300,+3%\n物理防力\n+50\n物理防力\n+100\n物理防力\n+200\n魔法防力\n+50\n魔法防力\n+100\n魔法防力\n+200\n豫園每委累3次\n豫園每委累12次\n豫圓每調委累30次\n可透過豫園的NPC趟先生以「領取豫園號」獲得。各號每角色發放1次，且無法交易。\n能力值僅套用於已用的1個號。",
+   "image": "img/ocr/4b4323790db237ba15267015b1e33ab4.webp",
+   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.b9kryqvudacc"
+  },
+  {
+   "doc": "故事書任務攻略7~10本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
+   "book": "",
+   "quest": "豫園 週任務 委託公告欄",
+   "place": "",
+   "before": "260個 可換 瑪瑙蘋果",
+   "text": "[每留言版]上海郊外大除\nX\n兌猛的羊\n0/150\n狂暴的黑山羊\n0/150\n狂暴的耕牛\n0/150\n[每調留言版]恢復南京路秩序\n鬼的招牌\n0/200\n購物疆屁\n0/200\n[每留言版]擎退外殖屁\n0/200\n血疆\n0/200\n毒疆\n0/200",
+   "image": "img/ocr/1371cb49d324ca837dcecdf0845e6cb8.webp",
    "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.b9kryqvudacc"
   },
   {

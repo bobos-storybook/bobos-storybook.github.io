@@ -7223,6 +7223,15 @@
 "tab": "t.t5i0vm7xdlwi",
 "title": "04 摩伊拉的行蹤",
 "i": 1,
+"hash": "de779d05bcbbda27ef6c280b0f8bb910",
+"before": "村長接任務 生命之穴找籠子裡的摩伊拉"
+},
+{
+"doc": "故事書任務攻略7~10本 by __zann.s",
+"docId": "1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw",
+"tab": "t.t5i0vm7xdlwi",
+"title": "04 摩伊拉的行蹤",
+"i": 2,
 "hash": "07b3fa4a97b8ef653df086b4590aae88",
 "before": "+鋰礦石x1+鋼鐵x1"
 },
@@ -7231,7 +7240,7 @@
 "docId": "1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw",
 "tab": "t.t5i0vm7xdlwi",
 "title": "04 摩伊拉的行蹤",
-"i": 2,
+"i": 3,
 "hash": "5532e019b94b9cddb5df1f55a1084052",
 "before": "3 敢死隊的象徵"
 },
@@ -10415,11 +10424,38 @@
 {
 "doc": "故事書任務攻略7~10本 by __zann.s",
 "docId": "1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw",
+"tab": "t.q130l0nirjxb",
+"title": "第10本｜旅行者的手冊(下)",
+"i": 5,
+"hash": "afa6fe7a431efb47f8a82bc2374e6866",
+"before": "鬧鬼系列"
+},
+{
+"doc": "故事書任務攻略7~10本 by __zann.s",
+"docId": "1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw",
+"tab": "t.q130l0nirjxb",
+"title": "第10本｜旅行者的手冊(下)",
+"i": 6,
+"hash": "2a6ded2737eb9f0749540ff5b67bd1fe",
+"before": "農場系列"
+},
+{
+"doc": "故事書任務攻略7~10本 by __zann.s",
+"docId": "1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw",
+"tab": "t.q130l0nirjxb",
+"title": "第10本｜旅行者的手冊(下)",
+"i": 7,
+"hash": "169db1dc4be15deec1de9384d4f55549",
+"before": "殭屍系列"
+},
+{
+"doc": "故事書任務攻略7~10本 by __zann.s",
+"docId": "1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw",
 "tab": "t.g6xludb6b7mu",
 "title": "01 鄭長老的召喚",
 "i": 0,
 "hash": "eea731673028253201970864855dd4a3",
-"before": "去之前記得先買一罐 解毒劑 !!!!!!!!!!!!!!!"
+"before": "出發之前記得先買一罐 解毒劑 !!!!(嵩山村雜貨商人)"
 },
 {
 "doc": "故事書任務攻略7~10本 by __zann.s",
@@ -10428,7 +10464,7 @@
 "title": "01 鄭長老的召喚",
 "i": 1,
 "hash": "faa66de7b3550d129f0d5e28a94c1875",
-"before": "去之前記得先買一罐 解毒劑 !!!!!!!!!!!!!!!"
+"before": "出發之前記得先買一罐 解毒劑 !!!!(嵩山村雜貨商人)"
 },
 {
 "doc": "故事書任務攻略7~10本 by __zann.s",
@@ -10797,7 +10833,7 @@
 "title": "02 妖怪珠介紹",
 "i": 4,
 "hash": "cd1151d00dc5aab9ee8f0dcc2a299ca6",
-"before": "13 為了妖怪研究 所有珠子打完後 回任務 經驗549840"
+"before": "所有珠子打完後 回任務 經驗549840"
 },
 {
 "doc": "故事書任務攻略7~10本 by __zann.s",
@@ -10806,7 +10842,7 @@
 "title": "02 妖怪珠介紹",
 "i": 5,
 "hash": "d68971aa5d2a191621099754b9a0b64d",
-"before": "13 為了妖怪研究 所有珠子打完後 回任務 經驗549840"
+"before": "所有珠子打完後 回任務 經驗549840"
 },
 {
 "doc": "故事書任務攻略7~10本 by __zann.s",
@@ -10860,7 +10896,7 @@
 "title": "04 站住!例行盤查!",
 "i": 0,
 "hash": "326ff9b84f6736f76865a9b4ea8180f7",
-"before": "記得先去雜貨商人買豫園回城卷軸x1"
+"before": "(嵩山村可直接傳去豫園)"
 },
 {
 "doc": "故事書任務攻略7~10本 by __zann.s",
@@ -11723,69 +11759,6 @@
 "tab": "t.b9kryqvudacc",
 "title": "豫園 週任務 委託公告欄",
 "i": 1,
-"hash": "a54b11ba1b90bddb098750ea9dc00e32",
-"before": "260個 可換 瑪瑙蘋果"
-},
-{
-"doc": "故事書任務攻略7~10本 by __zann.s",
-"docId": "1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw",
-"tab": "t.b9kryqvudacc",
-"title": "豫園 週任務 委託公告欄",
-"i": 2,
-"hash": "05d5412d53d4b3d99a917394dc495a96",
-"before": "260個 可換 瑪瑙蘋果"
-},
-{
-"doc": "故事書任務攻略7~10本 by __zann.s",
-"docId": "1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw",
-"tab": "t.b9kryqvudacc",
-"title": "豫園 週任務 委託公告欄",
-"i": 3,
-"hash": "b91ca7efb7a90d64dc6ffa9d95c2b9b9",
-"before": "260個 可換 瑪瑙蘋果"
-},
-{
-"doc": "故事書任務攻略7~10本 by __zann.s",
-"docId": "1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw",
-"tab": "t.b9kryqvudacc",
-"title": "豫園 週任務 委託公告欄",
-"i": 4,
-"hash": "e6f6e95b6ce72b4a06a37cba88ed5a66",
-"before": "260個 可換 瑪瑙蘋果"
-},
-{
-"doc": "故事書任務攻略7~10本 by __zann.s",
-"docId": "1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw",
-"tab": "t.b9kryqvudacc",
-"title": "豫園 週任務 委託公告欄",
-"i": 5,
-"hash": "05be49e641fabe7350caeaebc9934fa7",
-"before": "260個 可換 瑪瑙蘋果"
-},
-{
-"doc": "故事書任務攻略7~10本 by __zann.s",
-"docId": "1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw",
-"tab": "t.b9kryqvudacc",
-"title": "豫園 週任務 委託公告欄",
-"i": 6,
-"hash": "2540211d339c8cf945706308d8769308",
-"before": "260個 可換 瑪瑙蘋果"
-},
-{
-"doc": "故事書任務攻略7~10本 by __zann.s",
-"docId": "1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw",
-"tab": "t.b9kryqvudacc",
-"title": "豫園 週任務 委託公告欄",
-"i": 7,
-"hash": "4d1b90b423410254b44fc57a4fd4dfc7",
-"before": "260個 可換 瑪瑙蘋果"
-},
-{
-"doc": "故事書任務攻略7~10本 by __zann.s",
-"docId": "1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw",
-"tab": "t.b9kryqvudacc",
-"title": "豫園 週任務 委託公告欄",
-"i": 8,
 "hash": "9fb8996298196ac9bdcaf530b57e0376",
 "before": "260個 可換 瑪瑙蘋果"
 },
@@ -11794,7 +11767,25 @@
 "docId": "1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw",
 "tab": "t.b9kryqvudacc",
 "title": "豫園 週任務 委託公告欄",
-"i": 9,
+"i": 2,
+"hash": "4b4323790db237ba15267015b1e33ab4",
+"before": "260個 可換 瑪瑙蘋果"
+},
+{
+"doc": "故事書任務攻略7~10本 by __zann.s",
+"docId": "1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw",
+"tab": "t.b9kryqvudacc",
+"title": "豫園 週任務 委託公告欄",
+"i": 3,
+"hash": "1371cb49d324ca837dcecdf0845e6cb8",
+"before": "260個 可換 瑪瑙蘋果"
+},
+{
+"doc": "故事書任務攻略7~10本 by __zann.s",
+"docId": "1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw",
+"tab": "t.b9kryqvudacc",
+"title": "豫園 週任務 委託公告欄",
+"i": 4,
 "hash": "858ee61df6a11e5bb8d3d60af103ad19",
 "before": "1 恢復南京路秩序"
 },
@@ -11803,7 +11794,7 @@
 "docId": "1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw",
 "tab": "t.b9kryqvudacc",
 "title": "豫園 週任務 委託公告欄",
-"i": 10,
+"i": 5,
 "hash": "8a8284241e1b47c4cbca285929125351",
 "before": "1 恢復南京路秩序"
 },
@@ -11812,7 +11803,7 @@
 "docId": "1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw",
 "tab": "t.b9kryqvudacc",
 "title": "豫園 週任務 委託公告欄",
-"i": 11,
+"i": 6,
 "hash": "d5149175f197bf1aa72dcd0b36bb58d3",
 "before": "2 上海郊外大掃除"
 },
@@ -11821,7 +11812,7 @@
 "docId": "1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw",
 "tab": "t.b9kryqvudacc",
 "title": "豫園 週任務 委託公告欄",
-"i": 12,
+"i": 7,
 "hash": "badeb44950a59e122bdaebc126f596a7",
 "before": "2 上海郊外大掃除"
 },
@@ -11830,7 +11821,7 @@
 "docId": "1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw",
 "tab": "t.b9kryqvudacc",
 "title": "豫園 週任務 委託公告欄",
-"i": 13,
+"i": 8,
 "hash": "bb8d98c04fa72ac239ea481be952780e",
 "before": "3 擊退外灘殭屍"
 },
