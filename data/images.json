@@ -510,7 +510,7 @@
 "title": "07 找回紅色披風",
 "i": 1,
 "hash": "5ce44ce7771b86c29a3fd2c41e8d6686",
-"before": "1 找回紅色披風"
+"before": "左邊光點進入麗娜的家"
 },
 {
 "doc": "故事書任務攻略1~6本 by __zann.s",
@@ -518,8 +518,8 @@
 "tab": "t.vkumdf5guks",
 "title": "07 找回紅色披風",
 "i": 2,
-"hash": "1c5700c811341a7041a05c3a765db7a7",
-"before": "3 要送給朋友們的禮物"
+"hash": "9f2521b8519d391720bed9bd16c9c3d4",
+"before": "古代卷軸 x1"
 },
 {
 "doc": "故事書任務攻略1~6本 by __zann.s",
@@ -527,6 +527,15 @@
 "tab": "t.vkumdf5guks",
 "title": "07 找回紅色披風",
 "i": 3,
+"hash": "bdc58771652084988feb8ec9a730ae45",
+"before": "龍皮 x5、螺絲釘 x10"
+},
+{
+"doc": "故事書任務攻略1~6本 by __zann.s",
+"docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
+"tab": "t.vkumdf5guks",
+"title": "07 找回紅色披風",
+"i": 4,
 "hash": "6ee8242135d06158282ad0008620c028",
 "before": "雙重劈10(之後的21點技能點存起來)"
 },
@@ -535,17 +544,8 @@
 "docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
 "tab": "t.vkumdf5guks",
 "title": "07 找回紅色披風",
-"i": 4,
-"hash": "863a73c24c74afa969cdf2869a6f956a",
-"before": "三重斬10點，精準雙刀5點"
-},
-{
-"doc": "故事書任務攻略1~6本 by __zann.s",
-"docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
-"tab": "t.vkumdf5guks",
-"title": "07 找回紅色披風",
 "i": 5,
-"hash": "532858ed0a4c1e58517c15ae191e914f",
+"hash": "863a73c24c74afa969cdf2869a6f956a",
 "before": "三重斬10點，精準雙刀5點"
 },
 {
@@ -554,8 +554,8 @@
 "tab": "t.vkumdf5guks",
 "title": "07 找回紅色披風",
 "i": 6,
-"hash": "dc35d69043d5794c309943d78ca17529",
-"before": "在點極速雙刀6點(練功速率較快)"
+"hash": "532858ed0a4c1e58517c15ae191e914f",
+"before": "三重斬10點，精準雙刀5點"
 },
 {
 "doc": "故事書任務攻略1~6本 by __zann.s",
@@ -564,7 +564,7 @@
 "title": "07 找回紅色披風",
 "i": 7,
 "hash": "dc35d69043d5794c309943d78ca17529",
-"before": "每次升級點極速雙刀2點，精準雙刀1點"
+"before": "在點極速雙刀6點(練功速率較快)"
 },
 {
 "doc": "故事書任務攻略1~6本 by __zann.s",
@@ -572,7 +572,7 @@
 "tab": "t.vkumdf5guks",
 "title": "07 找回紅色披風",
 "i": 8,
-"hash": "532858ed0a4c1e58517c15ae191e914f",
+"hash": "dc35d69043d5794c309943d78ca17529",
 "before": "每次升級點極速雙刀2點，精準雙刀1點"
 },
 {
@@ -581,6 +581,15 @@
 "tab": "t.vkumdf5guks",
 "title": "07 找回紅色披風",
 "i": 9,
+"hash": "532858ed0a4c1e58517c15ae191e914f",
+"before": "每次升級點極速雙刀2點，精準雙刀1點"
+},
+{
+"doc": "故事書任務攻略1~6本 by __zann.s",
+"docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
+"tab": "t.vkumdf5guks",
+"title": "07 找回紅色披風",
+"i": 10,
 "hash": "863a73c24c74afa969cdf2869a6f956a",
 "before": "30等的時候三重劈10，精準雙刀20，急速雙刀20，詛咒術1"
 },
@@ -589,7 +598,7 @@
 "docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
 "tab": "t.vkumdf5guks",
 "title": "07 找回紅色披風",
-"i": 10,
+"i": 11,
 "hash": "532858ed0a4c1e58517c15ae191e914f",
 "before": "30等的時候三重劈10，精準雙刀20，急速雙刀20，詛咒術1"
 },
@@ -598,7 +607,7 @@
 "docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
 "tab": "t.vkumdf5guks",
 "title": "07 找回紅色披風",
-"i": 11,
+"i": 12,
 "hash": "dc35d69043d5794c309943d78ca17529",
 "before": "30等的時候三重劈10，精準雙刀20，急速雙刀20，詛咒術1"
 },
@@ -607,7 +616,7 @@
 "docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
 "tab": "t.vkumdf5guks",
 "title": "07 找回紅色披風",
-"i": 12,
+"i": 13,
 "hash": "507e453dca8856f953ba9467c4b7d0ae",
 "before": "30等的時候三重劈10，精準雙刀20，急速雙刀20，詛咒術1"
 },
@@ -616,7 +625,7 @@
 "docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
 "tab": "t.vkumdf5guks",
 "title": "07 找回紅色披風",
-"i": 13,
+"i": 14,
 "hash": "6530f3853bbdf6f163cfec7f437ad43c",
 "before": "狂刃風暴20，影之抵抗20(因為有永久增加%HP所以先點)，"
 },
@@ -625,7 +634,7 @@
 "docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
 "tab": "t.vkumdf5guks",
 "title": "07 找回紅色披風",
-"i": 14,
+"i": 15,
 "hash": "3d9fec64e4d3e270b0f91112508978c9",
 "before": "狂刃風暴20，影之抵抗20(因為有永久增加%HP所以先點)，"
 },
@@ -634,7 +643,7 @@
 "docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
 "tab": "t.vkumdf5guks",
 "title": "07 找回紅色披風",
-"i": 15,
+"i": 16,
 "hash": "cd4b78f7a373c555de9fe92e70f70d91",
 "before": "自我速度激發20，詛咒術3，隱身術10，幻化術4"
 },
@@ -643,7 +652,7 @@
 "docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
 "tab": "t.vkumdf5guks",
 "title": "07 找回紅色披風",
-"i": 16,
+"i": 17,
 "hash": "507e453dca8856f953ba9467c4b7d0ae",
 "before": "自我速度激發20，詛咒術3，隱身術10，幻化術4"
 },
@@ -652,7 +661,7 @@
 "docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
 "tab": "t.vkumdf5guks",
 "title": "07 找回紅色披風",
-"i": 17,
+"i": 18,
 "hash": "65038cd93af416e2bf383694bba8a5c9",
 "before": "自我速度激發20，詛咒術3，隱身術10，幻化術4"
 },
@@ -661,7 +670,7 @@
 "docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
 "tab": "t.vkumdf5guks",
 "title": "07 找回紅色披風",
-"i": 18,
+"i": 19,
 "hash": "a74195a7c9f8fa435d9d238b769b0a88",
 "before": "自我速度激發20，詛咒術3，隱身術10，幻化術4"
 },
@@ -670,7 +679,7 @@
 "docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
 "tab": "t.vkumdf5guks",
 "title": "07 找回紅色披風",
-"i": 19,
+"i": 20,
 "hash": "413e259e5d2fa08bf6efa2cf044edfd2",
 "before": "墮落城市地鐵軌道 轉乘區下層>伊爾斯"
 },
@@ -679,7 +688,7 @@
 "docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
 "tab": "t.vkumdf5guks",
 "title": "07 找回紅色披風",
-"i": 20,
+"i": 21,
 "hash": "52502c4e3c0dc6e2f63b1708523057a2",
 "before": "對可疑人物的調查 伊爾斯>鴻亞"
 },
@@ -688,7 +697,7 @@
 "docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
 "tab": "t.vkumdf5guks",
 "title": "07 找回紅色披風",
-"i": 21,
+"i": 22,
 "hash": "41a3fb2ffae4c081df4d4befbe08a2ba",
 "before": "偽造的痕跡 蝙蝠or小幽靈 秘密地圖 x20>伊爾斯>鴻亞"
 },
@@ -697,7 +706,7 @@
 "docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
 "tab": "t.vkumdf5guks",
 "title": "07 找回紅色披風",
-"i": 22,
+"i": 23,
 "hash": "39af5f4cf7c63bf4cb193081039904f5",
 "before": "勸解大幽靈 大幽靈 x10"
 },
@@ -706,7 +715,7 @@
 "docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
 "tab": "t.vkumdf5guks",
 "title": "07 找回紅色披風",
-"i": 23,
+"i": 24,
 "hash": "fc5f9b237ee0661e7f41634c5ae7823e",
 "before": "要章魚來進補 章魚腳 x10"
 },
@@ -715,7 +724,7 @@
 "docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
 "tab": "t.vkumdf5guks",
 "title": "07 找回紅色披風",
-"i": 24,
+"i": 25,
 "hash": "f3ba7a53a05a7c467ad0b167b2c865a6",
 "before": "熬製補藥 葉子 x10"
 },
@@ -724,7 +733,7 @@
 "docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
 "tab": "t.vkumdf5guks",
 "title": "07 找回紅色披風",
-"i": 25,
+"i": 26,
 "hash": "18b30b6d72880b6a7bfde41fd8d33e5f",
 "before": "第五個任務—偽造"
 },
@@ -733,7 +742,7 @@
 "docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
 "tab": "t.vkumdf5guks",
 "title": "07 找回紅色披風",
-"i": 26,
+"i": 27,
 "hash": "fb93b0a30da34fa30b0eecd7af85a62f",
 "before": "第五個任務—偽造"
 },
@@ -742,7 +751,7 @@
 "docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
 "tab": "t.vkumdf5guks",
 "title": "07 找回紅色披風",
-"i": 27,
+"i": 28,
 "hash": "8ec3c4c19adae209ff4305dae79fc2cd",
 "before": "第五個任務—偽造"
 },
@@ -751,7 +760,7 @@
 "docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
 "tab": "t.vkumdf5guks",
 "title": "07 找回紅色披風",
-"i": 28,
+"i": 29,
 "hash": "97fc53ae0a34d30bbf02ce0cdf79a90b",
 "before": "第五個任務—偽造"
 },
@@ -760,7 +769,7 @@
 "docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
 "tab": "t.vkumdf5guks",
 "title": "07 找回紅色披風",
-"i": 29,
+"i": 30,
 "hash": "23f8a61a2d2f7c354738287d6a49ffd1",
 "before": "第五個任務—偽造"
 },
@@ -769,7 +778,7 @@
 "docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
 "tab": "t.vkumdf5guks",
 "title": "07 找回紅色披風",
-"i": 30,
+"i": 31,
 "hash": "f917978f3963e78c6e99eb73d8ba8ccb",
 "before": "第五個任務—偽造"
 },
@@ -778,7 +787,7 @@
 "docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
 "tab": "t.vkumdf5guks",
 "title": "07 找回紅色披風",
-"i": 31,
+"i": 32,
 "hash": "bbcb7cb875cc2b1c8cc3a4263615844e",
 "before": "第六個任務—湮滅證據 三眼章魚的影武者印章 x5(任務道具)"
 },
@@ -787,7 +796,7 @@
 "docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
 "tab": "t.vkumdf5guks",
 "title": "07 找回紅色披風",
-"i": 32,
+"i": 33,
 "hash": "7c0ca180e96ef1cb5541e9e8d660083c",
 "before": "第六個任務—湮滅證據2 藍水靈的影武者印章 x5"
 },
@@ -796,7 +805,7 @@
 "docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
 "tab": "t.vkumdf5guks",
 "title": "07 找回紅色披風",
-"i": 33,
+"i": 34,
 "hash": "47220b520431175fc1937f863106dc8e",
 "before": "第六個任務—湮滅證據3 蝙蝠的影武者印章 x5"
 },
@@ -805,7 +814,7 @@
 "docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
 "tab": "t.vkumdf5guks",
 "title": "07 找回紅色披風",
-"i": 34,
+"i": 35,
 "hash": "9b9163b8de5d57024e166104bd0149bd",
 "before": "第六個任務—湮滅證據4 黑木妖的影武者印章 x5"
 },
@@ -814,7 +823,7 @@
 "docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
 "tab": "t.vkumdf5guks",
 "title": "07 找回紅色披風",
-"i": 35,
+"i": 36,
 "hash": "bc1ffedc200f56ce4d0ee070aef15d13",
 "before": "訪問祕密花園 鴻亞左邊光點進入>後街最右邊"
 },
@@ -823,7 +832,7 @@
 "docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
 "tab": "t.vkumdf5guks",
 "title": "07 找回紅色披風",
-"i": 36,
+"i": 37,
 "hash": "a45b781aa6bc23428d04181888ec1e70",
 "before": "訪問祕密花園 鴻亞左邊光點進入>後街最右邊"
 },
@@ -832,7 +841,7 @@
 "docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
 "tab": "t.vkumdf5guks",
 "title": "07 找回紅色披風",
-"i": 37,
+"i": 38,
 "hash": "04dc19507b65e6ec49268cba89b2b260",
 "before": "訪問祕密花園 >上樓找妍羽"
 },
@@ -841,7 +850,7 @@
 "docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
 "tab": "t.vkumdf5guks",
 "title": "07 找回紅色披風",
-"i": 38,
+"i": 39,
 "hash": "1d52b6f0f85ce21307ea0c5818f3dca5",
 "before": "訪問祕密花園 >上樓找妍羽"
 },
@@ -850,7 +859,7 @@
 "docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
 "tab": "t.vkumdf5guks",
 "title": "07 找回紅色披風",
-"i": 39,
+"i": 40,
 "hash": "f8cc90c6b520c4446e94fb3628cd8380",
 "before": "包包內混濁的玻璃珠點兩下直到開出慧眼"
 },
@@ -859,7 +868,7 @@
 "docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
 "tab": "t.vkumdf5guks",
 "title": "07 找回紅色披風",
-"i": 40,
+"i": 41,
 "hash": "4e6350a183acc02c556950848975a7f3",
 "before": "包包內混濁的玻璃珠點兩下直到開出慧眼"
 },
@@ -868,7 +877,7 @@
 "docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
 "tab": "t.vkumdf5guks",
 "title": "07 找回紅色披風",
-"i": 41,
+"i": 42,
 "hash": "8b0ef5c76ae6461955625e709a3637f0",
 "before": "貓頭鷹修里 祕密花園地下"
 },
@@ -877,7 +886,7 @@
 "docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
 "tab": "t.vkumdf5guks",
 "title": "07 找回紅色披風",
-"i": 42,
+"i": 43,
 "hash": "a94db255988a1865913f9058c1982927",
 "before": "修理的初級訓練1 影子雙刃使者 x50"
 },
@@ -886,7 +895,7 @@
 "docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
 "tab": "t.vkumdf5guks",
 "title": "07 找回紅色披風",
-"i": 43,
+"i": 44,
 "hash": "7ac3ac7a557ac9d817b11e7f84f2b42e",
 "before": "第七個任務—目擊者 >權達開"
 },
@@ -895,7 +904,7 @@
 "docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
 "tab": "t.vkumdf5guks",
 "title": "07 找回紅色披風",
-"i": 44,
+"i": 45,
 "hash": "98764c02e6dcc26e7e4135b72504d2c7",
 "before": "拿著鑰匙的目擊者>勇士之村 麥吉"
 },
