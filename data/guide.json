@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T08:53:32.609Z",
+ "updated": "2026-12-28T11:52:08.511Z",
  "sources": [
   {
    "name": "故事書任務攻略1~6本 by __zann.s",
@@ -26,7 +26,7 @@
    "book": "",
    "quest": "一些須知+第二個文件",
    "place": "",
-   "text": "3-15-6 那些人的身分\n(限暗夜幻影、龍魔、冒險家含影武可接取) 不包含重砲\nQ:如何快速搜尋關鍵字?\nA:Ctrl+F 在文件中搜尋\n♡ 如果你也想盡一份心力 請連絡我的DC ♡\nDC討論串\nhttps://discord.com/channels/1457973237358006431/1576572369483464824\nAbout me : https://portaly.cc/yunns13",
+   "text": "3-15-6 那些人的身分\n前置任務:可疑的村莊\n(限定職業:初心者·傳說·龍魔導士·劍士·法師·弓箭手·盗賊·海盜·打手·格門家·拳霸·槍手·神槍手·槍神\n·狂狼勇士·幻影俠盜·夜光)\nQ:如何快速搜尋關鍵字?\nA:Ctrl+F 在文件中搜尋\n♡ 如果你也想盡一份心力 請連絡我的DC ♡\nDC討論串\nhttps://discord.com/channels/1457973237358006431/1576572369483464824\nAbout me : https://portaly.cc/yunns13",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.6q7h7gnjw1ed"
   },
   {
@@ -2948,15 +2948,6 @@
   {
    "doc": "故事書任務攻略1~6本 by __zann.s",
    "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
-   "book": "",
-   "quest": "第3本｜雲端上的城市",
-   "place": "",
-   "text": "番外22-1 不尋常的行動\n帕潘接任務，去右下角美髮店內找帕必歐，選項1，2\n番外22-2 擊退不尋常分子\n帕潘接任務，選項3，晚上6點到美髮店",
-   "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.qndsx1suta70"
-  },
-  {
-   "doc": "故事書任務攻略1~6本 by __zann.s",
-   "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
    "book": "第 3 本 ｜ 雲端上的城市",
    "quest": "01 奈洛的項鍊｜天空之城",
    "place": "",
@@ -3561,7 +3552,7 @@
    "doc": "故事書任務攻略1~6本 by __zann.s",
    "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
    "book": "第 3 本 ｜ 雲端上的城市",
-   "quest": "10 打倒巡邏機器人｜埃德爾斯坦",
+   "quest": "10 打倒巡邏機器人｜埃德爾斯坦\r(限定職業 市民、惡魔殺手、末日反抗軍)",
    "place": "",
    "text": "1 打倒巡選機器人",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.xpcowjctg9u4"
@@ -3570,7 +3561,7 @@
    "doc": "故事書任務攻略1~6本 by __zann.s",
    "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
    "book": "第 3 本 ｜ 雲端上的城市",
-   "quest": "10 打倒巡邏機器人｜埃德爾斯坦",
+   "quest": "10 打倒巡邏機器人｜埃德爾斯坦\r(限定職業 市民、惡魔殺手、末日反抗軍)",
    "place": "",
    "text": "2 傳達警告",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.xpcowjctg9u4"
@@ -3579,7 +3570,7 @@
    "doc": "故事書任務攻略1~6本 by __zann.s",
    "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
    "book": "第 3 本 ｜ 雲端上的城市",
-   "quest": "10 打倒巡邏機器人｜埃德爾斯坦",
+   "quest": "10 打倒巡邏機器人｜埃德爾斯坦\r(限定職業 市民、惡魔殺手、末日反抗軍)",
    "place": "",
    "text": "3 修亞勒的委託",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.xpcowjctg9u4"
@@ -3588,7 +3579,7 @@
    "doc": "故事書任務攻略1~6本 by __zann.s",
    "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
    "book": "第 3 本 ｜ 雲端上的城市",
-   "quest": "10 打倒巡邏機器人｜埃德爾斯坦",
+   "quest": "10 打倒巡邏機器人｜埃德爾斯坦\r(限定職業 市民、惡魔殺手、末日反抗軍)",
    "place": "",
    "text": "4 變身和變裝是末日反抗軍的基本",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.xpcowjctg9u4"
@@ -3597,7 +3588,7 @@
    "doc": "故事書任務攻略1~6本 by __zann.s",
    "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
    "book": "第 3 本 ｜ 雲端上的城市",
-   "quest": "10 打倒巡邏機器人｜埃德爾斯坦",
+   "quest": "10 打倒巡邏機器人｜埃德爾斯坦\r(限定職業 市民、惡魔殺手、末日反抗軍)",
    "place": "",
    "text": "5 醒來的實驗體",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.xpcowjctg9u4"
@@ -3606,7 +3597,7 @@
    "doc": "故事書任務攻略1~6本 by __zann.s",
    "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
    "book": "第 3 本 ｜ 雲端上的城市",
-   "quest": "10 打倒巡邏機器人｜埃德爾斯坦",
+   "quest": "10 打倒巡邏機器人｜埃德爾斯坦\r(限定職業 市民、惡魔殺手、末日反抗軍)",
    "place": "",
    "text": "6 實驗體的恢復",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.xpcowjctg9u4"
@@ -3615,7 +3606,7 @@
    "doc": "故事書任務攻略1~6本 by __zann.s",
    "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
    "book": "第 3 本 ｜ 雲端上的城市",
-   "quest": "10 打倒巡邏機器人｜埃德爾斯坦",
+   "quest": "10 打倒巡邏機器人｜埃德爾斯坦\r(限定職業 市民、惡魔殺手、末日反抗軍)",
    "place": "",
    "text": "7 實驗體的委託1",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.xpcowjctg9u4"
@@ -3624,7 +3615,7 @@
    "doc": "故事書任務攻略1~6本 by __zann.s",
    "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
    "book": "第 3 本 ｜ 雲端上的城市",
-   "quest": "10 打倒巡邏機器人｜埃德爾斯坦",
+   "quest": "10 打倒巡邏機器人｜埃德爾斯坦\r(限定職業 市民、惡魔殺手、末日反抗軍)",
    "place": "",
    "text": "8 實驗體的委託2",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.xpcowjctg9u4"
@@ -3633,7 +3624,7 @@
    "doc": "故事書任務攻略1~6本 by __zann.s",
    "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
    "book": "第 3 本 ｜ 雲端上的城市",
-   "quest": "10 打倒巡邏機器人｜埃德爾斯坦",
+   "quest": "10 打倒巡邏機器人｜埃德爾斯坦\r(限定職業 市民、惡魔殺手、末日反抗軍)",
    "place": "",
    "text": "9 實驗體的委託3",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.xpcowjctg9u4"
@@ -3642,7 +3633,7 @@
    "doc": "故事書任務攻略1~6本 by __zann.s",
    "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
    "book": "第 3 本 ｜ 雲端上的城市",
-   "quest": "10 打倒巡邏機器人｜埃德爾斯坦",
+   "quest": "10 打倒巡邏機器人｜埃德爾斯坦\r(限定職業 市民、惡魔殺手、末日反抗軍)",
    "place": "",
    "text": "10 第二個任務",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.xpcowjctg9u4"
@@ -3651,7 +3642,7 @@
    "doc": "故事書任務攻略1~6本 by __zann.s",
    "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
    "book": "第 3 本 ｜ 雲端上的城市",
-   "quest": "10 打倒巡邏機器人｜埃德爾斯坦",
+   "quest": "10 打倒巡邏機器人｜埃德爾斯坦\r(限定職業 市民、惡魔殺手、末日反抗軍)",
    "place": "",
    "text": "11 抓回把水偷走的小偷",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.xpcowjctg9u4"
@@ -3660,7 +3651,7 @@
    "doc": "故事書任務攻略1~6本 by __zann.s",
    "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
    "book": "第 3 本 ｜ 雲端上的城市",
-   "quest": "10 打倒巡邏機器人｜埃德爾斯坦",
+   "quest": "10 打倒巡邏機器人｜埃德爾斯坦\r(限定職業 市民、惡魔殺手、末日反抗軍)",
    "place": "",
    "text": "12 水交易",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.xpcowjctg9u4"
@@ -3669,7 +3660,7 @@
    "doc": "故事書任務攻略1~6本 by __zann.s",
    "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
    "book": "第 3 本 ｜ 雲端上的城市",
-   "quest": "10 打倒巡邏機器人｜埃德爾斯坦",
+   "quest": "10 打倒巡邏機器人｜埃德爾斯坦\r(限定職業 市民、惡魔殺手、末日反抗軍)",
    "place": "",
    "text": "13 實驗體的禮物1",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.xpcowjctg9u4"
@@ -3678,7 +3669,7 @@
    "doc": "故事書任務攻略1~6本 by __zann.s",
    "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
    "book": "第 3 本 ｜ 雲端上的城市",
-   "quest": "10 打倒巡邏機器人｜埃德爾斯坦",
+   "quest": "10 打倒巡邏機器人｜埃德爾斯坦\r(限定職業 市民、惡魔殺手、末日反抗軍)",
    "place": "",
    "text": "14 實驗體的禮物2",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.xpcowjctg9u4"
@@ -3687,7 +3678,7 @@
    "doc": "故事書任務攻略1~6本 by __zann.s",
    "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
    "book": "第 3 本 ｜ 雲端上的城市",
-   "quest": "10 打倒巡邏機器人｜埃德爾斯坦",
+   "quest": "10 打倒巡邏機器人｜埃德爾斯坦\r(限定職業 市民、惡魔殺手、末日反抗軍)",
    "place": "",
    "text": "15 轉交實驗體的藥劑",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.xpcowjctg9u4"
@@ -3696,7 +3687,7 @@
    "doc": "故事書任務攻略1~6本 by __zann.s",
    "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
    "book": "第 3 本 ｜ 雲端上的城市",
-   "quest": "10 打倒巡邏機器人｜埃德爾斯坦",
+   "quest": "10 打倒巡邏機器人｜埃德爾斯坦\r(限定職業 市民、惡魔殺手、末日反抗軍)",
    "place": "",
    "text": "16 第三個任務",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.xpcowjctg9u4"
@@ -3705,10 +3696,19 @@
    "doc": "故事書任務攻略1~6本 by __zann.s",
    "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
    "book": "第 3 本 ｜ 雲端上的城市",
-   "quest": "10 打倒巡邏機器人｜埃德爾斯坦",
+   "quest": "10 打倒巡邏機器人｜埃德爾斯坦\r(限定職業 市民、惡魔殺手、末日反抗軍)",
    "place": "",
    "text": "17 保護修亞勒",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.xpcowjctg9u4"
+  },
+  {
+   "doc": "故事書任務攻略1~6本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
+   "book": "第 3 本 ｜ 雲端上的城市",
+   "quest": "11 強化爆發力的計畫｜埃德爾斯坦",
+   "place": "",
+   "text": "11 強化爆發力的計畫｜埃德爾斯坦\n(限定職業 市民、煉獄巫師、狂暴獵人、機甲戰神)",
+   "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.23y17y4k8j92"
   },
   {
    "doc": "故事書任務攻略1~6本 by __zann.s",
@@ -3752,7 +3752,7 @@
    "book": "第 3 本 ｜ 雲端上的城市",
    "quest": "12 告白愛情的方法1｜埃德爾斯坦",
    "place": "",
-   "text": "1 告白愛情的方法1",
+   "text": "1 告白愛情的方法1\n埃德爾斯坦公園3左上角進入傳送點，普攻敲花，給雷歐那勒",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.gu2og7qmox5r"
   },
   {
@@ -3761,7 +3761,7 @@
    "book": "第 3 本 ｜ 雲端上的城市",
    "quest": "12 告白愛情的方法1｜埃德爾斯坦",
    "place": "",
-   "text": "2 告白愛情的方法2",
+   "text": "2 告白愛情的方法2\n大蛇王的尾巴 x40(順便打黑色塑膠袋 x20後面需要)",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.gu2og7qmox5r"
   },
   {
@@ -3770,7 +3770,7 @@
    "book": "第 3 本 ｜ 雲端上的城市",
    "quest": "12 告白愛情的方法1｜埃德爾斯坦",
    "place": "",
-   "text": "3 告白愛情的方法3",
+   "text": "3 告白愛情的方法3\n(臨時機場 雷德拓接番外紅毒的失誤，黑色塑膠袋 x20換閃閃發光的鑽石)\n給雷歐娜勒",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.gu2og7qmox5r"
   },
   {
@@ -3779,7 +3779,7 @@
    "book": "第 3 本 ｜ 雲端上的城市",
    "quest": "12 告白愛情的方法1｜埃德爾斯坦",
    "place": "",
-   "text": "4 愛情還是…",
+   "text": "4 愛情還是…\n信交給阿勒斯",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.gu2og7qmox5r"
   },
   {
@@ -3788,7 +3788,7 @@
    "book": "第 3 本 ｜ 雲端上的城市",
    "quest": "13 監視者帕潘的委託｜埃德爾斯坦",
    "place": "",
-   "text": "1 監視者帕潘的委託\n帕潘接取，巡邏機器人的記憶晶片 x20",
+   "text": "1 監視者帕潘的委託\n帕潘接取，巡邏機器人的記憶晶片 x20，給左下角 雷歐那勒",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.o0w9492apd8r"
   },
   {
@@ -3797,7 +3797,7 @@
    "book": "第 3 本 ｜ 雲端上的城市",
    "quest": "13 監視者帕潘的委託｜埃德爾斯坦",
    "place": "",
-   "text": "2 監視者雷歐那勒的委託",
+   "text": "2 監視者雷歐那勒的委託\n雜貨商人購買柳橙、蘋果、檸檬各3個",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.o0w9492apd8r"
   },
   {
@@ -3806,7 +3806,7 @@
    "book": "第 3 本 ｜ 雲端上的城市",
    "quest": "13 監視者帕潘的委託｜埃德爾斯坦",
    "place": "",
-   "text": "3 監視者瓦尼的委託",
+   "text": "3 監視者瓦尼的委託\n給右下樓梯的瓦尼，選項1",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.o0w9492apd8r"
   },
   {
@@ -3815,7 +3815,7 @@
    "book": "第 3 本 ｜ 雲端上的城市",
    "quest": "14 娃娃服裝裡面是什麼？1｜埃德爾斯坦",
    "place": "",
-   "text": "1 娃娃服裝裡面是什麼？1",
+   "text": "1 娃娃服裝裡面是什麼？1\n找傑奇講完話後回去找烏利卡 選項2",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.d5y6fsyln7re"
   },
   {
@@ -3824,7 +3824,7 @@
    "book": "第 3 本 ｜ 雲端上的城市",
    "quest": "14 娃娃服裝裡面是什麼？1｜埃德爾斯坦",
    "place": "",
-   "text": "2 娃娃服裝裡面是什麼？2",
+   "text": "2 娃娃服裝裡面是什麼？2\n嫩寶投擲術打殘血，抓活生生的大蛇王 x20，給傑奇",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.d5y6fsyln7re"
   },
   {
@@ -3833,7 +3833,7 @@
    "book": "第 3 本 ｜ 雲端上的城市",
    "quest": "14 娃娃服裝裡面是什麼？1｜埃德爾斯坦",
    "place": "",
-   "text": "3 娃娃服裝裡面是什麼？3",
+   "text": "3 娃娃服裝裡面是什麼？3\n找烏利卡回任務(皮小孩)",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.d5y6fsyln7re"
   },
   {
@@ -3842,7 +3842,7 @@
    "book": "第 3 本 ｜ 雲端上的城市",
    "quest": "15 阿貝勒特的女兒｜埃德爾斯坦",
    "place": "",
-   "text": "6 那些人的身分 (限幻影、龍魔、冒險家含影武可接取) 不包含重砲",
+   "text": "6 那些人的身分\n前置 番外21可疑的村裝\n(限定職業:初心者·傳說·龍魔導士·劍士·法師·弓箭手·盗賊·海盜·打手·格門家·拳霸·槍手·神槍手·槍神\n·狂狼勇士·幻影俠盜·夜光)",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.bko5xsh8bzlv"
   },
   {
@@ -3878,7 +3878,7 @@
    "book": "第 3 本 ｜ 雲端上的城市",
    "quest": "1 阿貝勒特的女兒",
    "place": "",
-   "text": "4 父親他還好嗎？",
+   "text": "4 父親他還好嗎？🗺️發電廠大廳",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.bko5xsh8bzlv"
   },
   {
@@ -3896,7 +3896,7 @@
    "book": "第 3 本 ｜ 雲端上的城市",
    "quest": "1 阿貝勒特的女兒",
    "place": "",
-   "text": "6 那些人的身分\n(限幻影、龍魔、冒險家含影武可接取) 不包含重砲\n佩樂迪校長接取可疑的村莊\n右邊找帕潘接取那些人的身份\n在去打路燈的燈泡 x40\n(垃圾桶那張左上角光點)\n回給帕潘後找校長完成任務\n本來只有一個燈泡任務，解完後一堆任務跑出來了🙃\n(暫時不解，太花時間，待各位補充)",
+   "text": "6 那些人的身分\n佩樂迪校長接取番外21可疑的村莊\n(限初心者·傳說·龍魔導士·劍士·法師·弓箭手·盗賊·海盜·打手·格門家·拳霸·槍手·神槍手·槍神·狂狼勇士·幻影俠盜·夜光)\n右邊找帕潘接取那些人的身份\n在去打路燈的燈泡 x40\n(垃圾桶那張左上角光點)\n回給帕潘後找校長完成任務\n本來只有一個燈泡任務，解完後一堆任務跑出來了🙃",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.bko5xsh8bzlv"
   },
   {
@@ -3905,7 +3905,7 @@
    "book": "第 3 本 ｜ 雲端上的城市",
    "quest": "16 姐姐的生日派對1｜埃德爾斯坦",
    "place": "",
-   "text": "1 姐姐的生日派對1",
+   "text": "1 姐姐的生日派對1\n傳送至任務地圖，普通攻擊敲機器",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.7k3bjyhxlz1e"
   },
   {
@@ -3914,7 +3914,7 @@
    "book": "第 3 本 ｜ 雲端上的城市",
    "quest": "16 姐姐的生日派對1｜埃德爾斯坦",
    "place": "",
-   "text": "2 姐姐的生日派對2",
+   "text": "2 姐姐的生日派對2\n烏利卡右邊黃色傳點到左邊樓梯找吉可穆德",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.7k3bjyhxlz1e"
   },
   {
@@ -3923,7 +3923,7 @@
    "book": "第 3 本 ｜ 雲端上的城市",
    "quest": "16 姐姐的生日派對1｜埃德爾斯坦",
    "place": "",
-   "text": "3 尋找離家出走的少女",
+   "text": "3 尋找離家出走的少女\n水泥路 街燈路上方進入隱藏圖",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.7k3bjyhxlz1e"
   },
   {
@@ -3932,7 +3932,7 @@
    "book": "第 3 本 ｜ 雲端上的城市",
    "quest": "16 姐姐的生日派對1｜埃德爾斯坦",
    "place": "",
-   "text": "4 她太忙的原因",
+   "text": "4 她太忙的原因\n裴爾警官右邊黃色傳點進入秘密廣場接任務，信給烏利卡",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.7k3bjyhxlz1e"
   },
   {
@@ -3941,7 +3941,7 @@
    "book": "第 3 本 ｜ 雲端上的城市",
    "quest": "16 姐姐的生日派對1｜埃德爾斯坦",
    "place": "",
-   "text": "5 給姐姐的禮物 打安全第一",
+   "text": "5 給姐姐的禮物\n打安全第一 烏利卡的照片 給 吉可穆德",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.7k3bjyhxlz1e"
   },
   {
@@ -3959,7 +3959,7 @@
    "book": "第 3 本 ｜ 雲端上的城市",
    "quest": "17 需要新鮮空氣｜埃德爾斯坦",
    "place": "",
-   "text": "2 尋找氧氣機\n黑",
+   "text": "2 尋找氧氣機\n黑色塑膠袋 x40",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.auk14pbb2m66"
   },
   {
@@ -3968,7 +3968,7 @@
    "book": "第 3 本 ｜ 雲端上的城市",
    "quest": "17 需要新鮮空氣｜埃德爾斯坦",
    "place": "",
-   "text": "3 問題是在別的地方",
+   "text": "3 問題是在別的地方\n氧氣機拿給傑奇",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.auk14pbb2m66"
   },
   {
@@ -4013,7 +4013,7 @@
    "book": "第 3 本 ｜ 雲端上的城市",
    "quest": "19 這只是任務而已｜埃德爾斯坦",
    "place": "",
-   "text": "19 這只是任務而已｜埃德爾斯坦\n（限定職業）\n1這只是任務而已 巡邏機器人S x120隻",
+   "text": "1 這只是任務而已\n去礦山的路1，打巡邏機器人S x120隻\n(3-20-4 巡邏機器人S的記憶晶片 x60備用)",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.sm69hpflo318"
   },
   {
@@ -4022,7 +4022,7 @@
    "book": "第 3 本 ｜ 雲端上的城市",
    "quest": "19 這只是任務而已｜埃德爾斯坦",
    "place": "",
-   "text": "2 真心在哪裡 現實時間晚上10點整找瓦尼\n他不會顯示書本，請直接點瓦尼",
+   "text": "2 真心在哪裡\n現實時間晚上10點整找瓦尼\n他不會顯示書本，請直接點瓦尼",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.sm69hpflo318"
   },
   {
@@ -4031,7 +4031,7 @@
    "book": "第 3 本 ｜ 雲端上的城市",
    "quest": "19 這只是任務而已｜埃德爾斯坦",
    "place": "",
-   "text": "3 回收利用事很重要的事",
+   "text": "3 回收利用是很重要的事\n軟木塞 x1 跟小孩換 資源回收乾電池 x1",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.sm69hpflo318"
   },
   {
@@ -4049,7 +4049,7 @@
    "book": "第 3 本 ｜ 雲端上的城市",
    "quest": "20 議長的命令1｜埃德爾斯坦",
    "place": "",
-   "text": "1 議長的命令1 紫水晶母礦 x10",
+   "text": "1 議長的命令1\n紫水晶母礦 x10",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.exb41lvckx4m"
   },
   {
@@ -4058,7 +4058,7 @@
    "book": "第 3 本 ｜ 雲端上的城市",
    "quest": "20 議長的命令1｜埃德爾斯坦",
    "place": "",
-   "text": "2 議長的命令2 青銅 x2",
+   "text": "2 議長的命令2\n青銅 x2",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.exb41lvckx4m"
   },
   {
@@ -4067,7 +4067,7 @@
    "book": "第 3 本 ｜ 雲端上的城市",
    "quest": "20 議長的命令1｜埃德爾斯坦",
    "place": "",
-   "text": "3 議長的命令3 敏捷水晶 x1",
+   "text": "3 議長的命令3\n敏捷水晶 x1",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.exb41lvckx4m"
   },
   {
@@ -4085,7 +4085,7 @@
    "book": "第 3 本 ｜ 雲端上的城市",
    "quest": "21 隱密的提議｜埃德爾斯坦",
    "place": "",
-   "text": "1 隱密的提議",
+   "text": "1 隱密的提議\n燈泡接取or去礦山的路1接取",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.n53x3dqh0am"
   },
   {
@@ -4094,7 +4094,7 @@
    "book": "第 3 本 ｜ 雲端上的城市",
    "quest": "21 隱密的提議｜埃德爾斯坦",
    "place": "",
-   "text": "2 購買黑色翅膀偽裝服",
+   "text": "2 購買黑色翅膀偽裝服\n付10萬楓幣獲得黑色的帽子，進去礦山要戴別丟",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.n53x3dqh0am"
   },
   {
@@ -4103,7 +4103,7 @@
    "book": "第 3 本 ｜ 雲端上的城市",
    "quest": "21 隱密的提議｜埃德爾斯坦",
    "place": "",
-   "text": "3 重要的是金錢",
+   "text": "3 重要的是金錢\n打安全第一，魯乾電池 x40(任務道具)",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.n53x3dqh0am"
   },
   {
@@ -4157,7 +4157,7 @@
    "book": "第 3 本 ｜ 雲端上的城市",
    "quest": "23 我是沒有感情的玩偶｜埃德爾斯坦",
    "place": "",
-   "text": "1 我是沒有感情的玩偶",
+   "text": "1 我是沒有感情的玩偶\n(請直接去打高等怪，一下就集滿，在礦山打要打很久很久)",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.slp2iy4mshsr"
   },
   {
@@ -4175,7 +4175,7 @@
    "book": "第 3 本 ｜ 雲端上的城市",
    "quest": "23 我是沒有感情的玩偶｜埃德爾斯坦",
    "place": "",
-   "text": "3 討厭的機器玩偶(待補)",
+   "text": "3 討厭的機器玩偶\n大蜘蛛的觸角 x80",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.slp2iy4mshsr"
   },
   {
@@ -4229,7 +4229,7 @@
    "book": "第 3 本 ｜ 雲端上的城市",
    "quest": "24 實驗需要的物品1｜埃德爾斯坦",
    "place": "",
-   "text": "4 莫斯卡丹的心意 (請直接去打高等怪，一下就集滿)",
+   "text": "4 莫斯卡丹的心意\n(請直接去打高等怪，一下就集滿，在礦山打要打很久很久)",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.spnjtdzi1s0b"
   },
   {
@@ -4238,7 +4238,7 @@
    "book": "第 3 本 ｜ 雲端上的城市",
    "quest": "24 實驗需要的物品1｜埃德爾斯坦",
    "place": "",
-   "text": "4 檢查防盜裝置",
+   "text": "4 檢查防盜裝置\n緊急用警衛機器人L x300隻",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.spnjtdzi1s0b"
   },
   {
@@ -4247,7 +4247,7 @@
    "book": "第 3 本 ｜ 雲端上的城市",
    "quest": "24 實驗需要的物品1｜埃德爾斯坦",
    "place": "",
-   "text": "5 一切都是為了任務",
+   "text": "5 一切都是為了任務\n警衛機器人用鎮壓棍 x50",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.spnjtdzi1s0b"
   },
   {
@@ -4256,7 +4256,7 @@
    "book": "第 3 本 ｜ 雲端上的城市",
    "quest": "25 這樣也無所謂嗎？｜埃德爾斯坦",
    "place": "",
-   "text": "1 這樣也無所謂嗎？",
+   "text": "1 這樣也無所謂嗎？🗺️第2礦場",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.853gp2d6afb5"
   },
   {
@@ -4274,7 +4274,7 @@
    "book": "第 3 本 ｜ 雲端上的城市",
    "quest": "25 這樣也無所謂嗎？｜埃德爾斯坦",
    "place": "",
-   "text": "3 湮滅證據",
+   "text": "3 湮滅證據\n防禦系統 x300隻",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.853gp2d6afb5"
   },
   {
@@ -4283,7 +4283,7 @@
    "book": "第 3 本 ｜ 雲端上的城市",
    "quest": "26 消滅失敗的作品1｜埃德爾斯坦",
    "place": "",
-   "text": "1 消滅失敗的作品1",
+   "text": "1 消滅失敗的作品1\n🗺️第2礦場 接 >🗺️機器人研究所1(左上光點) 找拓杰托",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.gkf70c358p3y"
   },
   {
@@ -4292,7 +4292,7 @@
    "book": "第 3 本 ｜ 雲端上的城市",
    "quest": "26 消滅失敗的作品1｜埃德爾斯坦",
    "place": "",
-   "text": "2 消滅失敗的作品2 故障的DF機器人 x500隻",
+   "text": "2 消滅失敗的作品2\n故障的DF機器人 x500隻",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.gkf70c358p3y"
   },
   {
@@ -4301,7 +4301,7 @@
    "book": "第 3 本 ｜ 雲端上的城市",
    "quest": "26 消滅失敗的作品1｜埃德爾斯坦",
    "place": "",
-   "text": "3 擊退故障的防禦系統 強化的防禦系統 x170隻",
+   "text": "3 擊退故障的防禦系統 🗺️機器人研究所1\n強化的防禦系統 x170隻",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.gkf70c358p3y"
   },
   {
@@ -10581,6 +10581,177 @@
    "doc": "故事書任務攻略7~10本 by __zann.s",
    "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
    "book": "",
+   "quest": "番外-埃德爾斯坦19-24",
+   "place": "",
+   "text": "番外 19 黑色翅膀的行為\r我沒有這幾隻職業待人補充\n(限定職業 市民，惡魔殺手，末日反抗軍)\n番外 20-1夜晚的村莊巡邏\n我沒有這三隻職業 待人補充\n(限定職業煉獄巫師，狂暴獵人，機甲戰神)",
+   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.hcywy3teo54i"
+  },
+  {
+   "doc": "故事書任務攻略7~10本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
+   "book": "",
+   "quest": "番外-埃德爾斯坦19-24",
+   "place": "",
+   "text": "20-2 議長的陰影",
+   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.hcywy3teo54i"
+  },
+  {
+   "doc": "故事書任務攻略7~10本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
+   "book": "",
+   "quest": "番外-埃德爾斯坦19-24",
+   "place": "",
+   "text": "20-3 垃圾桶裡的接收機",
+   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.hcywy3teo54i"
+  },
+  {
+   "doc": "故事書任務攻略7~10本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
+   "book": "",
+   "quest": "番外-埃德爾斯坦19-24",
+   "place": "",
+   "text": "20-4 接收機的主人",
+   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.hcywy3teo54i"
+  },
+  {
+   "doc": "故事書任務攻略7~10本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
+   "book": "",
+   "quest": "番外-埃德爾斯坦19-24",
+   "place": "",
+   "text": "20-5 路燈裡的監視迴路",
+   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.hcywy3teo54i"
+  },
+  {
+   "doc": "故事書任務攻略7~10本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
+   "book": "",
+   "quest": "番外-埃德爾斯坦19-24",
+   "place": "",
+   "text": "20-6 天空之路的情報",
+   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.hcywy3teo54i"
+  },
+  {
+   "doc": "故事書任務攻略7~10本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
+   "book": "",
+   "quest": "番外-埃德爾斯坦19-24",
+   "place": "",
+   "text": "20-7 切斷礦山補給線",
+   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.hcywy3teo54i"
+  },
+  {
+   "doc": "故事書任務攻略7~10本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
+   "book": "",
+   "quest": "番外-埃德爾斯坦19-24",
+   "place": "",
+   "text": "20-8 監視者的換班時間",
+   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.hcywy3teo54i"
+  },
+  {
+   "doc": "故事書任務攻略7~10本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
+   "book": "",
+   "quest": "番外-埃德爾斯坦19-24",
+   "place": "",
+   "text": "20-9 切斷補給線",
+   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.hcywy3teo54i"
+  },
+  {
+   "doc": "故事書任務攻略7~10本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
+   "book": "",
+   "quest": "番外-埃德爾斯坦19-24",
+   "place": "",
+   "text": "20-10 礦山入口的守衛",
+   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.hcywy3teo54i"
+  },
+  {
+   "doc": "故事書任務攻略7~10本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
+   "book": "",
+   "quest": "番外-埃德爾斯坦19-24",
+   "place": "",
+   "text": "20-11 回報作戰結果\n番外 21-1可疑的村莊\n(限定職業:初心者·傳說·龍魔導士·劍士·法師·弓箭手·盗賊·海盜·打手·格門家·拳霸·槍手·神槍手·槍神\n·狂狼勇士·幻影俠盜·夜光)",
+   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.hcywy3teo54i"
+  },
+  {
+   "doc": "故事書任務攻略7~10本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
+   "book": "",
+   "quest": "番外-埃德爾斯坦19-24",
+   "place": "",
+   "text": "21-2 擊退奇怪的里程碑\n裴爾接，奇怪的里程碑 x50隻",
+   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.hcywy3teo54i"
+  },
+  {
+   "doc": "故事書任務攻略7~10本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
+   "book": "",
+   "quest": "番外-埃德爾斯坦19-24",
+   "place": "",
+   "text": "21-3 該離開嗎?\n竊水賊 x70隻",
+   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.hcywy3teo54i"
+  },
+  {
+   "doc": "故事書任務攻略7~10本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
+   "book": "",
+   "quest": "番外-埃德爾斯坦19-24",
+   "place": "",
+   "text": "21-4 紅毒的失誤\n(前置告白愛情的方法3)\n黑色塑膠袋 x20",
+   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.hcywy3teo54i"
+  },
+  {
+   "doc": "故事書任務攻略7~10本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
+   "book": "",
+   "quest": "番外-埃德爾斯坦19-24",
+   "place": "",
+   "text": "21-5 請幫忙找遺失的物品\n打路燈，緊急治療組合(任務道具)",
+   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.hcywy3teo54i"
+  },
+  {
+   "doc": "故事書任務攻略7~10本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
+   "book": "",
+   "quest": "番外-埃德爾斯坦19-24",
+   "place": "",
+   "text": "21-6 請幫我找弟弟",
+   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.hcywy3teo54i"
+  },
+  {
+   "doc": "故事書任務攻略7~10本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
+   "book": "",
+   "quest": "番外-埃德爾斯坦19-24",
+   "place": "",
+   "text": "21-7 厭煩的傢伙\n拉奇200隻\n番外22-1 不尋常的行動\n帕潘接任務，去右下角美髮店內找帕必歐，選項1，2\n番外22-2 擊退不尋常分子\n帕潘接任務，選項3，晚上6點到美髮店\n番外 23-1 終止特別授課\n(限定職業 市民，煉獄巫師，狂暴獵人，機甲戰神 200等)\n番外24-1 武士也會肚子餓\n熊的肉 x100(貨運熊)",
+   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.hcywy3teo54i"
+  },
+  {
+   "doc": "故事書任務攻略7~10本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
+   "book": "",
+   "quest": "番外-埃德爾斯坦19-24",
+   "place": "",
+   "text": "24-2 好像有小偷來過 🗺️第2礦場\n拉坎 x150隻",
+   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.hcywy3teo54i"
+  },
+  {
+   "doc": "故事書任務攻略7~10本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
+   "book": "",
+   "quest": "番外-埃德爾斯坦19-24",
+   "place": "",
+   "text": "24-3 需要細胞樣本 🗺️第2礦場\n礦石依多的細胞樣品 x30",
+   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.hcywy3teo54i"
+  },
+  {
+   "doc": "故事書任務攻略7~10本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
+   "book": "",
    "quest": "豫園 週任務 委託公告欄",
    "place": "",
    "text": "委託公告欄 每週四刷新\n40個 可換 白衣卷軸5%(不可交易)<可以跟原本的疊起來\n260個 可換 瑪瑙蘋果",
@@ -10653,9 +10824,9 @@
    "doc": "故事書任務攻略7~10本 by __zann.s",
    "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
    "book": "",
-   "quest": "古董交易/兌換30天圖騰",
+   "quest": "番外68 古董交易/兌換30天圖騰",
    "place": "",
-   "text": "可以給沒圖騰的號去解 使用期限30天 每周只能做一次\n歡迎提供其他圖騰數值圖片",
+   "text": "番外 68\n可以給沒圖騰的號去解 使用期限30天 每周只能做一次\n歡迎提供其他圖騰數值圖片",
    "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.2ea104g5mqld"
   },
   {
@@ -15153,7 +15324,7 @@
    "book": "",
    "quest": "10 打倒巡邏機器人",
    "place": "",
-   "before": "10 打倒巡邏機器人｜埃德爾斯坦",
+   "before": "10 打倒巡邏機器人｜埃德爾斯坦\r(限定職業 市民、惡魔殺手、末日反抗軍)",
    "text": "打倒巡遙機器人\n傳達警告\n修亞勒的委\n變身和變裝是末日反抗軍的基本\n醒來的實驗體\n實體的恢復\n實體的委託1\n實體的委2\n實體的委託3\n10\n第二個任務\n抓回把水偷走的小偷\n2\n水交易\n13\n實體的禮物1\n14\n實驗體的禮物2\n轉交實驗體的藥劑\n第三個任務\n保修亞勒",
    "image": "img/ocr/625075b4ff021ffada6e9f4af5abefe8.webp",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.xpcowjctg9u4"
@@ -15162,11 +15333,33 @@
    "doc": "故事書任務攻略1~6本 by __zann.s",
    "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
    "book": "",
+   "quest": "10 打倒巡邏機器人",
+   "place": "",
+   "before": "1 打倒巡選機器人",
+   "text": "0打倒巡邏機器人\n末日反抗軍的第一個任務會是什呢。去跟地下本部\n的末日反抗軍吉可穆德問間。\n任務條件\n職業\n市民·惡魔殺手·末日反抗軍",
+   "image": "img/ocr/3a224575b488821c19e79cbe32d1e405.webp",
+   "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.xpcowjctg9u4"
+  },
+  {
+   "doc": "故事書任務攻略1~6本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
+   "book": "",
    "quest": "11 強化爆發力的計畫",
    "place": "",
-   "before": "11 強化爆發力的計畫｜埃德爾斯坦",
+   "before": "(限定職業 市民、煉獄巫師、狂暴獵人、機甲戰神)",
    "text": "1\n強化爆發力的計書\n強化攻撃力計書\n強化耐心計\n綜合強化計書",
    "image": "img/ocr/ab8db90da3c76330a362d301d3baf34b.webp",
+   "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.23y17y4k8j92"
+  },
+  {
+   "doc": "故事書任務攻略1~6本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
+   "book": "",
+   "quest": "11 強化爆發力的計畫",
+   "place": "",
+   "before": "1 強化爆發力的計畫",
+   "text": "強化爆發力的計盤\n等級10以上\n履行為末日反抗軍訓辣生舉的訓棘計。與地下本\n部訓辣房入口的阿勒斯對話。\n任務條件\n職業\n市民·煤巫師·狂豹人·機甲神",
+   "image": "img/ocr/46384b0f168765d5baea25b9453ee0fb.webp",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.23y17y4k8j92"
   },
   {
@@ -15184,11 +15377,121 @@
    "doc": "故事書任務攻略1~6本 by __zann.s",
    "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
    "book": "",
+   "quest": "12 告白愛情的方法1",
+   "place": "",
+   "before": "埃德爾斯坦公園3左上角進入傳送點，普攻敲花，給雷歐那勒",
+   "text": "告白愛情的方法1\n等級14以上\n阿勒斯要告白的對象竟然就是雷歐那勒！然她是墅\n制村子的黑色翅膀監視者，但是她不為身分的不同\n會妨到愛情·然後阿勒斯，她需要告白用的花朵\n她似乎確信只要找到神秘的天竺牡丹花就可以告白\n成功。\n尋找天竺牡丹花交給雷歐那勒阿勒斯的愛情成功吧\n。天竺牡丹花好像就在埃德爾斯坦公圓3的某處·發\n現後，使用普通攻擎看看吧。\n天竺牡丹花0/1",
+   "image": "img/ocr/962732963363d7a3d78ccee6cdc561d3.webp",
+   "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.gu2og7qmox5r"
+  },
+  {
+   "doc": "故事書任務攻略1~6本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
+   "book": "",
+   "quest": "12 告白愛情的方法1",
+   "place": "",
+   "before": "埃德爾斯坦公園3左上角進入傳送點，普攻敲花，給雷歐那勒",
+   "text": "mInImAP\n口\nWORLD\n水泥路\n埃德爾斯坦公園3\n停送點\nLRE",
+   "image": "img/ocr/f20a2b0d8193669bc1d0aff715fccf49.webp",
+   "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.gu2og7qmox5r"
+  },
+  {
+   "doc": "故事書任務攻略1~6本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
+   "book": "",
+   "quest": "12 告白愛情的方法1",
+   "place": "",
+   "before": "大蛇王的尾巴 x40(順便打黑色塑膠袋 x20後面需要)",
+   "text": "告白愛情的方法2\n等級18以上\n追次拒是因為不需要不能吃的花，那度這次想送好\n吃食物的阿勒斯。幫忙收集美味的大蛇王尾巴再一次\n向雷歐那勒表白愛情·這樣好像沒什情調，應該沒\n關吧？\n大蛇王尾巴10/40",
+   "image": "img/ocr/c8a1e5902e829f8af3307e69375ae432.webp",
+   "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.gu2og7qmox5r"
+  },
+  {
+   "doc": "故事書任務攻略1~6本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
+   "book": "",
+   "quest": "12 告白愛情的方法1",
+   "place": "",
+   "before": "給雷歐娜勒",
+   "text": "告白愛情的方法3\n等級22以上\n阿勒斯用盞他的薪水要買石送給雷歌那勒。款項\n已經付了，只要拿到錯石就可以·去埃德爾斯坦臨時\n機場向雷德拓拿到石後，交給雷歐那勒吧。\n閃閃發光的鐵石0/1",
+   "image": "img/ocr/7e2a28992fc402908a558f43c9ce78ec.webp",
+   "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.gu2og7qmox5r"
+  },
+  {
+   "doc": "故事書任務攻略1~6本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
+   "book": "",
+   "quest": "12 告白愛情的方法1",
+   "place": "",
+   "before": "給雷歐娜勒",
+   "text": "紅毒的失誤\n等級22以上\n阿勒斯委的閃閃發光的鑽石可能因雷德拓的失被\n放寨了。去狩垃圾桶找回黑色塑膠袋吧。\n黑色塑膠袋3/20",
+   "image": "img/ocr/356c44ad6d934579d71e59e4c54542c9.webp",
+   "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.gu2og7qmox5r"
+  },
+  {
+   "doc": "故事書任務攻略1~6本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
+   "book": "",
+   "quest": "12 告白愛情的方法1",
+   "place": "",
+   "before": "信交給阿勒斯",
+   "text": "愛情還是\n等級22以上\n雷歐那勒以害蓋的表情交出一封粉紅色的信。這\n阿勒斯的愛情模式似乎成功了。起快把這好消息轉告\n阿勒斯吧。",
+   "image": "img/ocr/e37401c11ccaf267183ff0ecdda25906.webp",
+   "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.gu2og7qmox5r"
+  },
+  {
+   "doc": "故事書任務攻略1~6本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
+   "book": "",
    "quest": "13 監視者帕潘的委託",
    "place": "",
    "before": "13 監視者帕潘的委託｜埃德爾斯坦",
    "text": "1\n視者帕潘的委\n視者雷歐那勒的委\n視者瓦尼的委託",
    "image": "img/ocr/96115a94cc04ae39672412161f1373c3.webp",
+   "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.o0w9492apd8r"
+  },
+  {
+   "doc": "故事書任務攻略1~6本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
+   "book": "",
+   "quest": "13 監視者帕潘的委託",
+   "place": "",
+   "before": "帕潘接取，巡邏機器人的記憶晶片 x20，給左下角 雷歐那勒",
+   "text": "視者帕潘的委託\n等級15以上\n監視者帕潘在巡邂機器人取出巡機器人的記憶晶\n片，然是自己的任務但是太麻了就交給我。撃倒\n巡避機器人之後，將巡邂機器人的記憶晶片收集20個\n交給負責分析錄音帶的視者雷歐那勒。\n巡邂機器人的記憶晶片0/20",
+   "image": "img/ocr/1e0bd22c6ad3122b09439afd3151df86.webp",
+   "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.o0w9492apd8r"
+  },
+  {
+   "doc": "故事書任務攻略1~6本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
+   "book": "",
+   "quest": "13 監視者帕潘的委託",
+   "place": "",
+   "before": "雜貨商人購買柳橙、蘋果、檸檬各3個",
+   "text": "監視者雷歐那勒的委\n等級15以上\n監視者雷歐那勒，為了分析巡避機器人的記憶晶片\n都傷到了肌膚，他需要修復肌膚的道具。去雜貨店購\n買需要的水果吧。\n柳橙0/3\n果0/3\n檸檬0/3",
+   "image": "img/ocr/4dae5acb7369c1fc8a02b76e6eaf7ed9.webp",
+   "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.o0w9492apd8r"
+  },
+  {
+   "doc": "故事書任務攻略1~6本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
+   "book": "",
+   "quest": "13 監視者帕潘的委託",
+   "place": "",
+   "before": "給右下樓梯的瓦尼，選項1",
+   "text": "籤視者瓦尼的委\n等級15以上\n雷歐那勒將分析的內容移送基地是瓦尼的責任，要\n把分析結果報告書交給監視者瓦尼。現在發現雷歐那\n勤好像非常得不喜款瓦尼。",
+   "image": "img/ocr/dbef386d8e4e0d4c88b39f556772fafd.webp",
+   "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.o0w9492apd8r"
+  },
+  {
+   "doc": "故事書任務攻略1~6本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
+   "book": "",
+   "quest": "13 監視者帕潘的委託",
+   "place": "",
+   "before": "給右下樓梯的瓦尼，選項1",
+   "text": "別再做出會人懷疑的行動了，這樣對你也好\n可完成的任務\n監視者瓦尼的委託（可完成）\n瓦尼\n這只是任務而已（可完成）",
+   "image": "img/ocr/0661aed803df2191b5bd17a468e086eb.webp",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.o0w9492apd8r"
   },
   {
@@ -15206,9 +15509,42 @@
    "doc": "故事書任務攻略1~6本 by __zann.s",
    "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
    "book": "",
+   "quest": "14 娃娃服裝裡面是什麼？1",
+   "place": "",
+   "before": "找傑奇講完話後回去找烏利卡 選項2",
+   "text": "娃娃服裝裡面是什度？1\n等級19以上\n根撼烏利卡所，沒有一個人見過在廣場噴水池發傳\n單的穿著熊實實服裝的工讀生奇孔。烏利卡他\n非常的好奇，熊寶實服裝裡面到底是",
+   "image": "img/ocr/92635ae9389db8a3d25283a505662ca4.webp",
+   "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.d5y6fsyln7re"
+  },
+  {
+   "doc": "故事書任務攻略1~6本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
+   "book": "",
+   "quest": "14 娃娃服裝裡面是什麼？1",
+   "place": "",
+   "before": "嫩寶投擲術打殘血，抓活生生的大蛇王 x20，給傑奇",
+   "text": "娃娃服裝裡面是什座？2\n等級19以上\n當然烏利卡沒有相信奇的回答。正在的她\n如果把蛇放進奇的衣服裡他會一跳，就脫掉娃\n娃服裝吧，所以請他抓到大蛇王。如果烏利卡把約\n翰捕網在蛇附近使用時就可能抓到活的蛇可是這不\n會太危了？！\n活生生的大蛇王0/20",
+   "image": "img/ocr/9d5b681ca1859225e3ae90b09d83d0d9.webp",
+   "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.d5y6fsyln7re"
+  },
+  {
+   "doc": "故事書任務攻略1~6本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
+   "book": "",
+   "quest": "14 娃娃服裝裡面是什麼？1",
+   "place": "",
+   "before": "找烏利卡回任務(皮小孩)",
+   "text": "娃娃服裝裡面是什度？3\n等級19以上\n奇幸好是沒有毒的蛇，這裡面有的確實是對未來\n的蘿想與希望，所以切的請求不要再追查了。為了\n良心也不應該再找奇的麻了·就這樣也告鳥利\n卡吧。",
+   "image": "img/ocr/8c614c073d7432bb7f3af1da94249105.webp",
+   "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.d5y6fsyln7re"
+  },
+  {
+   "doc": "故事書任務攻略1~6本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
+   "book": "",
    "quest": "15 阿貝勒特的女兒",
    "place": "",
-   "before": "6 那些人的身分 (限幻影、龍魔、冒險家含影武可接取) 不包含重砲",
+   "before": "·狂狼勇士·幻影俠盜·夜光)",
    "text": "第3本·埃德爾斯坦·Lv.27以上\n故事順序\n阿貝勒特的女兒\n開讀完量的任務\n1/6\n阿具勒特的女兒\n也許他們會轉交\n瓦尼的苦\n父親他還好？\n卡普利爾的委\n那些人的身分\n故事摘要\n這個故事還沒有結束。完成剩下的所有任務後\n故事的大網就會記錄在這裡。",
    "image": "img/ocr/92631f2c78d194acdbfc0b01f8dc38f0.webp",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.bko5xsh8bzlv"
@@ -15219,9 +15555,119 @@
    "book": "",
    "quest": "15 阿貝勒特的女兒",
    "place": "",
-   "before": "佩樂迪校長接取可疑的村莊",
+   "before": "阿貝勒特接任務，左手邊光點進入",
+   "text": "很抱歉，失禮了，不過·不過\n可進行的任務\n阿具勒特的女兒\n阿貝勒特",
+   "image": "img/ocr/311f85650bd50336c3d18ad1d9479a32.webp",
+   "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.bko5xsh8bzlv"
+  },
+  {
+   "doc": "故事書任務攻略1~6本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
+   "book": "",
+   "quest": "15 阿貝勒特的女兒",
+   "place": "",
+   "before": "阿貝勒特接任務，左手邊光點進入",
+   "text": "可是，卡普利爾和我住過的住宅很久以前就已經被安索尼走了。連接近\n都不可以。所以你替我進住宅，在衣裡拿卡普利爾的衣服，可以？會\n給你答謝的。\n阿貝勒特",
+   "image": "img/ocr/bc8cb43641e32ee46a3675d67d6c0dee.webp",
+   "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.bko5xsh8bzlv"
+  },
+  {
+   "doc": "故事書任務攻略1~6本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
+   "book": "",
+   "quest": "15 阿貝勒特的女兒",
+   "place": "",
+   "before": "阿貝勒特接任務，左手邊光點進入",
+   "text": "阿貝勒特的女兒\n等級27以上\n當黑色翅膀佔領埃德爾斯坦時阿具勒特唯一的女兒也\n被當人質抓走了。阿具勒特想把女兒的物品交給目\n前還在黑色翅膀基地內的女兒。進入住宅內部忙找\n卡普利爾的衣服吧。\n卡普利爾的衣服0/1",
+   "image": "img/ocr/242966269e94fa45eebfb70bd67aaebc.webp",
+   "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.bko5xsh8bzlv"
+  },
+  {
+   "doc": "故事書任務攻略1~6本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
+   "book": "",
+   "quest": "15 阿貝勒特的女兒",
+   "place": "",
+   "before": "阿貝勒特接任務，左手邊光點進入",
+   "text": "（拿出了加百列的衣服。快點交給阿貝勒特吧。）\n卡普利爾的揹包\n停止對話\n確\n小星星\n妮諾龍電\n卡普利爾的揹包",
+   "image": "img/ocr/7b329c0d0afef6a5ddafeeab904bcdcb.webp",
+   "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.bko5xsh8bzlv"
+  },
+  {
+   "doc": "故事書任務攻略1~6本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
+   "book": "",
+   "quest": "15 阿貝勒特的女兒",
+   "place": "",
+   "before": "左手邊給帕潘",
+   "text": "也許他們會轉交\n等級27以上\n阿具勒特黑色翅膀的監視者帕潘會把物品交給卡普\n利爾，包括帶來的衣服和吃的還有放入箱子裡，打\n包好就請交給帕潘",
+   "image": "img/ocr/c7ae0c6a23a482c2f25a37d6a8c4201a.webp",
+   "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.bko5xsh8bzlv"
+  },
+  {
+   "doc": "故事書任務攻略1~6本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
+   "book": "",
+   "quest": "15 阿貝勒特的女兒",
+   "place": "",
+   "before": "燈泡接取任務>任務回給右下角樓梯的瓦尼(不是搭船旁邊的)",
+   "text": "可進行的任務\n太常的委\n哭泣的王妃\n大海的亡命之徒\n瓦尼的苦\n危機的菇菇王國\n楓之谷郵箱\n青龍完全攻略1",
+   "image": "img/ocr/57162052a76c3eb17aae260381fb4be3.webp",
+   "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.bko5xsh8bzlv"
+  },
+  {
+   "doc": "故事書任務攻略1~6本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
+   "book": "",
+   "quest": "15 阿貝勒特的女兒",
+   "place": "",
+   "before": "燈泡接取任務>任務回給右下角樓梯的瓦尼(不是搭船旁邊的)",
+   "text": "瓦尼的苦\n等級27以上\n瓦尼他意取代帕潘忙轉交人質卡普利爾的衣服\n然不能100%確定能轉交但是至少可以傳達",
+   "image": "img/ocr/f6ac6f0607e7650bb453f71444e58401.webp",
+   "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.bko5xsh8bzlv"
+  },
+  {
+   "doc": "故事書任務攻略1~6本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
+   "book": "",
+   "quest": "15 阿貝勒特的女兒",
+   "place": "",
+   "before": "燈泡接取任務>任務回給右下角樓梯的瓦尼(不是搭船旁邊的)",
+   "text": "瓦尼\n黑色翅膀監",
+   "image": "img/ocr/abf32874d00e79b253617846a6b75b71.webp",
+   "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.bko5xsh8bzlv"
+  },
+  {
+   "doc": "故事書任務攻略1~6本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
+   "book": "",
+   "quest": "15 阿貝勒特的女兒",
+   "place": "",
+   "before": "4 父親他還好嗎？🗺️發電廠大廳",
+   "text": "父親他還好嗎？\n等毅60以上\n卡普利爾被關在這裡很久，這段時間來都沒有\n到父親的消息。所以想請繁忙把信交給父親把卡普\n利爾的信交給阿貝勒特吧。",
+   "image": "img/ocr/5e1ca209d3c5e91e703ed48445aed14a.webp",
+   "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.bko5xsh8bzlv"
+  },
+  {
+   "doc": "故事書任務攻略1~6本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
+   "book": "",
+   "quest": "15 阿貝勒特的女兒",
+   "place": "",
+   "before": "(限初心者·傳說·龍魔導士·劍士·法師·弓箭手·盗賊·海盜·打手·格門家·拳霸·槍手·神槍手·槍神·狂狼勇士·幻影俠盜·夜光)",
    "text": "如果有想學的東西的話，隨時都能來學校。\n可疑的村莊\n進行中的任務\n佩樂迪\n可疑的村莊（進行中）\n等級25以上\n停止對話\n閃耀之星\n佩樂迪校長，他們懷疑你是<那些人>中的一人，所\n以不和我話。如果想要知道關於那些人就去找村子\n裡穿黑色衣服的人\n佩迪\n校長\n那些人的身分(未開始）",
    "image": "img/ocr/f3e2df4e21adf4c46392aaa69b271fa0.webp",
+   "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.bko5xsh8bzlv"
+  },
+  {
+   "doc": "故事書任務攻略1~6本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
+   "book": "",
+   "quest": "15 阿貝勒特的女兒",
+   "place": "",
+   "before": "(限初心者·傳說·龍魔導士·劍士·法師·弓箭手·盗賊·海盜·打手·格門家·拳霸·槍手·神槍手·槍神·狂狼勇士·幻影俠盜·夜光)",
+   "text": "職業初心者·傳·龍魔導士·劍士·法師·弓\n箭手·盜賊·海盜·打手·格門家·拳霸\n榆手·神簷手·榆神·狂狼勇士·幻影俠盜\n夜光",
+   "image": "img/ocr/c47e60153be28dbe47e2f2e8a20b6930.webp",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.bko5xsh8bzlv"
   },
   {
@@ -15274,9 +15720,97 @@
    "book": "",
    "quest": "16 姐姐的生日派對1",
    "place": "",
-   "before": "5 給姐姐的禮物 打安全第一",
+   "before": "傳送至任務地圖，普通攻擊敲機器",
+   "text": "姐姐的生日派對1\n等級30以上\n烏利卡想為姐姐的生日備蛋糕，開生日派對。但\n是製作蛋糕時無法使奶油發泡。就助烏利卡發泡吧\n蓬的鮮奶油0/1",
+   "image": "img/ocr/18b3edb038a3088519577b88a30107a1.webp",
+   "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.7k3bjyhxlz1e"
+  },
+  {
+   "doc": "故事書任務攻略1~6本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
+   "book": "",
+   "quest": "16 姐姐的生日派對1",
+   "place": "",
+   "before": "傳送至任務地圖，普通攻擊敲機器",
+   "text": "蓮的鮮奶油11",
+   "image": "img/ocr/9aff1ab5a760c3ab7eebda32ac450ba7.webp",
+   "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.7k3bjyhxlz1e"
+  },
+  {
+   "doc": "故事書任務攻略1~6本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
+   "book": "",
+   "quest": "16 姐姐的生日派對1",
+   "place": "",
+   "before": "烏利卡右邊黃色傳點到左邊樓梯找吉可穆德",
+   "text": "姐姐的生日派對2\n等毅30以上\n烏利卡一定要轉告姐姐生日當天一定要回家。烏利\n卡的姐姐是呢？問他時，烏利卡只是和自己長得\n很像很容易出來，但不明答案。去村子裡找烏利\n卡的姐姐吧。",
+   "image": "img/ocr/b3ce420974535fbc0ac5c6a6963ab6d3.webp",
+   "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.7k3bjyhxlz1e"
+  },
+  {
+   "doc": "故事書任務攻略1~6本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
+   "book": "",
+   "quest": "16 姐姐的生日派對1",
+   "place": "",
+   "before": "烏利卡右邊黃色傳點到左邊樓梯找吉可穆德",
+   "text": "需要什幫忙？如果需要醫生的話，就請進入旁的醫院\n可完成的任務\n姐姐的生且派對2（可完成）\n進行中的任務\n吉可穆德\n尋找氧氣機（進行中）",
+   "image": "img/ocr/9454ac6efaabf3b4654ac33c670f2fe6.webp",
+   "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.7k3bjyhxlz1e"
+  },
+  {
+   "doc": "故事書任務攻略1~6本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
+   "book": "",
+   "quest": "16 姐姐的生日派對1",
+   "place": "",
+   "before": "水泥路 街燈路上方進入隱藏圖",
+   "text": "導找離家出走的少女\n等級31以上\n吉可穆德的妹妹鳥利卡離家出走了。豹好一定回家的\n生日那天，因吉可穆德太忙一時忘記可能就是原因。\n應該沒有離開村子太遠就在村莊附近尋找鳥利卡帶她\n回家吧。",
+   "image": "img/ocr/acf9cf6b7726638c248701e593e89c32.webp",
+   "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.7k3bjyhxlz1e"
+  },
+  {
+   "doc": "故事書任務攻略1~6本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
+   "book": "",
+   "quest": "16 姐姐的生日派對1",
+   "place": "",
+   "before": "水泥路 街燈路上方進入隱藏圖",
+   "text": "WORLD\n水泥路\n街燈路\n過停送點",
+   "image": "img/ocr/a93ef25c72180b6353783854fbbe4eb7.webp",
+   "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.7k3bjyhxlz1e"
+  },
+  {
+   "doc": "故事書任務攻略1~6本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
+   "book": "",
+   "quest": "16 姐姐的生日派對1",
+   "place": "",
+   "before": "裴爾警官右邊黃色傳點進入秘密廣場接任務，信給烏利卡",
+   "text": "她太忙的原因\n等級31以上\n吉可穆德沒有遵守和烏利卡的豹定，是因為末日反抗\n軍的活動太忙。然想她明但是因為要持守秘密\n所以也不能明。但是她還是想道款，所以吉可穆\n德就寫了一封信。如果把它交給她烏利卡應該也消消\n氣了吧？",
+   "image": "img/ocr/60aafe2805dd22693879ed8e10a09a70.webp",
+   "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.7k3bjyhxlz1e"
+  },
+  {
+   "doc": "故事書任務攻略1~6本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
+   "book": "",
+   "quest": "16 姐姐的生日派對1",
+   "place": "",
+   "before": "打安全第一 烏利卡的照片 給 吉可穆德",
    "text": "給姐姐的禮物\n等級32以上\n烏利卡現在知道姊姊為什忙，不會再為姐姐生氣\n了。然後她想把照片交給姐姐，姐姐在忙碌中記得\n她把之前被安全第一走的烏利卡的照片找回交給\n吉可穆德吧。\n扁利卡的照片0/1\n放集",
    "image": "img/ocr/e154fbd649d4dbbde2ed874f05a07ea6.webp",
+   "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.7k3bjyhxlz1e"
+  },
+  {
+   "doc": "故事書任務攻略1~6本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
+   "book": "",
+   "quest": "16 姐姐的生日派對1",
+   "place": "",
+   "before": "打安全第一 烏利卡的照片 給 吉可穆德",
+   "text": "出沒地區\n點撃後在世界地圓上題示\n乾枯的路去碾山的路2\n掉落道具\n20種\n安全第一（Lv.31）\n等級\n31\n經驗值\n拍有\n64",
+   "image": "img/ocr/348d7c412e637b8af77491b768be16ce.webp",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.7k3bjyhxlz1e"
   },
   {
@@ -15288,6 +15822,39 @@
    "before": "17 需要新鮮空氣｜埃德爾斯坦",
    "text": "1\n需要新鮮的空氣\n導找氧氣機\n問題是在別的地方",
    "image": "img/ocr/f029f0827f3452e5adab27064bd7e142.webp",
+   "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.auk14pbb2m66"
+  },
+  {
+   "doc": "故事書任務攻略1~6本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
+   "book": "",
+   "quest": "17 需要新鮮空氣",
+   "place": "",
+   "before": "左邊樓梯找吉可穆德",
+   "text": "需要新鮮的空氣\n等級30以上\n奇因為又熱無法呼吸所以很痛苦的樣子。如果太案\n就把娃娃服裝脫掉不就好了？但是奇這不是衣\n服，是他的一部分。這樣只好幫奇能找到氧氣呼吸\n器了。如果是醫師吉可穆德應該會有氧氣呼吸器吧？\n去找吉可穆德看看吧",
+   "image": "img/ocr/63cfd4e05a9313cae23f7739e99a5fbd.webp",
+   "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.auk14pbb2m66"
+  },
+  {
+   "doc": "故事書任務攻略1~6本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
+   "book": "",
+   "quest": "17 需要新鮮空氣",
+   "place": "",
+   "before": "黑色塑膠袋 x40",
+   "text": "尋找氧氣機\n等級30以上\n吉可穆德以其可的表情，只要向垃圾桶拿到黑\n色塑膠袋就會交出氧氣呼吸器。\n黑色塑膠袋0/40",
+   "image": "img/ocr/69734daa8188496fd1601caf6f6167f7.webp",
+   "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.auk14pbb2m66"
+  },
+  {
+   "doc": "故事書任務攻略1~6本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
+   "book": "",
+   "quest": "17 需要新鮮空氣",
+   "place": "",
+   "before": "氧氣機拿給傑奇",
+   "text": "問題是在別的地方\n等級30以上\n吉可穆德把看起來是用過丟的氧氣機給我。對奇\n來這個就足瞭然奇不該做傻事，但是身\n為醫生的這樣做也太不衡生了吧？嗯嗯總之先去找\n奇吧。",
+   "image": "img/ocr/7064ceb6ffb2b9da18f091ded76e7efc.webp",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.auk14pbb2m66"
   },
   {
@@ -15340,7 +15907,7 @@
    "book": "",
    "quest": "19 這只是任務而已",
    "place": "",
-   "before": "（限定職業）",
+   "before": "19 這只是任務而已｜埃德爾斯坦",
    "text": "1\n這只是任務而已\n真心在哪裡\n回收利用是很重要的事",
    "image": "img/ocr/8d7054fdc0d9da154819fbd6d4410a5b.webp",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.sm69hpflo318"
@@ -15351,9 +15918,20 @@
    "book": "",
    "quest": "19 這只是任務而已",
    "place": "",
-   "before": "1這只是任務而已 巡邏機器人S x120隻",
+   "before": "(3-20-4 巡邏機器人S的記憶晶片 x60備用)",
    "text": "+1\n這只是任務而已\n等級33以上\n瓦尼城鎮外的巡避機器人S不斷挑起事端，希望可\n以替代成新的巡機器人，所以請求消減掉巡機器\n人。這樣的時候瓦尼的色似乎非常的痛苦\n巡機器人S54/120\n任榜提配\n放集",
    "image": "img/ocr/e92ce34be3e1d6818d7091faffd17794.webp",
+   "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.sm69hpflo318"
+  },
+  {
+   "doc": "故事書任務攻略1~6本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
+   "book": "",
+   "quest": "19 這只是任務而已",
+   "place": "",
+   "before": "(3-20-4 巡邏機器人S的記憶晶片 x60備用)",
+   "text": "我是長\n巡避機器人S的記憶品片10/60\n適只是任務而已\n通機器人S24/120",
+   "image": "img/ocr/d18b8fa54771748b2ef070362091c17b.webp",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.sm69hpflo318"
   },
   {
@@ -15374,8 +15952,30 @@
    "quest": "19 這只是任務而已",
    "place": "",
    "before": "他不會顯示書本，請直接點瓦尼",
-   "text": "瓦尼\n阿貝勒特\n波斯貓\n波斯貓\n前會長\n者",
-   "image": "img/ocr/85c446445af3b7b36067cd888a9102ff.webp",
+   "text": "任務提醒（0/\n故事狂熟者\n瓦尼",
+   "image": "img/ocr/4e9d6e19991d6f4038d7130dfcc9dfb2.webp",
+   "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.sm69hpflo318"
+  },
+  {
+   "doc": "故事書任務攻略1~6本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
+   "book": "",
+   "quest": "19 這只是任務而已",
+   "place": "",
+   "before": "軟木塞 x1 跟小孩換 資源回收乾電池 x1",
+   "text": "回收利用是很重要的事\n等級18以上\n赫力泰現在埃德爾斯坦的電力非常的不足，每樣東\n西都需要回收利用，去奇調的小孩那裡收集可回\n收利用的乾電池。\n資源回收乾電池0/1",
+   "image": "img/ocr/b177bc2e4186798e88d660b901701bad.webp",
+   "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.sm69hpflo318"
+  },
+  {
+   "doc": "故事書任務攻略1~6本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
+   "book": "",
+   "quest": "19 這只是任務而已",
+   "place": "",
+   "before": "軟木塞 x1 跟小孩換 資源回收乾電池 x1",
+   "text": "需要回收電池？沒錯。我也只有一個。如果要的話是可以給你。當然需\n要代價。代價是..嗯..嗯...啊，對了！如果你給我一個木塞，我就給你\n電池。\n神秘",
+   "image": "img/ocr/7910201ac72182d5948a4ee4d17ffbe3.webp",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.sm69hpflo318"
   },
   {
@@ -15395,7 +15995,7 @@
    "book": "",
    "quest": "20 議長的命令1",
    "place": "",
-   "before": "1 議長的命令1 紫水晶母礦 x10",
+   "before": "紫水晶母礦 x10",
    "text": "長的命令1\n等級35以上\n安索尼為了埃德爾斯坦的發展需要更多的資源，\n拜我去找10個紫水晶母。如果有探技術，會更\n容易獲取紫水晶母鹼呢\n紫水晶母0/10\n任榜提醒\n放集",
    "image": "img/ocr/1f2f566ac89fd8697a2cd7053cb5d879.webp",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.exb41lvckx4m"
@@ -15406,7 +16006,7 @@
    "book": "",
    "quest": "20 議長的命令1",
    "place": "",
-   "before": "2 議長的命令2 青銅 x2",
+   "before": "青銅 x2",
    "text": "曦長的命令2\n等級45以上\n安索尼埃德爾斯坦依然缺乏資源，拜我再去找更\n多的資源。這次需要獲取的是2個提煩的青。到底\n是怎列預算的呀，總資源缺乏··\n青銅0/2\n任榜提醒\n放廉",
    "image": "img/ocr/74148e77692d3721d1f79a5be2b1bc85.webp",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.exb41lvckx4m"
@@ -15417,7 +16017,7 @@
    "book": "",
    "quest": "20 議長的命令1",
    "place": "",
-   "before": "3 議長的命令3 敏捷水晶 x1",
+   "before": "敏捷水晶 x1",
    "text": "+1\n長的命令3\n等級55以上\n安索尼埃德爾斯坦的預算還是不足，這次要我他\n找敏捷水晶。這個到底要用在什磨地方呀\n敏捷水晶0/1\n莊榜提能\n放萊",
    "image": "img/ocr/f70f7d256609a087bb427d6172b4858f.webp",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.exb41lvckx4m"
@@ -15428,7 +16028,7 @@
    "book": "",
    "quest": "20 議長的命令1",
    "place": "",
-   "before": "4 我是議長 巡邏機器人S的記憶晶片 x60",
+   "before": "安索尼接任務，打 巡邏機器人S的記憶晶片 x60",
    "text": "我是長\n等級32以上\n安索尼自自己突然當上長之後，人們都對他疏\n遠，不知何時會在背後黑他所以需要視。然後\n巡邂機器人S那裡把巡機器人S的記憶晶片拿給他·\n巡邂機器人S的記憶晶片26/60\n主撈提配\n放集",
    "image": "img/ocr/25f86c9ff723d94320268cf8654dd665.webp",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.exb41lvckx4m"
@@ -15442,6 +16042,39 @@
    "before": "21 隱密的提議｜埃德爾斯坦",
    "text": "1\n密的提\n2\n購買黑色翅膀偽裝服\n3\n重要的是金\n4\n黑色翅膀的秘密傳點",
    "image": "img/ocr/259d05677b5c9af1f86470a102f0e563.webp",
+   "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.n53x3dqh0am"
+  },
+  {
+   "doc": "故事書任務攻略1~6本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
+   "book": "",
+   "quest": "21 隱密的提議",
+   "place": "",
+   "before": "燈泡接取or去礦山的路1接取",
+   "text": "概之谷世界的某個人好像有話想對你。\n可進行的任務\n太常的委\n萌默與萌默的初次相遇\n你才是演藝人員\n危機的菇菇王國\n楓之谷郵箱\n青龍完全攻略1\n密的提\n大海的亡命之徒\n哭泣的王妃",
+   "image": "img/ocr/81be4497799157438a7d95ca5f324e1c.webp",
+   "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.n53x3dqh0am"
+  },
+  {
+   "doc": "故事書任務攻略1~6本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
+   "book": "",
+   "quest": "21 隱密的提議",
+   "place": "",
+   "before": "付10萬楓幣獲得黑色的帽子，進去礦山要戴別丟",
+   "text": "滿買黑色翅膀偽裝服\n等級60以上\n史泰潘他意出賣自己有的黑色翅膀的帽子。既\n然是黑色翅膀的成員，只要是有進入山權限的韓部\n衣服，那度守衡一定會允許予通過·可是衣服要1000\n00。",
+   "image": "img/ocr/3da0df25974c8fbd1e01303c9e4c1f61.webp",
+   "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.n53x3dqh0am"
+  },
+  {
+   "doc": "故事書任務攻略1~6本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
+   "book": "",
+   "quest": "21 隱密的提議",
+   "place": "",
+   "before": "打安全第一，魯乾電池 x40(任務道具)",
+   "text": "重要的是金\n等級31以上\n查明後發現史泰潘原來是埃德爾斯坦的市民。但是好\n像是為了變成了黑色翅膀的監視者。這樣還不史\n泰潘甚至做出把安全第一的乾電池拿去變賣的勾當\n照史泰潘所説，去找乾電池吧。\n魯乾電池0/40",
+   "image": "img/ocr/89a3eb097c75fa683d207e64a6196207.webp",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.n53x3dqh0am"
   },
   {
@@ -15516,7 +16149,7 @@
    "book": "",
    "quest": "23 我是沒有感情的玩偶",
    "place": "",
-   "before": "1 我是沒有感情的玩偶",
+   "before": "(請直接去打高等怪，一下就集滿，在礦山打要打很久很久)",
    "text": "我是沒有感情的玩偶\n等級73以上\n沒有感情的機器玩偶特是由身體能源動。也就是\n吸取他人的能源填滿能源匣之後，使心藏跳動。然\n後特拿出自己的能源匣，請忙把它填滿只要\n狩就可以自然的填滿能源匣。\n能量卡\n任榜提配\n放集",
    "image": "img/ocr/0c1ea522c5614dd0d689143ef7e9529b.webp",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.slp2iy4mshsr"
@@ -15530,6 +16163,17 @@
    "before": "2 看姐姐是否安好",
    "text": "看看姐姐是否安好\n等級75以上\n特有點心深沉洞窟內姐姐的能源匣是否安全\n因此委把能源匣交給姐姐。去找位於第2場對面\n的特的姐姐吧",
    "image": "img/ocr/7b8859da3ba8f2aa307c9646dca0dba0.webp",
+   "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.slp2iy4mshsr"
+  },
+  {
+   "doc": "故事書任務攻略1~6本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
+   "book": "",
+   "quest": "23 我是沒有感情的玩偶",
+   "place": "",
+   "before": "大蜘蛛的觸角 x80",
+   "text": "討的機器玩偶\n等級72以上\n監視者誇恩自己原來也是在第1場裡面，但是不\n喜款和機器人在一起，所以就出來了。自己討\n沒有感情的機器玩偶的誇恩。\n他不知道機器人會不會害怕心的東西，就去捕\n獲大蜘蛛之後，把它的觸角拿去給機器人特看看。\n大蜘蛛的角0/80",
+   "image": "img/ocr/14cf21400e5ce10dc8c8da6ccfd52306.webp",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.slp2iy4mshsr"
   },
   {
@@ -15593,9 +16237,31 @@
    "book": "",
    "quest": "24 實驗需要的物品1",
    "place": "",
-   "before": "4 莫斯卡丹的心意 (請直接去打高等怪，一下就集滿)",
+   "before": "(請直接去打高等怪，一下就集滿，在礦山打要打很久很久)",
    "text": "莫斯卡丹的善意\n等級88以上\n莫斯卡丹交出了親手做的心藏。因為不是利勒製\n作的，所以能源效率較低可能能源不足，先把能源填\n滿後，再交給特吧·這和能源匣一樣只要狩怪物\n就會填滿能源。\n機械心的一部分\n放集",
    "image": "img/ocr/a8148ed44e7b084338232aee207f8679.webp",
+   "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.spnjtdzi1s0b"
+  },
+  {
+   "doc": "故事書任務攻略1~6本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
+   "book": "",
+   "quest": "24 實驗需要的物品1",
+   "place": "",
+   "before": "緊急用警衛機器人L x300隻",
+   "text": "檢查防盜裝置\n等級64以上\n莫斯卡丹委檢查旁的防盜裝置是否可以正常運作\n檢查的方法很簡單，只要用普通攻撃打撃防盜裝置\n檢查防盜裝置是否動就可以了。前往入侵者搜索\n除吧。\n聚急用警衡機器人L0/300",
+   "image": "img/ocr/f20f61c67ef62ca7ce0bca4010a0f413.webp",
+   "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.spnjtdzi1s0b"
+  },
+  {
+   "doc": "故事書任務攻略1~6本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
+   "book": "",
+   "quest": "24 實驗需要的物品1",
+   "place": "",
+   "before": "警衛機器人用鎮壓棍 x50",
+   "text": "一切都是為了任務\n等級67以上\n莫斯卡丹為了任務想要提升自己的性能，因此要幫\n忙收集性能提升的零件。霧件只要擎退警衛機器\n人就可以獲得\n警衛機器人用鎮墅棍0/50",
+   "image": "img/ocr/6447103bff01cfb93b6440227183f375.webp",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.spnjtdzi1s0b"
   },
   {
@@ -15615,7 +16281,7 @@
    "book": "",
    "quest": "25 這樣也無所謂嗎？",
    "place": "",
-   "before": "1 這樣也無所謂嗎？",
+   "before": "1 這樣也無所謂嗎？🗺️第2礦場",
    "text": "這樣也無所？\n等級87以上\n阿雷恩不是大多數狸，利勒的實驗逐使\n更多的生物陷入危中，所以非常的心。希望可以\n他查看新實室內被利勒監禁的生物有哪些\n現在就去狸貓所在的坑道頭去看看吧。",
    "image": "img/ocr/ad85a06e095b7ed8894f7ca6a3fdee3d.webp",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.853gp2d6afb5"
@@ -15637,7 +16303,7 @@
    "book": "",
    "quest": "25 這樣也無所謂嗎？",
    "place": "",
-   "before": "3 湮滅證據",
+   "before": "防禦系統 x300隻",
    "text": "湮減證據\n阿雷恩這段時間阿雷恩和我所做的事都記錄在防\n系統上，必除掉防票系統消除記錄·至少要撃退30\n0才可能除掉有記錄的防票系統·\n防系統0/300",
    "image": "img/ocr/2322a34b3f02ee51136fb0aeb6899fb6.webp",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.853gp2d6afb5"
@@ -15659,7 +16325,7 @@
    "book": "",
    "quest": "26 消滅失敗的作品1",
    "place": "",
-   "before": "1 消滅失敗的作品1",
+   "before": "🗺️第2礦場 接 >🗺️機器人研究所1(左上光點) 找拓杰托",
    "text": "消減失的作品1\n等級94以上\n利勒因為失敗的機器人太多，以致無法專心實\n，下令請拓傑託除掉故障的DF型機器人",
    "image": "img/ocr/4ed365c44cb30f3fa0908e6ee912722d.webp",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.gkf70c358p3y"
@@ -15670,7 +16336,7 @@
    "book": "",
    "quest": "26 消滅失敗的作品1",
    "place": "",
-   "before": "2 消滅失敗的作品2 故障的DF機器人 x500隻",
+   "before": "故障的DF機器人 x500隻",
    "text": "消減失的作品2\n拓傑託因為太傷心，甚至無法清除掉失敗的作品\n原來冷血的拓傑託似乎也無法消減掉有如親兄弟的故\n障的DF型機器人。就幫拓傑託解決這件事吧。\n故障的DF型機器人0/500",
    "image": "img/ocr/f1f3e4352e58967e40173ca094542100.webp",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.gkf70c358p3y"
@@ -15681,7 +16347,7 @@
    "book": "",
    "quest": "26 消滅失敗的作品1",
    "place": "",
-   "before": "3 擊退故障的防禦系統 強化的防禦系統 x170隻",
+   "before": "強化的防禦系統 x170隻",
    "text": "穆退故障的防票系統\n等級90以上\n拓傑託要把破損不堪使用的防系統清除掉。幫助\n拓傑託一起消減強化的防系統吧。\n強化的防系統0/170",
    "image": "img/ocr/f9371e6a6bbc83966118b31126931377.webp",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.gkf70c358p3y"
@@ -24732,6 +25398,182 @@
    "doc": "故事書任務攻略7~10本 by __zann.s",
    "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
    "book": "",
+   "quest": "番外-埃德爾斯坦19-24",
+   "place": "",
+   "before": "",
+   "text": "電品\n番外\n19\n20\n21\n22\n23\n24\n黑色翅膀的行\n夜晚的村莊巡\n可疑的村莊\n不尋常的行動\n終止特別授課\n武士也會肚子\n0/1\n0/11\n1/6\n1/2\n0/1\n3/3\n序言\n目前套用中的故事書效果\n收錄了本篇中未能收錄的之谷世界各地的小故\n番外篇沒有勵，也不計入開請樊勵的達成條\n事。\n件。\n4/12",
+   "image": "img/ocr/3ad064f99bdce469fc3023aeeabc5f14.webp",
+   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.hcywy3teo54i"
+  },
+  {
+   "doc": "故事書任務攻略7~10本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
+   "book": "",
+   "quest": "番外-埃德爾斯坦19-24",
+   "place": "",
+   "before": "(限定職業 市民，惡魔殺手，末日反抗軍)",
+   "text": "黑色翅膀的行為\n盜賊團掉落的物品當中，有一個奇怪的東西。黑色翅\n膀動章·好像意味深長？要是修亞勒的話，會不會知\n道盜賊團為什度會帶著這種東西呢？\n任務條件\n職業\n市民·惡魔殺手·末日反抗軍\n所需道具\n黑色翅膀動章0/1",
+   "image": "img/ocr/daf4f88c1c84dd24a8b2278bd11d5d39.webp",
+   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.hcywy3teo54i"
+  },
+  {
+   "doc": "故事書任務攻略7~10本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
+   "book": "",
+   "quest": "番外-埃德爾斯坦19-24",
+   "place": "",
+   "before": "(限定職業煉獄巫師，狂暴獵人，機甲戰神)",
+   "text": "應對黑色之翼\n等級20以上\n夜晚的村莊巡\n裴爾拜你巡避村莊。\n任務條件\n職業\n煉巫師·狂豹人·機甲神\n前置任務\n保護修亞勒",
+   "image": "img/ocr/a1391d18079b41a02a2cf1f8304bd552.webp",
+   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.hcywy3teo54i"
+  },
+  {
+   "doc": "故事書任務攻略7~10本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
+   "book": "",
+   "quest": "番外-埃德爾斯坦19-24",
+   "place": "",
+   "before": "·狂狼勇士·幻影俠盜·夜光)",
+   "text": "可疑的村莊\n2026年12月1日2時完成\n埃德爾斯坦有人們不喜歌的控制者存在。黑色翅膀\n！埃德爾斯坦的人都很惡他們，因此村子的氣氛非\n常的。現在和村民的會已經解除，應該可以和\n人們話了。\n任務條件\n職業初心者·傳説·龍魔導士·劍士·法師·弓\n箭手·盜賊·海盜·打手·格門家·拳霸·\n榆手·神簷手·榆神·狂狼勇士·幻影俠盜\n·夜光",
+   "image": "img/ocr/140c789966f6c77db9d64cf3c75c0ce9.webp",
+   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.hcywy3teo54i"
+  },
+  {
+   "doc": "故事書任務攻略7~10本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
+   "book": "",
+   "quest": "番外-埃德爾斯坦19-24",
+   "place": "",
+   "before": "裴爾接，奇怪的里程碑 x50隻",
+   "text": "撃退奇怪的里程碑\n等級17以上\n裴爾最近里程碑掉之後，客經常迷路，所以請\n幫忙消減奇怪的里程碑。往村莊右方的埃德爾斯坦散\n步路道2去就可以看到他們。\n奇怪的里程碑0/50",
+   "image": "img/ocr/e7e314d640c542e1d8338048debf17e5.webp",
+   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.hcywy3teo54i"
+  },
+  {
+   "doc": "故事書任務攻略7~10本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
+   "book": "",
+   "quest": "番外-埃德爾斯坦19-24",
+   "place": "",
+   "before": "竊水賊 x70隻",
+   "text": "該離開？\n等級21以上\n艾蜜莉然很愛這個村子，但是不知道能不能續\n住在被黑色翅膀控制的這裡。因為昨晚水賊還把水\n偷走了。總之先撃退水賊艾蜜莉安心吧。\n水賊0/70",
+   "image": "img/ocr/10df7188f62951f98f492466ea5380e5.webp",
+   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.hcywy3teo54i"
+  },
+  {
+   "doc": "故事書任務攻略7~10本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
+   "book": "",
+   "quest": "番外-埃德爾斯坦19-24",
+   "place": "",
+   "before": "黑色塑膠袋 x20",
+   "text": "紅毒的失誤\n等級22以上\n阿勒斯委的閃閃發光的石可能因雷德拓的失被\n放了。去狩垃圾桶找回黑色塑膠袋吧。\n黑色塑膠袋3/20",
+   "image": "img/ocr/e10c311b933801b3f3aa7293ec5a0981.webp",
+   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.hcywy3teo54i"
+  },
+  {
+   "doc": "故事書任務攻略7~10本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
+   "book": "",
+   "quest": "番外-埃德爾斯坦19-24",
+   "place": "",
+   "before": "打路燈，緊急治療組合(任務道具)",
+   "text": "精量忙找遺失的物品\n等級25以上\n威德琳不久前急忙在村莊外路燈下面遺失了重要的物\n品，請忙尋找他遺失的聚急治組合。去街燈路撃\n退路燈找回聚急治療組合吧。\n緊急治療組合0/1",
+   "image": "img/ocr/c7736f0f8104b49558cda2460a2904bc.webp",
+   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.hcywy3teo54i"
+  },
+  {
+   "doc": "故事書任務攻略7~10本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
+   "book": "",
+   "quest": "番外-埃德爾斯坦19-24",
+   "place": "",
+   "before": "21-6 請幫我找弟弟",
+   "text": "請量我找弟弟\n等級35以上\n約翰的弟弟潘村莊消失了。他要出去救卡普利爾\n姐姐可是他好像是往大人不行去的鹼山方向去了\n因此約翰非常心。約翰去找潘看看吧。",
+   "image": "img/ocr/34fe7aaeb5217e9d4ba3dd1254670256.webp",
+   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.hcywy3teo54i"
+  },
+  {
+   "doc": "故事書任務攻略7~10本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
+   "book": "",
+   "quest": "番外-埃德爾斯坦19-24",
+   "place": "",
+   "before": "拉奇200隻",
+   "text": "低的傢伙\n等級70以上\n修亞勒想起了前他在山工作時的噩蘿，所以請\n求消減掉拉奇\n拉奇0/200",
+   "image": "img/ocr/6aae8b30eefdb66ec237931be9b1379d.webp",
+   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.hcywy3teo54i"
+  },
+  {
+   "doc": "故事書任務攻略7~10本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
+   "book": "",
+   "quest": "番外-埃德爾斯坦19-24",
+   "place": "",
+   "before": "帕潘接任務，去右下角美髮店內找帕必歐，選項1，2",
+   "text": "不尋常的行動\n等級33以上\n根據帕潘所，最近村民中有個人想要對抗黑色翅\n膀有些不尋常的行動。其核心人物就是埃德爾斯坦美\n髪店的帕必歐！帕潘委忙睿問帕必歐。",
+   "image": "img/ocr/2320fe44f7cbc6cfc71446830a14cc39.webp",
+   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.hcywy3teo54i"
+  },
+  {
+   "doc": "故事書任務攻略7~10本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
+   "book": "",
+   "quest": "番外-埃德爾斯坦19-24",
+   "place": "",
+   "before": "帕潘接任務，選項3，晚上6點到美髮店",
+   "text": "擎退不尋常分子\n等級33以上\n帕潘不尋常的分子帕必歐為彈恐怖行動正在製作\n危的炸彈，所以晚上6點時撃埃德爾斯坦美髪店\n現場確證據之後將帕必歐製作的危物品清除掉。",
+   "image": "img/ocr/95a808f14ecedb58121ee482791afd9b.webp",
+   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.hcywy3teo54i"
+  },
+  {
+   "doc": "故事書任務攻略7~10本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
+   "book": "",
+   "quest": "番外-埃德爾斯坦19-24",
+   "place": "",
+   "before": "(限定職業 市民，煉獄巫師，狂暴獵人，機甲戰神 200等)",
+   "text": "終止特別授課\n等級200以上\n達到等級200了，埃德爾斯坦的校長佩樂迪就跟我\n話。\n任務條件\n職業\n市民·煉巫師·狂豹人·機甲神",
+   "image": "img/ocr/3627a93e44710d00aa70762618e705ce.webp",
+   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.hcywy3teo54i"
+  },
+  {
+   "doc": "故事書任務攻略7~10本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
+   "book": "",
+   "quest": "番外-埃德爾斯坦19-24",
+   "place": "",
+   "before": "熊的肉 x100(貨運熊)",
+   "text": "武士也會肚子餓\n等級74以上\n昌和翅膀應該是雨人一組的幹部。但是他們和其他韓\n部不同的是，因為喜款訓所以不常去出差。訓辣\n後肚子的昌備食物吧。只要是貨運熊的肉應該就\n可以了。\n熊的肉0/100",
+   "image": "img/ocr/44fa5b07227e779f7be2e644a4e1516d.webp",
+   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.hcywy3teo54i"
+  },
+  {
+   "doc": "故事書任務攻略7~10本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
+   "book": "",
+   "quest": "番外-埃德爾斯坦19-24",
+   "place": "",
+   "before": "拉坎 x150隻",
+   "text": "好像有小偷來過\n等級83以上\n史班恩小偷把實驗成果偷走了，需要教訓一下這個\n小偷拉坎。起來好像史班恩不太贊成利勒的實\n驗…\n拉坎0/150",
+   "image": "img/ocr/1d557e1030db842b68418ca0c69216c0.webp",
+   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.hcywy3teo54i"
+  },
+  {
+   "doc": "故事書任務攻略7~10本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
+   "book": "",
+   "quest": "番外-埃德爾斯坦19-24",
+   "place": "",
+   "before": "礦石依多的細胞樣品 x30",
+   "text": "需要細胞樣本\n等級101以上\n利勒對石依多生產的機制非常的好奇，因此\n請忙收集石依多的細胞樣品。之他沉迷在研究\n似乎有點精神巽常。\n鹼石依多的細胞樣品0/30",
+   "image": "img/ocr/dd58ebe78e7748dcbf908fcb1e4ea959.webp",
+   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.hcywy3teo54i"
+  },
+  {
+   "doc": "故事書任務攻略7~10本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
+   "book": "",
    "quest": "豫園 週任務 委託公告欄",
    "place": "",
    "before": "",
@@ -24963,7 +25805,7 @@
    "doc": "故事書任務攻略7~10本 by __zann.s",
    "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
    "book": "",
-   "quest": "古董交易/兌換30天圖騰",
+   "quest": "番外68 古董交易/兌換30天圖騰",
    "place": "",
    "before": "歡迎提供其他圖騰數值圖片",
    "text": "可進行的任務\n[古董交易】珍貴的文物\n許冠\n[古董交易]文物仿製品",
@@ -24974,7 +25816,7 @@
    "doc": "故事書任務攻略7~10本 by __zann.s",
    "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
    "book": "",
-   "quest": "古董交易/兌換30天圖騰",
+   "quest": "番外68 古董交易/兌換30天圖騰",
    "place": "",
    "before": "歡迎提供其他圖騰數值圖片",
    "text": "古董馬俑、古董玉壺、古董青銅香\n只要帶來其中同一種文物5件\n我就你做成跟那件文物同樣造型的圓騰\n許冠\n1之前\n下調",
@@ -24985,7 +25827,7 @@
    "doc": "故事書任務攻略7~10本 by __zann.s",
    "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
    "book": "",
-   "quest": "古董交易/兌換30天圖騰",
+   "quest": "番外68 古董交易/兌換30天圖騰",
    "place": "",
    "before": "歡迎提供其他圖騰數值圖片",
    "text": "古董馬俑仿製品、古董玉壺仿製品、古董青銅香仿製品\n只要帶來\n其中同一種仿製品5件，我就你做成同樣造型的仿裂圖\n許冠\n之前\n下固",
@@ -24996,7 +25838,7 @@
    "doc": "故事書任務攻略7~10本 by __zann.s",
    "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
    "book": "",
-   "quest": "古董交易/兌換30天圖騰",
+   "quest": "番外68 古董交易/兌換30天圖騰",
    "place": "",
    "before": "歡迎提供其他圖騰數值圖片",
    "text": "不過圓騰的力量過了30天就會消失，這筆交易則每隻做一次。要試試看\n？\n許冠",
@@ -25007,7 +25849,7 @@
    "doc": "故事書任務攻略7~10本 by __zann.s",
    "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
    "book": "",
-   "quest": "古董交易/兌換30天圖騰",
+   "quest": "番外68 古董交易/兌換30天圖騰",
    "place": "",
    "before": "歡迎提供其他圖騰數值圖片",
    "text": "失去了道具（古董玉壺仿製品5個）\n獲得了裝備道具（仿製玉壺圖）",
@@ -25018,7 +25860,7 @@
    "doc": "故事書任務攻略7~10本 by __zann.s",
    "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
    "book": "",
-   "quest": "古董交易/兌換30天圖騰",
+   "quest": "番外68 古董交易/兌換30天圖騰",
    "place": "",
    "before": "歡迎提供其他圖騰數值圖片",
    "text": "仿製玉壺圖騰\n無法交易\n固有裝備道具\n可使用至2027年1月17日21點54分\nREQLEV:0\nREQSTR:0\nREQDEX:0\nREQINT:0\nREQLUK:0\nREQPOP\nITEMLEV\nITEMEXP\n初心者\n劍士\n法師\n弓箭手\n盜賊\n海盜\n裝偏分類：圓騰\nMaxHP:+150\nMaxHP:+1%\n用智力換\n物理防力：+70\n魔法防力：+70\n象園的古董商人用古董玉壺仿品做成的圖。力量比\n月真品做成的圖騰弱，含的力量過了30天就會消失，",
