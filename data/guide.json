@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T17:40:13.735Z",
+ "updated": "2026-12-29T22:50:28.990Z",
  "sources": [
   {
    "name": "故事書任務攻略1~6本 by __zann.s",
@@ -17,7 +17,7 @@
    "book": "",
    "quest": "一些須知+第二個文件",
    "place": "",
-   "text": "❤️=已完成\t🤍=待補充\t💛=部分需補充   ‼️=特別注意\n(一個人的力量有限，歡迎大家補充圖片給我🥲)\n7~9本連結\n新東京任務搬家啦 分頁不夠用 只能拆成兩個文件\n故事書小幫手網站連結 https://bobos-storybook.github.io/",
+   "text": "🤍=待補充\t💛=部分需補充   ‼️=特別注意\n(一個人的力量有限，歡迎大家補充圖片給我🥲)\n7~9本連結\n新東京任務搬家啦 分頁不夠用 只能拆成兩個文件\n故事書小幫手網站連結 https://bobos-storybook.github.io/",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.6q7h7gnjw1ed"
   },
   {
@@ -6542,7 +6542,7 @@
    "book": "第 6 本 ｜ 山那邊的村莊",
    "quest": "21 遺失的秘笈｜桃花仙境",
    "place": "",
-   "text": "2 打退貓咪怨靈\n道公要求 喵仙20隻、貓咪的靈魂5",
+   "text": "2 打退貓咪怨靈\n喵仙 x20隻、貓咪的靈魂 x5(任務道具)",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.mtjeyzmp58lm"
   },
   {
@@ -6551,7 +6551,7 @@
    "book": "第 6 本 ｜ 山那邊的村莊",
    "quest": "21 遺失的秘笈｜桃花仙境",
    "place": "",
-   "text": "3 道公的考試\n道公要求 喵仙100隻、書靈100隻  -> 順路蒐集貓咪娃娃100",
+   "text": "3 道公的考試\n喵仙100隻、書靈100隻",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.mtjeyzmp58lm"
   },
   {
@@ -6560,7 +6560,7 @@
    "book": "第 6 本 ｜ 山那邊的村莊",
    "quest": "22 神仙的卷軸1｜桃花仙境",
    "place": "",
-   "text": "1 神仙的卷軸1",
+   "text": "22 神仙的卷軸1｜桃花仙境\n山神在月妙繩子上去的隱藏圖",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.3202lho2tuod"
   },
   {
@@ -6569,7 +6569,7 @@
    "book": "第 6 本 ｜ 山那邊的村莊",
    "quest": "22 神仙的卷軸1｜桃花仙境",
    "place": "",
-   "text": "2 神仙的卷軸2",
+   "text": "1 神仙的卷軸1\n井口>水世界 海豚計程車>靈藥幻境>桃花仙境",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.3202lho2tuod"
   },
   {
@@ -6578,7 +6578,16 @@
    "book": "第 6 本 ｜ 山那邊的村莊",
    "quest": "22 神仙的卷軸1｜桃花仙境",
    "place": "",
-   "text": "3 神仙的卷軸3",
+   "text": "2 神仙的卷軸2\n打書靈獲得神仙卷軸<上級>後找道公\n桃花仙境>靈藥幻境>海豚計程車>尖銳的四角地帶>井口",
+   "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.3202lho2tuod"
+  },
+  {
+   "doc": "故事書任務攻略1~6本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
+   "book": "第 6 本 ｜ 山那邊的村莊",
+   "quest": "22 神仙的卷軸1｜桃花仙境",
+   "place": "",
+   "text": "3 神仙的卷軸3\n回童話村交給山神",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.3202lho2tuod"
   },
   {
@@ -6605,7 +6614,7 @@
    "book": "第 6 本 ｜ 山那邊的村莊",
    "quest": "23 韓泰秀的目擊內容｜桃花仙境",
    "place": "",
-   "text": "3 道公的法術\n道公要求 斷裂的鹿角 x10、破就的紙張 x10、仙桃種子 x50",
+   "text": "3 道公的法術\n斷裂的鹿角 x10、破就的紙張 x10、仙桃種子 x50",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.al5k4wuc4k29"
   },
   {
@@ -6641,7 +6650,7 @@
    "book": "第 6 本 ｜ 山那邊的村莊",
    "quest": "24 削弱喵怪仙人｜桃花仙境",
    "place": "",
-   "text": "1 削弱喵怪仙人\n找道公對話並要求貓咪娃娃 x100",
+   "text": "1 削弱喵怪仙人\n找道公對話並要求貓咪娃娃 x100\n找NPC喵怪仙人對話(隱藏地圖如下圖)",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.57hfhdmqlsc7"
   },
   {
@@ -6650,7 +6659,7 @@
    "book": "第 6 本 ｜ 山那邊的村莊",
    "quest": "24 削弱喵怪仙人｜桃花仙境",
    "place": "",
-   "text": "2 喵怪仙人的呼喚\n找NPC喵怪仙人對話(隱藏地圖如下圖)",
+   "text": "2 喵怪仙人的呼喚",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.57hfhdmqlsc7"
   },
   {
@@ -6668,7 +6677,7 @@
    "book": "第 6 本 ｜ 山那邊的村莊",
    "quest": "24 削弱喵怪仙人｜桃花仙境",
    "place": "",
-   "text": "4 喵怪仙人的問題\n找喵怪仙人，選項2、2、2",
+   "text": "4 喵怪仙人的問題\n找喵怪仙人，選項我回答，2、2、2",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.57hfhdmqlsc7"
   },
   {
@@ -6677,7 +6686,7 @@
    "book": "第 6 本 ｜ 山那邊的村莊",
    "quest": "24 削弱喵怪仙人｜桃花仙境",
    "place": "",
-   "text": "5 擊敗喵怪仙人\n找道公對話並要求妖怪之林的BOSS喵怪仙人",
+   "text": "5 擊敗喵怪仙人\n找道公對話並要求妖怪之林的BOSS喵怪仙人\r(不用再回去隱藏圖了)",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.57hfhdmqlsc7"
   },
   {
@@ -6686,7 +6695,7 @@
    "book": "",
    "quest": "獎勵列表 ❓Q & A",
    "place": "",
-   "text": "❤️=已完成\t🤍=待補充\t💛=部分需補充\n(一個人的力量有限，歡迎大家補充圖片給我🥲)\n1~6本連結\n新東京任務連結9-11\n故事書小幫手網站連結 https://bobos-storybook.github.io/",
+   "text": "🤍=待補充\t💛=部分需補充\n(一個人的力量有限，歡迎大家補充圖片給我🥲)\n1~6本連結\n新東京任務連結9-11\n故事書小幫手網站連結 https://bobos-storybook.github.io/",
    "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.p4uqv9uh6d4g"
   },
   {
@@ -10878,19 +10887,28 @@
    "doc": "故事書任務攻略7~10本 by __zann.s",
    "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
    "book": "",
-   "quest": "1 打倒蟠猴",
+   "quest": "1 打倒蟠猴 2 蒐集仙桃種子",
    "place": "",
-   "text": "1 打倒蟠猴\n蟠猴 x50隻",
+   "text": "1 打倒蟠猴 2 蒐集仙桃種子\n蟠猴 x50隻，仙桃種子 x100",
    "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.sntvunsyal75"
   },
   {
    "doc": "故事書任務攻略7~10本 by __zann.s",
    "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
    "book": "",
-   "quest": "1 打倒蟠猴",
+   "quest": "番外-靈藥幻境42-46",
    "place": "",
-   "text": "2 蒐集仙桃種子",
-   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.sntvunsyal75"
+   "text": "42 大海的亡命之徒\n番外43",
+   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.a7d2mu2ayui5"
+  },
+  {
+   "doc": "故事書任務攻略7~10本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
+   "book": "",
+   "quest": "1 消滅逃脫的罈壺",
+   "place": "",
+   "text": "1 消滅逃脫的罈壺\n罈壺 x400隻",
+   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.a7d2mu2ayui5"
   },
   {
    "doc": "故事書任務攻略7~10本 by __zann.s",
