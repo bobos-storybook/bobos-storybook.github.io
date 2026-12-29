@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T17:34:43.680Z",
+ "updated": "2026-12-29T17:40:13.735Z",
  "sources": [
   {
    "name": "故事書任務攻略1~6本 by __zann.s",
@@ -6488,7 +6488,7 @@
    "book": "第 6 本 ｜ 山那邊的村莊",
    "quest": "19 太常的委託｜桃花仙境",
    "place": "",
-   "text": "1 太常的委託\n桃花仙境 太常>找靈藥幻境最右邊黃船長對話\n2 傷害船長的證據\r黃船長要求 大副凱丁特殊掉落物鉤子手 -> 順路蒐集深山人蔘 x20",
+   "text": "1 太常的委託\n桃花仙境 太常>找靈藥幻境最右邊黃船長對話\n2 傷害船長的證據\r黃船長要求 大副凱丁特殊掉落物鉤子手 -> 順路蒐集深山人蔘 x20\n(材料任務 6-23-6)",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.giwerqufmcwu"
   },
   {
@@ -6515,16 +6515,7 @@
    "book": "第 6 本 ｜ 山那邊的村莊",
    "quest": "20 盧公的教誨1｜桃花仙境",
    "place": "",
-   "text": "2 盧公的教誨2\n訓練用稻草人20隻",
-   "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.7418aoscjtt"
-  },
-  {
-   "doc": "故事書任務攻略1~6本 by __zann.s",
-   "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
-   "book": "第 6 本 ｜ 山那邊的村莊",
-   "quest": "20 盧公的教誨1｜桃花仙境",
-   "place": "",
-   "text": "3 盧公的教誨3\r訓練用稻草人40隻 -> 順路蒐集稻草娃娃20、木頭娃娃20",
+   "text": "2 盧公的教誨2\n訓練用稻草人20隻\n3 盧公的教誨3\r訓練用稻草人40隻 -> 順路蒐集稻草娃娃20、木頭娃娃20\r(材料任務6-23-6 )",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.7418aoscjtt"
   },
   {
