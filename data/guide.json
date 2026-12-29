@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T22:50:28.990Z",
+ "updated": "2026-12-29T23:56:43.227Z",
  "sources": [
   {
    "name": "故事書任務攻略1~6本 by __zann.s",
@@ -12337,6 +12337,17 @@
    "book": "",
    "quest": "09 亥勒夏的疑心病1",
    "place": "",
+   "before": "08 亥勒夏的疑心病1｜魔法森林",
+   "text": "1\n亥勒夏的疑心病1\n亥勒夏的疑心病2\n亥勒夏的疑心病3",
+   "image": "img/ocr/30005235837226ab077ae834942533f6.webp",
+   "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.4hqnuglfdc7t"
+  },
+  {
+   "doc": "故事書任務攻略1~6本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
+   "book": "",
+   "quest": "09 亥勒夏的疑心病1",
+   "place": "",
    "before": "1 亥勒夏的疑心病1 香蕉 x20[猴子]",
    "text": "為什跟我話？難道是黑色翅膀的手下？不要靠近我！走開！\n可進行的任務\n亥勤夏的疑心病1\n亥勒夏",
    "image": "img/ocr/5f1306650f506902645933e902f16ccd.webp",
@@ -19575,9 +19586,9 @@
    "book": "",
    "quest": "19 太常的委託",
    "place": "",
-   "before": "2 傷害船長的證據\r黃船長要求 大副凱丁特殊掉落物鉤子手 -> 順路蒐集深山人蔘 x20",
-   "text": "揚萌紅鼻子海盜團的作戰\n傷害船長的撼\n黃船長引起逅事的人似乎是紅鼻子海盜團的大副凱\n丁。若要忙這事，似乎必須除掉大副凱丁才行除\n掉大副丁，取回他的象微鉤子手吧。\n子手0/20",
-   "image": "img/ocr/e971931a45e189dde632897fc450c253.webp",
+   "before": "(材料任務 6-23-6)",
+   "text": "歸紅鼻子海盜圍的作\n傷害船長的證據\n黃船長引起這事的人似乎是紅鼻子海盜團的大副凱\n丁。若要忙這事，似乎必須除掉大副凱丁才行··除\n掉大副凱丁，取回他的象微子手吧。\n子手0/20",
+   "image": "img/ocr/4a598784e86fe36989ea74d7f30883b0.webp",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.giwerqufmcwu"
   },
   {
@@ -19641,9 +19652,20 @@
    "book": "",
    "quest": "20 盧公的教誨1",
    "place": "",
-   "before": "3 盧公的教誨3\r訓練用稻草人40隻 -> 順路蒐集稻草娃娃20、木頭娃娃20",
+   "before": "3 盧公的教誨3\r訓練用稻草人40隻 -> 順路蒐集稻草娃娃20、木頭娃娃20\r(材料任務6-23-6 )",
    "text": "虛公的教誨\n等級80以上\n虛公的教3\n然請教虛公有關仙人的事情，但他竟然一迷惑的\n，開口要我打倒訓用稻草人40。10.20\n現在還要40？他現在是在訓小狗？然有點生\n氣，但已經到這個段，不可就此放！就按照虛\n公的指示去做好了~\n訓辣用稻草人0/40",
    "image": "img/ocr/5b95156f1f7087a899d01654ed558af6.webp",
+   "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.7418aoscjtt"
+  },
+  {
+   "doc": "故事書任務攻略1~6本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
+   "book": "",
+   "quest": "20 盧公的教誨1",
+   "place": "",
+   "before": "功夫熊100隻、柔道貓熊100隻",
+   "text": "虛公的考試\n等級85以上\n虛公考核的內容是找到功夫熊和柔道熊打倒他\n們。功夫熊和柔道熊然是動物，但是它們也會經\n努力地進行過成仙的修，所以也不是容易對付的\n對手...\n功夫熊0/100\n柔道貓熊0/100",
+   "image": "img/ocr/cc944048d5c992b043b8d2776f3c9358.webp",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.7418aoscjtt"
   },
   {
@@ -19672,11 +19694,44 @@
    "doc": "故事書任務攻略1~6本 by __zann.s",
    "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
    "book": "",
+   "quest": "21 遺失的秘笈",
+   "place": "",
+   "before": "喵仙 x20隻、貓咪的靈魂 x5(任務道具)",
+   "text": "道公的教\n等級92以上\n打退咪怨靈\n道公查看秘笈的害真的結果，發現上面印有咪的\n印，應該是有野看到秘笈的內容偷偷學會了其中的\n道術。道公表示不可坐視不管妖橫行於樹林裡，希\n望可以他打倒喵仙20集咪的靈魂5個\n貓咪的靈魂0/5\n喵仙0/20",
+   "image": "img/ocr/1569be88a6505e0ad65a12d59ad7da18.webp",
+   "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.mtjeyzmp58lm"
+  },
+  {
+   "doc": "故事書任務攻略1~6本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
+   "book": "",
+   "quest": "21 遺失的秘笈",
+   "place": "",
+   "before": "喵仙100隻、書靈100隻",
+   "text": "道公的考試\n等級92以上\n道公要考核這期間的修成果，命令你去打倒書顯\n和喵仙.無是書靈還是喵仙都精通法術，與仙人接近\n的妖怪。都很不好對付.，\n書靈0/100\n喵仙0/100",
+   "image": "img/ocr/87f3f1ff34bcfde56c66483ed84be36e.webp",
+   "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.mtjeyzmp58lm"
+  },
+  {
+   "doc": "故事書任務攻略1~6本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
+   "book": "",
    "quest": "22 神仙的卷軸1",
    "place": "",
    "before": "22 神仙的卷軸1｜桃花仙境",
    "text": "T\n神仙的卷軸1\n2\n神仙的卷軸2\n3\n神仙的卷3",
    "image": "img/ocr/92a765254963aeeda3432d629ab08e76.webp",
+   "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.3202lho2tuod"
+  },
+  {
+   "doc": "故事書任務攻略1~6本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
+   "book": "",
+   "quest": "22 神仙的卷軸1",
+   "place": "",
+   "before": "1 神仙的卷軸1",
+   "text": "神仙的卷軸\n等級82以上\n神仙的卷軸1\n山神表示，要把先前借來看的神仙的卷軸<初級>還\n給位在桃花仙境的精神訓辣教官一道公，他借神\n仙的卷軸<中級>來看。那！這表示山神原來是初級\n神仙？",
+   "image": "img/ocr/dba3e7ffb3457072d21c4b3f60dc589d.webp",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.3202lho2tuod"
   },
   {
@@ -19696,7 +19751,18 @@
    "book": "",
    "quest": "22 神仙的卷軸1",
    "place": "",
-   "before": "2 神仙的卷軸2",
+   "before": "打書靈獲得神仙卷軸<上級>後找道公",
+   "text": "神仙的卷軸\n等級82以上\n神仙的卷軸2\n道公表示意把神仙的卷軸<中級>借給我，但是必須\n先他取回神仙的卷軸<上級>。·神仙的卷執<\n上級>可透過害靈取得\n神仙的卷軸<上級>0/1",
+   "image": "img/ocr/0a4c7defa9cc7c54a14083d66e4bf033.webp",
+   "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.3202lho2tuod"
+  },
+  {
+   "doc": "故事書任務攻略1~6本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
+   "book": "",
+   "quest": "22 神仙的卷軸1",
+   "place": "",
+   "before": "打書靈獲得神仙卷軸<上級>後找道公",
    "text": "[1]神仙的卷\n觸發人物\n聯人物\n送逹物品\n任務\n經值+10,000\n(2倍)+20,000\n任務流程\n山神\n道公\n請玩家把神仙的卷<初級>拿給桃花仙境的道公，再\n把神仙的卷<中級>1個借來。\n[2]神仙的卷-2\n觸發人物\n狩怪物\n集物品\n任務\n任務流程\n經值+21,500\n請玩家找回神仙的卷<上級>\nx1\n(2倍)+43,000\n道公\n書靈\n[3]神仙的卷-3\n觸發人物\n關聯人物\n送逹物品\n任務\n經值+15,000\n(2倍)+30,000\n任務流程\n道公\n山神\n請玩家把神仙的卷<中級>送回給神仙·",
    "image": "img/ocr/1abe349104809a5af7587e8eebc8fee2.webp",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.3202lho2tuod"
@@ -19707,7 +19773,18 @@
    "book": "",
    "quest": "22 神仙的卷軸1",
    "place": "",
-   "before": "3 神仙的卷軸3",
+   "before": "回童話村交給山神",
+   "text": "神仙的卷軸\n等級82以上\n神仙的卷軸3\n道公把神仙的卷軸<中級>借給了我，現在得去把東西\n交給山神",
+   "image": "img/ocr/7d6e56573f1d1801adb693ec70a6a3bb.webp",
+   "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.3202lho2tuod"
+  },
+  {
+   "doc": "故事書任務攻略1~6本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
+   "book": "",
+   "quest": "22 神仙的卷軸1",
+   "place": "",
+   "before": "回童話村交給山神",
    "text": "[1]神仙的卷\n觸發人物\n聯人物\n送逹物品\n任務\n經值+10,000\n(2倍)+20,000\n任務流程\n山神\n道公\n請玩家把神仙的卷<初級>拿給桃花仙境的道公，再\n把神仙的卷<中級>1個借來。\n[2]神仙的卷-2\n觸發人物\n狩怪物\n集物品\n任務\n任務流程\n經值+21,500\n請玩家找回神仙的卷<上級>\nx1\n(2倍)+43,000\n道公\n書靈\n[3]神仙的卷-3\n觸發人物\n關聯人物\n送逹物品\n任務\n經值+15,000\n(2倍)+30,000\n任務流程\n道公\n山神\n請玩家把神仙的卷<中級>送回給神仙·",
    "image": "img/ocr/1abe349104809a5af7587e8eebc8fee2.webp",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.3202lho2tuod"
@@ -19729,9 +19806,64 @@
    "book": "",
    "quest": "23 韓泰秀的目擊內容",
    "place": "",
+   "before": "找盧公對話",
+   "text": "被遺忘的仙人\n等級85以上\n韓泰秀的目撃內容\n正在路過天空森林的韓泰秀，遭到了野生熊的攻撃。\n當時他到動彈不得，多有人幫助能，當時\n他還以為是一個熊救了他。韓泰秀很想知道關於這救\n命恩人的事情，所以請我代為向虛公請教。",
+   "image": "img/ocr/76b6c566d13ecf1301120e29823800b4.webp",
+   "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.al5k4wuc4k29"
+  },
+  {
+   "doc": "故事書任務攻略1~6本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
+   "book": "",
+   "quest": "23 韓泰秀的目擊內容",
+   "place": "",
+   "before": "找道公對話",
+   "text": "被遺忘的仙人\n等極85以上\n虛公的弟子\n虛公起他有位弟子中了妖怪的法術，失去理智而到\n攻撃別人，他的名叫肯德熊。會經是虛公的弟子中\n最有天分的一個，現在只能在村莊外遊藻等待妖法\n弱的那一天..\n公為既然肯德熊助了韓泰秀，束他的妖力應\n該消失了！希望我代為向道公確一下。",
+   "image": "img/ocr/90fc312f4225ef4523114ad99b3350c2.webp",
+   "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.al5k4wuc4k29"
+  },
+  {
+   "doc": "故事書任務攻略1~6本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
+   "book": "",
+   "quest": "23 韓泰秀的目擊內容",
+   "place": "",
+   "before": "斷裂的鹿角 x10、破就的紙張 x10、仙桃種子 x50",
+   "text": "被遺忘的仙人\n等級85以上\n道公的法術\n道公，肯德熊經過長時間的苦修，妖法的力量已經\n慢慢減弱，只要道公稍加施法相助，應該就可以破除\n喵怪仙人的法術！但為了完成道公的術法，需要種\n材料...\n斷裂的鹿角15/10\n破蓄的張18/10\n仙桃種子75/50",
+   "image": "img/ocr/2e676843c9b16ab121b5e13e29af801b.webp",
+   "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.al5k4wuc4k29"
+  },
+  {
+   "doc": "故事書任務攻略1~6本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
+   "book": "",
+   "quest": "23 韓泰秀的目擊內容",
+   "place": "",
+   "before": "找盧公對話並要求流浪熊的領土的BOSS肯德熊",
+   "text": "被遺忘的仙人\n等極85以上\n打敗肯德熊\n道公所施行的法術，因喵怪仙人的破壤而終告失敗！\n公面色沈重，為了肯德熊得到解脫，若碰到葬失\n理智的肯德熊，要我將他打倒！\n肯德熊0/1",
+   "image": "img/ocr/974a6be6c694d58d146b7e174658bf46.webp",
+   "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.al5k4wuc4k29"
+  },
+  {
+   "doc": "故事書任務攻略1~6本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
+   "book": "",
+   "quest": "23 韓泰秀的目擊內容",
+   "place": "",
    "before": "找韓泰秀對話並要求將桃子放至指定位置 (如附圖)",
-   "text": "minImAF\nWORLD\n桃花仙境\n野焦的領土1",
-   "image": "img/ocr/2d37e3fc5c542dd7c104e03d65811d83.webp",
+   "text": "領到的仙桃別丟掉！！！！！\n韓泰秀的仙桃\n韓泰秀得到太常的許可，而仙桃果圍摘\n下的仙桃。熟透滿的仙桃，看起來非常\nminImAF\nWORLD\n甜美可口。\n桃花仙境\n野焦的領土1\n被遺忘的仙人\n等級85以上\n韓泰秀的報恩\n到有關肯德熊的事情後，韓泰秀表示為了報答肯德\n熊的救命之恩，決定把事先彈備好的仙桃送給他。怎\n才能把韓泰秀的仙桃交給肯德熊呢？也許野熊的\n土有適當的地方可以放置這顆仙桃..",
+   "image": "img/ocr/4bbfaa4e2ad1ec309f72cfbad1b3be75.webp",
+   "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.al5k4wuc4k29"
+  },
+  {
+   "doc": "故事書任務攻略1~6本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
+   "book": "",
+   "quest": "23 韓泰秀的目擊內容",
+   "place": "",
+   "before": "找韓泰秀對話並要求將桃子放至指定位置 (如附圖)",
+   "text": "啊..這是？是肯德熊所經之路？哇啊..連感謝的話都不，真是一個好\n人呀。快點勝喵怪仙人法術吧.\n取得\n名駕值\n韓泰秀\n15\n性向\n感性40",
+   "image": "img/ocr/bed56e121ddda55a5f830a09508ae4ad.webp",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.al5k4wuc4k29"
   },
   {
@@ -19741,8 +19873,19 @@
    "quest": "23 韓泰秀的目擊內容",
    "place": "",
    "before": "製作 仙桃樹治療劑: 稻草娃娃 x20、木頭娃娃 x20、深山人蔘 x20",
-   "text": "你想製作仙桃樹治劑？要製作仙桃樹治療劑需要\n稻草娃娃20固\n木頭娃娃20固\n深山人菱20固\n桃醫仙\n真的要試著做做看？",
-   "image": "img/ocr/d24ce4663f97bbce7b4071cc3d9d0c8c.webp",
+   "text": "照顧韓泰秀的仙桃\n等級85以上\n韓泰秀他想找使仙桃樹長得更好的藥.太常然很擅\n於製做這種藥，但不好向身為果圓的主人的他去要\n因此委你去向桃醫仙要仙桃樹治療劑\n仙桃樹治療劑0/1",
+   "image": "img/ocr/ccd99f157d831e8c8b393827090f8b84.webp",
+   "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.al5k4wuc4k29"
+  },
+  {
+   "doc": "故事書任務攻略1~6本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
+   "book": "",
+   "quest": "23 韓泰秀的目擊內容",
+   "place": "",
+   "before": "製作 仙桃樹治療劑: 稻草娃娃 x20、木頭娃娃 x20、深山人蔘 x20",
+   "text": "你想製作仙桃樹治劑？要製作仙桃樹治療劑需要\n稻草娃娃20個\n木頭娃娃20個\n深山人菱20個\n桃醫仙\n真的要試著做做看？",
+   "image": "img/ocr/373927a55b1da49fe48d4649377264a2.webp",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.al5k4wuc4k29"
   },
   {
@@ -19773,6 +19916,17 @@
    "book": "",
    "quest": "24 削弱喵怪仙人",
    "place": "",
+   "before": "找道公對話並要求貓咪娃娃 x100",
+   "text": "擎敗喵怪仙人\n等毅90以上\n削弱喵怪仙人\n消減喵仙回收了咪娃娃。在覆得的咪娃娃上施\n加法後，道公要我拿到妖怪之林，機驗法術是否成\n功。那我這就出發前往妖怪之林吧！",
+   "image": "img/ocr/9e7cf6c247b9a51a8a328ac610a5054a.webp",
+   "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.57hfhdmqlsc7"
+  },
+  {
+   "doc": "故事書任務攻略1~6本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
+   "book": "",
+   "quest": "24 削弱喵怪仙人",
+   "place": "",
    "before": "找NPC喵怪仙人對話(隱藏地圖如下圖)",
    "text": "mInImAF\n口\nWORLD\n桃花仙境\n妖怪之林",
    "image": "img/ocr/907e1cb17cc8495a7a3f969f82822433.webp",
@@ -19785,8 +19939,74 @@
    "quest": "24 削弱喵怪仙人",
    "place": "",
    "before": "找NPC喵怪仙人對話(隱藏地圖如下圖)",
-   "text": "口\n桃花仙境\n妖怪之林2",
-   "image": "img/ocr/42dc6dcd0d3f1cdd53784280507c28ed.webp",
+   "text": "minImAe\n桃花仙境\n妖怪之林2",
+   "image": "img/ocr/4f3ac681915bdfffc9edcbf1c1ab8f1d.webp",
+   "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.57hfhdmqlsc7"
+  },
+  {
+   "doc": "故事書任務攻略1~6本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
+   "book": "",
+   "quest": "24 削弱喵怪仙人",
+   "place": "",
+   "before": "2 喵怪仙人的呼喚",
+   "text": "擎敗喵怪仙人\n等極90以上\n喵怪仙人的呼喚\n在妖怪之林突然傳來了喵怪仙人的聲音！喵怪仙人\n想向我解釋人們長久以來對它的會..這會是真的\n？就依照喵怪仙人所，前往妖怪之林2去群找雕像\n消失的石臺處去看一看吧！",
+   "image": "img/ocr/6c232bdb02a552a564d3fb62d4a192e8.webp",
+   "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.57hfhdmqlsc7"
+  },
+  {
+   "doc": "故事書任務攻略1~6本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
+   "book": "",
+   "quest": "24 削弱喵怪仙人",
+   "place": "",
+   "before": "找道公對話",
+   "text": "撃敗喵怪仙人\n等級90以上\n道公的危機\n喵怪仙人將自已之為喵仙王，自己是一位善良\n的神仙，即使道公如此陷害他，他也不意與之爭門\n意與道公和解。為了表達自已的誠意，他特意\n贈送道公一枚靈藥，就照他所，將紅色珠子拿給道\n公吧！",
+   "image": "img/ocr/a41b3b30fef3fe5f4eb098aa0ba4656e.webp",
+   "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.57hfhdmqlsc7"
+  },
+  {
+   "doc": "故事書任務攻略1~6本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
+   "book": "",
+   "quest": "24 削弱喵怪仙人",
+   "place": "",
+   "before": "找喵怪仙人，選項我回答，2、2、2",
+   "text": "擎敗喵怪仙人\n等級90以上\n喵怪仙人的問題\n都怪我把喵怪仙人所給的紅色珠子拿給了道公，因此\n道公身受中毒！原來這一切都是他的計！再到石臺\n虛找喵怪仙人問個清楚！",
+   "image": "img/ocr/e074b5a08a025389be98fbbc61d369cf.webp",
+   "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.57hfhdmqlsc7"
+  },
+  {
+   "doc": "故事書任務攻略1~6本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
+   "book": "",
+   "quest": "24 削弱喵怪仙人",
+   "place": "",
+   "before": "找喵怪仙人，選項我回答，2、2、2",
+   "text": "擎敗喵怪仙人\n等極90以上\n喵怪仙人的問題\n喵怪仙人要我答對他三個問題會給我解毒珠，但他\n所提出的問題沒有一個有正確的答案。他根本就不\n想給我解藥！這該怎度瓣呢？再去回去道公那裡吧！",
+   "image": "img/ocr/f0f4394ecca80fc39504695ca0477514.webp",
+   "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.57hfhdmqlsc7"
+  },
+  {
+   "doc": "故事書任務攻略1~6本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
+   "book": "",
+   "quest": "24 削弱喵怪仙人",
+   "place": "",
+   "before": "找道公對話並要求妖怪之林的BOSS喵怪仙人\r(不用再回去隱藏圖了)",
+   "text": "撃敗喵怪仙人\n等極90以上\n撃敗喵怪仙人\n向道公講述與喵怪仙人之間的對話了。完所有經過\n後，道公不覺得，看來是無法由和平的手段\n喵怪仙人慮獲得解毒珠了！既然這樣...只好有用武力\n寧得解！打敗喵怪仙人取解毒珠吧！\n喵怪仙人0/1\n解毒珠子0/1",
+   "image": "img/ocr/e12f85fa48a689a06bce162b6086a723.webp",
+   "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.57hfhdmqlsc7"
+  },
+  {
+   "doc": "故事書任務攻略1~6本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
+   "book": "",
+   "quest": "24 削弱喵怪仙人",
+   "place": "",
+   "before": "找道公對話並要求妖怪之林的BOSS喵怪仙人\r(不用再回去隱藏圖了)",
+   "text": "嗯...呵。又！又來了！..解毒珠...能得到？啊...這就..\n取得\n經驗值\n82000+4920（感性追加經值）exp\n道公\n名聲值\n17\n性向\n洞察力45",
+   "image": "img/ocr/61130142821d4ada7b4b0363aa0bb503.webp",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.57hfhdmqlsc7"
   },
   {
@@ -26637,10 +26857,54 @@
    "book": "",
    "quest": "番外-桃花仙境38-41",
    "place": "",
-   "before": "蟠猴 x50隻",
+   "before": "蟠猴 x50隻，仙桃種子 x100",
    "text": "守護仙桃園\n等級92以上\n打倒蟠猴\n太常表示··因不跑來偷吃仙桃的蟠猴而感到頭痛，\n希望可以他打倒蟠猴50\n蟠猴0/50",
    "image": "img/ocr/366471780b429ebefc613702737f81eb.webp",
    "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.sntvunsyal75"
+  },
+  {
+   "doc": "故事書任務攻略7~10本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
+   "book": "",
+   "quest": "番外-桃花仙境38-41",
+   "place": "",
+   "before": "蟠猴 x50隻，仙桃種子 x100",
+   "text": "守證仙桃圓\n等級92以上\n集仙桃種子\n太常表示，然打倒了蟠猴，但已被偷吃的仙桃數\n量過多，以致影警仙桃的收成。他·為了可以種植\n更多仙桃樹，希望他蒐集仙桃種子100個\n仙桃種子75/100",
+   "image": "img/ocr/edf9bd26966ac062dffe6de1296f49f2.webp",
+   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.sntvunsyal75"
+  },
+  {
+   "doc": "故事書任務攻略7~10本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
+   "book": "",
+   "quest": "番外-靈藥幻境42-46",
+   "place": "",
+   "before": "",
+   "text": "42\n43\n44\n45\n46\n大海的亡命之\n消減逃脫的罐\n尋找不的藥\n藥草田的入侵\n藥草田的影者\n0/1\n0/1\n0/1\n0/2\n0/2",
+   "image": "img/ocr/b8b3bf37c9a6a74ba0adde14c9da55c9.webp",
+   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.a7d2mu2ayui5"
+  },
+  {
+   "doc": "故事書任務攻略7~10本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
+   "book": "",
+   "quest": "番外-靈藥幻境42-46",
+   "place": "",
+   "before": "42 大海的亡命之徒",
+   "text": "1\n消減逃脫的壺",
+   "image": "img/ocr/b50aafa255564967f6b16833fa324502.webp",
+   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.a7d2mu2ayui5"
+  },
+  {
+   "doc": "故事書任務攻略7~10本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
+   "book": "",
+   "quest": "番外-靈藥幻境42-46",
+   "place": "",
+   "before": "罈壺 x400隻",
+   "text": "消減逃脫的壺\n等級90以上\n黃船長彈偏用來放藥草的壺跑進了不明物體，製造\n了很大的騷動。因此委消減變成怪物的罐壺400\n壺0/400",
+   "image": "img/ocr/3cd6d3dfb7a7474fec4d3d1005aa9273.webp",
+   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.a7d2mu2ayui5"
   },
   {
    "doc": "故事書任務攻略7~10本 by __zann.s",

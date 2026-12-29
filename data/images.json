@@ -1238,6 +1238,15 @@
 "tab": "t.4hqnuglfdc7t",
 "title": "09 亥勒夏的疑心病1",
 "i": 0,
+"hash": "30005235837226ab077ae834942533f6",
+"before": "08 亥勒夏的疑心病1｜魔法森林"
+},
+{
+"doc": "故事書任務攻略1~6本 by __zann.s",
+"docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
+"tab": "t.4hqnuglfdc7t",
+"title": "09 亥勒夏的疑心病1",
+"i": 1,
 "hash": "5f1306650f506902645933e902f16ccd",
 "before": "1 亥勒夏的疑心病1 香蕉 x20[猴子]"
 },
@@ -1246,7 +1255,7 @@
 "docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
 "tab": "t.4hqnuglfdc7t",
 "title": "09 亥勒夏的疑心病1",
-"i": 1,
+"i": 2,
 "hash": "ac83775388745212de97a558e5aae3db",
 "before": "1 亥勒夏的疑心病1 香蕉 x20[猴子]"
 },
@@ -1255,7 +1264,7 @@
 "docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
 "tab": "t.4hqnuglfdc7t",
 "title": "09 亥勒夏的疑心病1",
-"i": 2,
+"i": 3,
 "hash": "599737b158ccecd636a156aa4f1b1f8f",
 "before": "2 亥勒夏的疑心病2 詛咒娃娃 x20[天使猴]"
 },
@@ -1264,7 +1273,7 @@
 "docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
 "tab": "t.4hqnuglfdc7t",
 "title": "09 亥勒夏的疑心病1",
-"i": 3,
+"i": 4,
 "hash": "d49bd73240c2a1e46101f7743590f6cb",
 "before": "3 亥勒夏的疑心病3 巫婆的青蛙實驗 x20[巫婆]"
 },
@@ -7259,8 +7268,8 @@
 "tab": "t.giwerqufmcwu",
 "title": "19 太常的委託",
 "i": 3,
-"hash": "e971931a45e189dde632897fc450c253",
-"before": "2 傷害船長的證據\r黃船長要求 大副凱丁特殊掉落物鉤子手 -> 順路蒐集深山人蔘 x20"
+"hash": "4a598784e86fe36989ea74d7f30883b0",
+"before": "(材料任務 6-23-6)"
 },
 {
 "doc": "故事書任務攻略1~6本 by __zann.s",
@@ -7314,7 +7323,16 @@
 "title": "20 盧公的教誨1",
 "i": 3,
 "hash": "5b95156f1f7087a899d01654ed558af6",
-"before": "3 盧公的教誨3\r訓練用稻草人40隻 -> 順路蒐集稻草娃娃20、木頭娃娃20"
+"before": "3 盧公的教誨3\r訓練用稻草人40隻 -> 順路蒐集稻草娃娃20、木頭娃娃20\r(材料任務6-23-6 )"
+},
+{
+"doc": "故事書任務攻略1~6本 by __zann.s",
+"docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
+"tab": "t.7418aoscjtt",
+"title": "20 盧公的教誨1",
+"i": 4,
+"hash": "cc944048d5c992b043b8d2776f3c9358",
+"before": "功夫熊100隻、柔道貓熊100隻"
 },
 {
 "doc": "故事書任務攻略1~6本 by __zann.s",
@@ -7337,6 +7355,24 @@
 {
 "doc": "故事書任務攻略1~6本 by __zann.s",
 "docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
+"tab": "t.mtjeyzmp58lm",
+"title": "21 遺失的秘笈",
+"i": 2,
+"hash": "1569be88a6505e0ad65a12d59ad7da18",
+"before": "喵仙 x20隻、貓咪的靈魂 x5(任務道具)"
+},
+{
+"doc": "故事書任務攻略1~6本 by __zann.s",
+"docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
+"tab": "t.mtjeyzmp58lm",
+"title": "21 遺失的秘笈",
+"i": 3,
+"hash": "87f3f1ff34bcfde56c66483ed84be36e",
+"before": "喵仙100隻、書靈100隻"
+},
+{
+"doc": "故事書任務攻略1~6本 by __zann.s",
+"docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
 "tab": "t.3202lho2tuod",
 "title": "22 神仙的卷軸1",
 "i": 0,
@@ -7349,7 +7385,7 @@
 "tab": "t.3202lho2tuod",
 "title": "22 神仙的卷軸1",
 "i": 1,
-"hash": "1abe349104809a5af7587e8eebc8fee2",
+"hash": "dba3e7ffb3457072d21c4b3f60dc589d",
 "before": "1 神仙的卷軸1"
 },
 {
@@ -7359,7 +7395,7 @@
 "title": "22 神仙的卷軸1",
 "i": 2,
 "hash": "1abe349104809a5af7587e8eebc8fee2",
-"before": "2 神仙的卷軸2"
+"before": "1 神仙的卷軸1"
 },
 {
 "doc": "故事書任務攻略1~6本 by __zann.s",
@@ -7367,8 +7403,35 @@
 "tab": "t.3202lho2tuod",
 "title": "22 神仙的卷軸1",
 "i": 3,
+"hash": "0a4c7defa9cc7c54a14083d66e4bf033",
+"before": "打書靈獲得神仙卷軸<上級>後找道公"
+},
+{
+"doc": "故事書任務攻略1~6本 by __zann.s",
+"docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
+"tab": "t.3202lho2tuod",
+"title": "22 神仙的卷軸1",
+"i": 4,
 "hash": "1abe349104809a5af7587e8eebc8fee2",
-"before": "3 神仙的卷軸3"
+"before": "打書靈獲得神仙卷軸<上級>後找道公"
+},
+{
+"doc": "故事書任務攻略1~6本 by __zann.s",
+"docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
+"tab": "t.3202lho2tuod",
+"title": "22 神仙的卷軸1",
+"i": 5,
+"hash": "7d6e56573f1d1801adb693ec70a6a3bb",
+"before": "回童話村交給山神"
+},
+{
+"doc": "故事書任務攻略1~6本 by __zann.s",
+"docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
+"tab": "t.3202lho2tuod",
+"title": "22 神仙的卷軸1",
+"i": 6,
+"hash": "1abe349104809a5af7587e8eebc8fee2",
+"before": "回童話村交給山神"
 },
 {
 "doc": "故事書任務攻略1~6本 by __zann.s",
@@ -7385,8 +7448,8 @@
 "tab": "t.al5k4wuc4k29",
 "title": "23 韓泰秀的目擊內容",
 "i": 1,
-"hash": "2d37e3fc5c542dd7c104e03d65811d83",
-"before": "找韓泰秀對話並要求將桃子放至指定位置 (如附圖)"
+"hash": "76b6c566d13ecf1301120e29823800b4",
+"before": "找盧公對話"
 },
 {
 "doc": "故事書任務攻略1~6本 by __zann.s",
@@ -7394,7 +7457,61 @@
 "tab": "t.al5k4wuc4k29",
 "title": "23 韓泰秀的目擊內容",
 "i": 2,
-"hash": "d24ce4663f97bbce7b4071cc3d9d0c8c",
+"hash": "90fc312f4225ef4523114ad99b3350c2",
+"before": "找道公對話"
+},
+{
+"doc": "故事書任務攻略1~6本 by __zann.s",
+"docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
+"tab": "t.al5k4wuc4k29",
+"title": "23 韓泰秀的目擊內容",
+"i": 3,
+"hash": "2e676843c9b16ab121b5e13e29af801b",
+"before": "斷裂的鹿角 x10、破就的紙張 x10、仙桃種子 x50"
+},
+{
+"doc": "故事書任務攻略1~6本 by __zann.s",
+"docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
+"tab": "t.al5k4wuc4k29",
+"title": "23 韓泰秀的目擊內容",
+"i": 4,
+"hash": "974a6be6c694d58d146b7e174658bf46",
+"before": "找盧公對話並要求流浪熊的領土的BOSS肯德熊"
+},
+{
+"doc": "故事書任務攻略1~6本 by __zann.s",
+"docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
+"tab": "t.al5k4wuc4k29",
+"title": "23 韓泰秀的目擊內容",
+"i": 5,
+"hash": "4bbfaa4e2ad1ec309f72cfbad1b3be75",
+"before": "找韓泰秀對話並要求將桃子放至指定位置 (如附圖)"
+},
+{
+"doc": "故事書任務攻略1~6本 by __zann.s",
+"docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
+"tab": "t.al5k4wuc4k29",
+"title": "23 韓泰秀的目擊內容",
+"i": 6,
+"hash": "bed56e121ddda55a5f830a09508ae4ad",
+"before": "找韓泰秀對話並要求將桃子放至指定位置 (如附圖)"
+},
+{
+"doc": "故事書任務攻略1~6本 by __zann.s",
+"docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
+"tab": "t.al5k4wuc4k29",
+"title": "23 韓泰秀的目擊內容",
+"i": 7,
+"hash": "ccd99f157d831e8c8b393827090f8b84",
+"before": "製作 仙桃樹治療劑: 稻草娃娃 x20、木頭娃娃 x20、深山人蔘 x20"
+},
+{
+"doc": "故事書任務攻略1~6本 by __zann.s",
+"docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
+"tab": "t.al5k4wuc4k29",
+"title": "23 韓泰秀的目擊內容",
+"i": 8,
+"hash": "373927a55b1da49fe48d4649377264a2",
 "before": "製作 仙桃樹治療劑: 稻草娃娃 x20、木頭娃娃 x20、深山人蔘 x20"
 },
 {
@@ -7421,6 +7538,15 @@
 "tab": "t.57hfhdmqlsc7",
 "title": "24 削弱喵怪仙人",
 "i": 2,
+"hash": "9e7cf6c247b9a51a8a328ac610a5054a",
+"before": "找道公對話並要求貓咪娃娃 x100"
+},
+{
+"doc": "故事書任務攻略1~6本 by __zann.s",
+"docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
+"tab": "t.57hfhdmqlsc7",
+"title": "24 削弱喵怪仙人",
+"i": 3,
 "hash": "907e1cb17cc8495a7a3f969f82822433",
 "before": "找NPC喵怪仙人對話(隱藏地圖如下圖)"
 },
@@ -7429,9 +7555,63 @@
 "docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
 "tab": "t.57hfhdmqlsc7",
 "title": "24 削弱喵怪仙人",
-"i": 3,
-"hash": "42dc6dcd0d3f1cdd53784280507c28ed",
+"i": 4,
+"hash": "4f3ac681915bdfffc9edcbf1c1ab8f1d",
 "before": "找NPC喵怪仙人對話(隱藏地圖如下圖)"
+},
+{
+"doc": "故事書任務攻略1~6本 by __zann.s",
+"docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
+"tab": "t.57hfhdmqlsc7",
+"title": "24 削弱喵怪仙人",
+"i": 5,
+"hash": "6c232bdb02a552a564d3fb62d4a192e8",
+"before": "2 喵怪仙人的呼喚"
+},
+{
+"doc": "故事書任務攻略1~6本 by __zann.s",
+"docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
+"tab": "t.57hfhdmqlsc7",
+"title": "24 削弱喵怪仙人",
+"i": 6,
+"hash": "a41b3b30fef3fe5f4eb098aa0ba4656e",
+"before": "找道公對話"
+},
+{
+"doc": "故事書任務攻略1~6本 by __zann.s",
+"docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
+"tab": "t.57hfhdmqlsc7",
+"title": "24 削弱喵怪仙人",
+"i": 7,
+"hash": "e074b5a08a025389be98fbbc61d369cf",
+"before": "找喵怪仙人，選項我回答，2、2、2"
+},
+{
+"doc": "故事書任務攻略1~6本 by __zann.s",
+"docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
+"tab": "t.57hfhdmqlsc7",
+"title": "24 削弱喵怪仙人",
+"i": 8,
+"hash": "f0f4394ecca80fc39504695ca0477514",
+"before": "找喵怪仙人，選項我回答，2、2、2"
+},
+{
+"doc": "故事書任務攻略1~6本 by __zann.s",
+"docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
+"tab": "t.57hfhdmqlsc7",
+"title": "24 削弱喵怪仙人",
+"i": 9,
+"hash": "e12f85fa48a689a06bce162b6086a723",
+"before": "找道公對話並要求妖怪之林的BOSS喵怪仙人\r(不用再回去隱藏圖了)"
+},
+{
+"doc": "故事書任務攻略1~6本 by __zann.s",
+"docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
+"tab": "t.57hfhdmqlsc7",
+"title": "24 削弱喵怪仙人",
+"i": 10,
+"hash": "61130142821d4ada7b4b0363aa0bb503",
+"before": "找道公對話並要求妖怪之林的BOSS喵怪仙人\r(不用再回去隱藏圖了)"
 },
 {
 "doc": "故事書任務攻略7~10本 by __zann.s",
@@ -13065,7 +13245,43 @@
 "title": "番外-桃花仙境38-41",
 "i": 11,
 "hash": "366471780b429ebefc613702737f81eb",
-"before": "蟠猴 x50隻"
+"before": "蟠猴 x50隻，仙桃種子 x100"
+},
+{
+"doc": "故事書任務攻略7~10本 by __zann.s",
+"docId": "1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw",
+"tab": "t.sntvunsyal75",
+"title": "番外-桃花仙境38-41",
+"i": 12,
+"hash": "edf9bd26966ac062dffe6de1296f49f2",
+"before": "蟠猴 x50隻，仙桃種子 x100"
+},
+{
+"doc": "故事書任務攻略7~10本 by __zann.s",
+"docId": "1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw",
+"tab": "t.a7d2mu2ayui5",
+"title": "番外-靈藥幻境42-46",
+"i": 0,
+"hash": "b8b3bf37c9a6a74ba0adde14c9da55c9",
+"before": ""
+},
+{
+"doc": "故事書任務攻略7~10本 by __zann.s",
+"docId": "1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw",
+"tab": "t.a7d2mu2ayui5",
+"title": "番外-靈藥幻境42-46",
+"i": 1,
+"hash": "b50aafa255564967f6b16833fa324502",
+"before": "42 大海的亡命之徒"
+},
+{
+"doc": "故事書任務攻略7~10本 by __zann.s",
+"docId": "1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw",
+"tab": "t.a7d2mu2ayui5",
+"title": "番外-靈藥幻境42-46",
+"i": 2,
+"hash": "3cd6d3dfb7a7474fec4d3d1005aa9273",
+"before": "罈壺 x400隻"
 },
 {
 "doc": "故事書任務攻略7~10本 by __zann.s",
