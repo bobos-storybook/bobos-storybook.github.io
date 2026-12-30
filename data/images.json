@@ -141,7 +141,7 @@
 "title": "04 赫麗娜的料理食譜",
 "i": 1,
 "hash": "2b593e87168c6986ed20398dce14622f",
-"before": "1 赫麗娜的料理食譜(弓箭手培訓中心)給門口卡蜜拉"
+"before": "(弓箭手培訓中心)給門口的卡蜜拉"
 },
 {
 "doc": "故事書任務攻略1~6本 by __zann.s",
@@ -150,7 +150,7 @@
 "title": "04 赫麗娜的料理食譜",
 "i": 2,
 "hash": "32fabe0b45e448b42a09dae3ef5ba094",
-"before": "2 菇菇寶貝果汁的材料 姑姑寶貝傘 x15(多打50個解後面13任務)"
+"before": "菇菇寶貝傘 x15(多打50個解後面13任務)"
 },
 {
 "doc": "故事書任務攻略1~6本 by __zann.s",
@@ -159,7 +159,7 @@
 "title": "04 赫麗娜的料理食譜",
 "i": 3,
 "hash": "30015870d9d917bf79cbb0d3d22f7227",
-"before": "2 菇菇寶貝果汁的材料 姑姑寶貝傘 x15(多打50個解後面13任務)"
+"before": "菇菇寶貝傘 x15(多打50個解後面13任務)"
 },
 {
 "doc": "故事書任務攻略1~6本 by __zann.s",
@@ -168,7 +168,7 @@
 "title": "04 赫麗娜的料理食譜",
 "i": 4,
 "hash": "04cc4843578adce624568b3ee8dc482f",
-"before": "3 明明夫人的沙拉料理食譜 回給明明夫人"
+"before": "給明明夫人"
 },
 {
 "doc": "故事書任務攻略1~6本 by __zann.s",
@@ -177,7 +177,7 @@
 "title": "04 赫麗娜的料理食譜",
 "i": 5,
 "hash": "54ff4bb93962afc0dce0c5260c1df42a",
-"before": "4 綠菇菇 沙拉的料理食譜 給卡蜜拉"
+"before": "給卡蜜拉"
 },
 {
 "doc": "故事書任務攻略1~6本 by __zann.s",
@@ -186,7 +186,7 @@
 "title": "04 赫麗娜的料理食譜",
 "i": 6,
 "hash": "8d79ec21a342eea3050c2ffd3623cf4c",
-"before": "5 沙拉的材料 綠菇菇傘 x10"
+"before": "綠菇菇傘 x10"
 },
 {
 "doc": "故事書任務攻略1~6本 by __zann.s",
@@ -195,7 +195,7 @@
 "title": "04 赫麗娜的料理食譜",
 "i": 7,
 "hash": "bbd824506fe843c00bf7d21e4e9b1cfe",
-"before": "5 沙拉的材料 綠菇菇傘 x10"
+"before": "綠菇菇傘 x10"
 },
 {
 "doc": "故事書任務攻略1~6本 by __zann.s",
@@ -204,7 +204,7 @@
 "title": "04 赫麗娜的料理食譜",
 "i": 8,
 "hash": "10f2ffffcaf41cda52e14167c4bc7728",
-"before": "6 綠菇菇蛋黃色的菇菇傘 綠菇菇的黃彤彤的菇菇傘 x10(任務道具)"
+"before": "綠菇菇的黃彤彤的菇菇傘 x10(任務道具)"
 },
 {
 "doc": "故事書任務攻略1~6本 by __zann.s",
@@ -213,7 +213,7 @@
 "title": "04 赫麗娜的料理食譜",
 "i": 9,
 "hash": "3b50a00062e6834948892c640fd60185",
-"before": "6 綠菇菇蛋黃色的菇菇傘 綠菇菇的黃彤彤的菇菇傘 x10(任務道具)"
+"before": "綠菇菇的黃彤彤的菇菇傘 x10(任務道具)"
 },
 {
 "doc": "故事書任務攻略1~6本 by __zann.s",
@@ -321,7 +321,7 @@
 "title": "05 長老的純情",
 "i": 1,
 "hash": "e9f15c2edba4eb1d86d331d996f73c9d",
-"before": "1 長老的純情 藍菇菇傘 x10[藍菇菇]"
+"before": "藍菇菇傘 x10[藍菇菇]"
 },
 {
 "doc": "故事書任務攻略1~6本 by __zann.s",
@@ -330,7 +330,7 @@
 "title": "05 長老的純情",
 "i": 2,
 "hash": "040d49bd13fa1d7e5838c8941524bd6e",
-"before": "1 長老的純情 藍菇菇傘 x10[藍菇菇]"
+"before": "藍菇菇傘 x10[藍菇菇]"
 },
 {
 "doc": "故事書任務攻略1~6本 by __zann.s",
@@ -339,7 +339,7 @@
 "title": "05 長老的純情",
 "i": 3,
 "hash": "5c4085cd27b7fac36d6999d221c49840",
-"before": "1 長老的純情 藍菇菇傘 x10[藍菇菇]"
+"before": "藍菇菇傘 x10[藍菇菇]"
 },
 {
 "doc": "故事書任務攻略1~6本 by __zann.s",
@@ -348,7 +348,7 @@
 "title": "05 長老的純情",
 "i": 4,
 "hash": "73756c2a12aec9787fbe2f1731470f30",
-"before": "2 書呆子兒子藍菇菇的孢子 x25 (任務道具)[藍菇菇]"
+"before": "藍菇菇的孢子 x25 (任務道具)[藍菇菇]"
 },
 {
 "doc": "故事書任務攻略1~6本 by __zann.s",
@@ -357,7 +357,7 @@
 "title": "05 長老的純情",
 "i": 5,
 "hash": "0f20f68050a94b1e282cb657a554a680",
-"before": "2 書呆子兒子藍菇菇的孢子 x25 (任務道具)[藍菇菇]"
+"before": "藍菇菇的孢子 x25 (任務道具)[藍菇菇]"
 },
 {
 "doc": "故事書任務攻略1~6本 by __zann.s",
@@ -366,7 +366,7 @@
 "title": "05 長老的純情",
 "i": 6,
 "hash": "104761415b9238b07bbed173bef879ed",
-"before": "2 書呆子兒子藍菇菇的孢子 x25 (任務道具)[藍菇菇]"
+"before": "藍菇菇的孢子 x25 (任務道具)[藍菇菇]"
 },
 {
 "doc": "故事書任務攻略1~6本 by __zann.s",
@@ -375,7 +375,7 @@
 "title": "05 長老的純情",
 "i": 7,
 "hash": "eb6c56ffc9893cb151a69442945f53a9",
-"before": "3 離家出走的弟弟 道符 x18[殭屍菇菇]"
+"before": "道符 x18[殭屍菇菇]"
 },
 {
 "doc": "故事書任務攻略1~6本 by __zann.s",
@@ -384,7 +384,7 @@
 "title": "05 長老的純情",
 "i": 8,
 "hash": "fcb0175c5b88435044a1b77580bd65de",
-"before": "3 離家出走的弟弟 道符 x18[殭屍菇菇]"
+"before": "道符 x18[殭屍菇菇]"
 },
 {
 "doc": "故事書任務攻略1~6本 by __zann.s",
@@ -393,7 +393,7 @@
 "title": "05 長老的純情",
 "i": 9,
 "hash": "ee6e95af98ccebc2cca4b9634101beb9",
-"before": "4 阿勒斯的金錶 打蘑菇王 後 傑伊的家前面 郵箱 回任務"
+"before": "打蘑菇王 後 傑伊的家前面 郵箱 回任務"
 },
 {
 "doc": "故事書任務攻略1~6本 by __zann.s",
@@ -429,7 +429,7 @@
 "title": "06 布魯斯博士的研究",
 "i": 3,
 "hash": "b19727544beefabd2147f53028b49e6c",
-"before": "(多打30個，共80個)寺院1"
+"before": "黑石塊 x50(多打30個，共80個)寺院1"
 },
 {
 "doc": "故事書任務攻略1~6本 by __zann.s",
@@ -447,7 +447,7 @@
 "title": "06 布魯斯博士的研究",
 "i": 5,
 "hash": "ae397554850947ac0db9c1289d9bc850",
-"before": "混種石巨人 x60 寺院4"
+"before": "混種石巨人 x60隻 寺院4"
 },
 {
 "doc": "故事書任務攻略1~6本 by __zann.s",
@@ -483,7 +483,7 @@
 "title": "06 布魯斯博士的研究",
 "i": 9,
 "hash": "f49d63f1b739b3f86d5006eb728cc09f",
-"before": "燃燒的石頭 x80，混種火焰石巨人 x200"
+"before": "燃燒的石頭 x80，混種火焰石巨人 x200隻"
 },
 {
 "doc": "故事書任務攻略1~6本 by __zann.s",
@@ -914,6 +914,15 @@
 "tab": "t.rs1jizz1ibju",
 "title": "08 精靈的村莊魔法森林",
 "i": 0,
+"hash": "b27cd85eea1c9b764798c9a9b65dc9ba",
+"before": "會給一堆低等法師裝 注意背包空間"
+},
+{
+"doc": "故事書任務攻略1~6本 by __zann.s",
+"docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
+"tab": "t.rs1jizz1ibju",
+"title": "08 精靈的村莊魔法森林",
+"i": 1,
 "hash": "a36aa7cee91b4564ab70aa4edecbd9ba",
 "before": "1 精靈的村莊魔法森林"
 },
@@ -922,7 +931,7 @@
 "docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
 "tab": "t.rs1jizz1ibju",
 "title": "08 精靈的村莊魔法森林",
-"i": 1,
+"i": 2,
 "hash": "dba04220b4b7c5eaa2ab530f9dfb1482",
 "before": "2 精靈羅雯的請託 綠水靈 x30隻"
 },
@@ -931,7 +940,7 @@
 "docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
 "tab": "t.rs1jizz1ibju",
 "title": "08 精靈的村莊魔法森林",
-"i": 2,
+"i": 3,
 "hash": "fd1919d560dd1e7d2829d53f98db30e0",
 "before": "3 跟艾温拜年 雜貨商店 柳橙 x1"
 },
@@ -940,7 +949,7 @@
 "docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
 "tab": "t.rs1jizz1ibju",
 "title": "08 精靈的村莊魔法森林",
-"i": 3,
+"i": 4,
 "hash": "080598a389d3d2baf7d90c1f9c397134",
 "before": "4 精靈艾温的請託 艾溫的玻璃鞋 x1\r(保留一個藍水靈珠 34 小安任務要)"
 },
@@ -949,7 +958,7 @@
 "docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
 "tab": "t.rs1jizz1ibju",
 "title": "08 精靈的村莊魔法森林",
-"i": 4,
+"i": 5,
 "hash": "da19da77b55a5f7f6c9d5033953389aa",
 "before": "5 向維英拜年"
 },
@@ -958,7 +967,7 @@
 "docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
 "tab": "t.rs1jizz1ibju",
 "title": "08 精靈的村莊魔法森林",
-"i": 5,
+"i": 6,
 "hash": "61de21abafdb09378f3e7d80430ae3af",
 "before": "6 精靈維英的請託1 艾莉貝拉的果實 x3"
 },
@@ -967,7 +976,7 @@
 "docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
 "tab": "t.rs1jizz1ibju",
 "title": "08 精靈的村莊魔法森林",
-"i": 6,
+"i": 7,
 "hash": "6781ceb2731b1b1f3a68acdb49d2c713",
 "before": "7 精靈維英的請託2 蝴蝶精的觸角 x20"
 },
@@ -976,7 +985,7 @@
 "docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
 "tab": "t.rs1jizz1ibju",
 "title": "08 精靈的村莊魔法森林",
-"i": 7,
+"i": 8,
 "hash": "53885842552bfdff8deee3c1e757f7fe",
 "before": "8 精靈維英的請託3 魔法藥水圖鑑 x1"
 },
@@ -985,7 +994,7 @@
 "docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
 "tab": "t.rs1jizz1ibju",
 "title": "08 精靈的村莊魔法森林",
-"i": 8,
+"i": 9,
 "hash": "4eb3357ddc2b3ed2c1177e3c3c49a634",
 "before": "9 向瑪魯拜年 美味飼料 x1"
 },
@@ -994,7 +1003,7 @@
 "docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
 "tab": "t.rs1jizz1ibju",
 "title": "08 精靈的村莊魔法森林",
-"i": 9,
+"i": 10,
 "hash": "3bbedba6ff6d41fbf38c84a6f9c68c5e",
 "before": "10 精靈瑪麗的請託 皇家蝴蝶精 x30"
 },
@@ -1003,7 +1012,7 @@
 "docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
 "tab": "t.rs1jizz1ibju",
 "title": "08 精靈的村莊魔法森林",
-"i": 10,
+"i": 11,
 "hash": "6381da800583ddcebf25324dc3482a51",
 "before": "11 請跟說話的樹好好相處。 找說話的樹"
 },
@@ -1012,7 +1021,7 @@
 "docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
 "tab": "t.rs1jizz1ibju",
 "title": "08 精靈的村莊魔法森林",
-"i": 11,
+"i": 12,
 "hash": "ce931506967ed008853605fb1ebb9254",
 "before": "12 說話的樹的請託 奇怪的黑斧木妖 x40"
 },
@@ -1021,7 +1030,7 @@
 "docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
 "tab": "t.rs1jizz1ibju",
 "title": "08 精靈的村莊魔法森林",
-"i": 12,
+"i": 13,
 "hash": "aadec77dd4481f5bdbcb3472cdf6bccc",
 "before": "13 轉告漢斯"
 },
@@ -1030,7 +1039,7 @@
 "docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
 "tab": "t.rs1jizz1ibju",
 "title": "08 精靈的村莊魔法森林",
-"i": 13,
+"i": 14,
 "hash": "3fd298374d7904aef55454c38d818635",
 "before": "14 神奇猫咪潘喜"
 },
@@ -1039,7 +1048,7 @@
 "docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
 "tab": "t.rs1jizz1ibju",
 "title": "08 精靈的村莊魔法森林",
-"i": 14,
+"i": 15,
 "hash": "b28fe4906830c6eb5768ebc4f8fe3e61",
 "before": "15 潘喜的修煉1 火毒眼獸 x50\r(保留 20個火毒眼獸的尾巴 後面32 蓓蒂任務要)"
 },
@@ -1048,7 +1057,7 @@
 "docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
 "tab": "t.rs1jizz1ibju",
 "title": "08 精靈的村莊魔法森林",
-"i": 15,
+"i": 16,
 "hash": "52dd3bea736dcbc60a82f54033009a37",
 "before": "16 潘喜的測試1 強大的火毒眼獸 x30"
 },
@@ -1057,7 +1066,7 @@
 "docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
 "tab": "t.rs1jizz1ibju",
 "title": "08 精靈的村莊魔法森林",
-"i": 16,
+"i": 17,
 "hash": "17f1bb486647d772f8d6ccf0e8eff205",
 "before": "(保留 25個風毒眼獸的尾巴 1-10-3任務要)"
 },
@@ -1066,7 +1075,7 @@
 "docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
 "tab": "t.rs1jizz1ibju",
 "title": "08 精靈的村莊魔法森林",
-"i": 17,
+"i": 18,
 "hash": "5b3ea382d870e11ea82b8f44718a3dba",
 "before": "18 潘喜的測試2 強大的風獨眼獸 x40"
 },
@@ -1075,7 +1084,7 @@
 "docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
 "tab": "t.rs1jizz1ibju",
 "title": "08 精靈的村莊魔法森林",
-"i": 18,
+"i": 19,
 "hash": "002adea1effb87a3bb93ba7b10a7d0db",
 "before": "(保留 20個冰毒眼獸的尾巴 後面33 蓓蒂任務要)"
 },
@@ -1084,7 +1093,7 @@
 "docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
 "tab": "t.rs1jizz1ibju",
 "title": "08 精靈的村莊魔法森林",
-"i": 19,
+"i": 20,
 "hash": "05b1752867d83fa383c57e5f28a613bb",
 "before": "20 潘喜的測試3 強大的冰獨眼獸 x50"
 },
@@ -1093,7 +1102,7 @@
 "docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
 "tab": "t.rs1jizz1ibju",
 "title": "08 精靈的村莊魔法森林",
-"i": 20,
+"i": 21,
 "hash": "38da75dbc48ab530a3c9c1887a810d0c",
 "before": "21 潘喜的修煉4 爍展艾伊 x90"
 },
@@ -1102,7 +1111,7 @@
 "docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
 "tab": "t.rs1jizz1ibju",
 "title": "08 精靈的村莊魔法森林",
-"i": 21,
+"i": 22,
 "hash": "5f4d205408ab61d24d3348422ec7bcf1",
 "before": "22 潘喜的測試4 強大的爍展艾伊 x60"
 },
@@ -1111,7 +1120,7 @@
 "docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
 "tab": "t.rs1jizz1ibju",
 "title": "08 精靈的村莊魔法森林",
-"i": 22,
+"i": 23,
 "hash": "1b237f93d7c0810e945af8f789f75fa8",
 "before": "23 潘喜的感歎 去猴子森林"
 },
@@ -1120,7 +1129,7 @@
 "docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
 "tab": "t.rs1jizz1ibju",
 "title": "08 精靈的村莊魔法森林",
-"i": 23,
+"i": 24,
 "hash": "064e3b17d620aec1c1b994032104fe4b",
 "before": "(可順便留香蕉 x40解1-09-1、1-10-2)"
 },
@@ -1129,7 +1138,7 @@
 "docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
 "tab": "t.rs1jizz1ibju",
 "title": "08 精靈的村莊魔法森林",
-"i": 24,
+"i": 25,
 "hash": "d1051b48037d7b715ef907331f78596a",
 "before": "25 魯巴爾的請託 魯巴爾的魔杖 x1"
 },
@@ -1138,7 +1147,7 @@
 "docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
 "tab": "t.rs1jizz1ibju",
 "title": "08 精靈的村莊魔法森林",
-"i": 25,
+"i": 26,
 "hash": "e620ff5d9b78b03e1d2128e1d2ece6c5",
 "before": "26 天使猴的威脅 詛咒娃娃 x50(多打20個解 1-09-2)"
 },
@@ -1147,7 +1156,7 @@
 "docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
 "tab": "t.rs1jizz1ibju",
 "title": "08 精靈的村莊魔法森林",
-"i": 26,
+"i": 27,
 "hash": "689fafcfd6d020ae65ce57191fcef037",
 "before": "27 原因是易德?  受詛咒的娃娃給易德"
 },
@@ -1156,7 +1165,7 @@
 "docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
 "tab": "t.rs1jizz1ibju",
 "title": "08 精靈的村莊魔法森林",
-"i": 27,
+"i": 28,
 "hash": "7cf131ffac32c393f1c87a4ea14fc903",
 "before": "28 易德的發明物品 保護3分鐘"
 },
@@ -1165,7 +1174,7 @@
 "docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
 "tab": "t.rs1jizz1ibju",
 "title": "08 精靈的村莊魔法森林",
-"i": 28,
+"i": 29,
 "hash": "7ef68f10e5ab25f9ab06b23815e638f9",
 "before": "29 易德的交貨單傳遞 給猴子森林的魯巴爾"
 },
@@ -1174,7 +1183,7 @@
 "docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
 "tab": "t.rs1jizz1ibju",
 "title": "08 精靈的村莊魔法森林",
-"i": 29,
+"i": 30,
 "hash": "0ff7df83ded3d3a2b640e90fa882228b",
 "before": "(順便蒐集 巫婆的青蛙實驗 x20+ x50 解 1-09-3、1-03)"
 },
@@ -1183,7 +1192,7 @@
 "docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
 "tab": "t.rs1jizz1ibju",
 "title": "08 精靈的村莊魔法森林",
-"i": 30,
+"i": 31,
 "hash": "e91813f2d7c73a6724bd8d54c30460be",
 "before": "31 危險的巨大猴子 殭屍猴王 x1"
 },
@@ -1192,7 +1201,7 @@
 "docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
 "tab": "t.rs1jizz1ibju",
 "title": "08 精靈的村莊魔法森林",
-"i": 31,
+"i": 32,
 "hash": "ffee2f8366b5020b3e12d017f3aa6336",
 "before": "32 蓓蒂博士的研究1 火毒眼獸之尾巴 x20"
 },
@@ -1201,7 +1210,7 @@
 "docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
 "tab": "t.rs1jizz1ibju",
 "title": "08 精靈的村莊魔法森林",
-"i": 32,
+"i": 33,
 "hash": "6a976342891739385c58d74621f92325",
 "before": "33 蓓蒂博士的研究2 冰毒眼獸之尾巴 x20"
 },
@@ -1210,7 +1219,7 @@
 "docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
 "tab": "t.rs1jizz1ibju",
 "title": "08 精靈的村莊魔法森林",
-"i": 33,
+"i": 34,
 "hash": "6da81f7183d595c2c47a9f990be6b180",
 "before": "34 需要朋友的小安1 藍水靈珠 x1給妖精維英"
 },
@@ -1219,7 +1228,7 @@
 "docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
 "tab": "t.rs1jizz1ibju",
 "title": "08 精靈的村莊魔法森林",
-"i": 34,
+"i": 35,
 "hash": "44ab198e88749fcd87af2f8e53bfa2d8",
 "before": "35 需要朋友的小安2 毛線球給小安"
 },
@@ -1228,7 +1237,7 @@
 "docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
 "tab": "t.rs1jizz1ibju",
 "title": "08 精靈的村莊魔法森林",
-"i": 35,
+"i": 36,
 "hash": "4f10f25a2e857a373cdc1f90116738fb",
 "before": "36 需要朋友的小安3 找妖精羅雯接任務 再找小安"
 },
@@ -1238,7 +1247,7 @@
 "tab": "t.4hqnuglfdc7t",
 "title": "09 亥勒夏的疑心病1",
 "i": 0,
-"hash": "30005235837226ab077ae834942533f6",
+"hash": "fc15fdaa495b1cc0e789bfb7aa88a107",
 "before": "08 亥勒夏的疑心病1｜魔法森林"
 },
 {
@@ -1283,7 +1292,7 @@
 "tab": "t.v7a7z0s5mveh",
 "title": "10 神秘書的線索",
 "i": 0,
-"hash": "a7fb661fc5002cd86ebd86f0c4fb428a",
+"hash": "a26e6941b124a59b08b215f5c2465c5c",
 "before": "10 神秘書的線索｜奇幻村"
 },
 {
@@ -1382,6 +1391,15 @@
 "tab": "t.uc0ggueklf5v",
 "title": "12 勇士之村的第一個朋友",
 "i": 0,
+"hash": "e29184601d641ac416659dc14e7eb674",
+"before": "看起來也是新手任務都有箭頭指引✍️(◔◡◔)"
+},
+{
+"doc": "故事書任務攻略1~6本 by __zann.s",
+"docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
+"tab": "t.uc0ggueklf5v",
+"title": "12 勇士之村的第一個朋友",
+"i": 1,
 "hash": "8604e3ba8c1910dd8b2d4425886c1384",
 "before": "1 勇士之村的第一個朋友 勇士聖殿接 出去回給義安"
 },
@@ -1390,7 +1408,7 @@
 "docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
 "tab": "t.uc0ggueklf5v",
 "title": "12 勇士之村的第一個朋友",
-"i": 1,
+"i": 2,
 "hash": "f1ba860c098d765a1ca47104bb426d26",
 "before": "2 幫助村莊1 樹枝 x10，木妖x30"
 },
@@ -1399,7 +1417,7 @@
 "docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
 "tab": "t.uc0ggueklf5v",
 "title": "12 勇士之村的第一個朋友",
-"i": 2,
+"i": 3,
 "hash": "a583984cbf424de2952e4ca8100b8bee",
 "before": "3 勇士之村雜貨店"
 },
@@ -1408,7 +1426,7 @@
 "docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
 "tab": "t.uc0ggueklf5v",
 "title": "12 勇士之村的第一個朋友",
-"i": 3,
+"i": 4,
 "hash": "1cc6304ef7b40b8a6942f7052fbb41a0",
 "before": "4 怪人印地安 葉子 x10，黑木妖x30 回給酋長"
 },
@@ -1417,7 +1435,7 @@
 "docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
 "tab": "t.uc0ggueklf5v",
 "title": "12 勇士之村的第一個朋友",
-"i": 4,
+"i": 5,
 "hash": "603fa249b5f797c2f3352d4a06d768da",
 "before": "5 自稱是勇士之村最好的料理師 火焰草 x5(滑鼠點)，黑木妖 x50"
 },
@@ -1426,7 +1444,7 @@
 "docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
 "tab": "t.uc0ggueklf5v",
 "title": "12 勇士之村的第一個朋友",
-"i": 5,
+"i": 6,
 "hash": "c3f80caf69e8c8053c3a9916a9e9a67e",
 "before": "6 幫助村莊2 木柴 x20，斧木妖 x50"
 },
@@ -1435,7 +1453,7 @@
 "docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
 "tab": "t.uc0ggueklf5v",
 "title": "12 勇士之村的第一個朋友",
-"i": 6,
+"i": 7,
 "hash": "3577989532f88f6f8b52b7c75490999e",
 "before": "7 幫助發掘現場 遺失的斧頭 x10，黑斧木妖 x50"
 },
@@ -1444,7 +1462,7 @@
 "docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
 "tab": "t.uc0ggueklf5v",
 "title": "12 勇士之村的第一個朋友",
-"i": 7,
+"i": 8,
 "hash": "c1efceacc98c6a1715fe1da8b12c87c5",
 "before": "8 發芽木妖的異常行動研究 苗木 x30，發芽木妖 x30、奸笑的發芽木妖 x30"
 },
@@ -1453,7 +1471,7 @@
 "docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
 "tab": "t.uc0ggueklf5v",
 "title": "12 勇士之村的第一個朋友",
-"i": 8,
+"i": 9,
 "hash": "6176d4243e90ed5d001d689e391ba78a",
 "before": "9 發掘進行情況報告 回勇士聖殿"
 },
@@ -1462,7 +1480,7 @@
 "docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
 "tab": "t.uc0ggueklf5v",
 "title": "12 勇士之村的第一個朋友",
-"i": 9,
+"i": 10,
 "hash": "d6926e3df18ca2e899594fc9e65a699d",
 "before": "10 10隻魔精靈 回給勇士之村最上方 (麥吉旁)十隻魔精靈(?)"
 },
@@ -1471,7 +1489,7 @@
 "docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
 "tab": "t.uc0ggueklf5v",
 "title": "12 勇士之村的第一個朋友",
-"i": 10,
+"i": 11,
 "hash": "7044c684875af614f6ec06ae4ace5488",
 "before": "11 傳遞感謝之心 回勇士聖殿找武術教練"
 },
@@ -1480,7 +1498,7 @@
 "docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
 "tab": "t.uc0ggueklf5v",
 "title": "12 勇士之村的第一個朋友",
-"i": 11,
+"i": 12,
 "hash": "0bb1282a2f29458980a8dd3f988f3db6",
 "before": "12 奇怪的禮物"
 },
@@ -1489,7 +1507,7 @@
 "docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
 "tab": "t.uc0ggueklf5v",
 "title": "12 勇士之村的第一個朋友",
-"i": 12,
+"i": 13,
 "hash": "b592267fc58ac62509a5d508716fe932",
 "before": "13 可疑的信頼關係"
 },
@@ -1498,7 +1516,7 @@
 "docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
 "tab": "t.uc0ggueklf5v",
 "title": "12 勇士之村的第一個朋友",
-"i": 13,
+"i": 14,
 "hash": "fa041a1b9ce1198d01cbd0d21bea271e",
 "before": "14 枯萎的樹木 找溫斯頓"
 },
@@ -1507,7 +1525,7 @@
 "docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
 "tab": "t.uc0ggueklf5v",
 "title": "12 勇士之村的第一個朋友",
-"i": 14,
+"i": 15,
 "hash": "93ce66a2ed562e9629e4258b4f162d17",
 "before": "15 乾枯的樹枝 曬乾的樹枝 x20"
 },
@@ -1516,7 +1534,7 @@
 "docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
 "tab": "t.uc0ggueklf5v",
 "title": "12 勇士之村的第一個朋友",
-"i": 15,
+"i": 16,
 "hash": "0249cc765f41a0cf422b174a9fd212ed",
 "before": "16 怪木樹妖王"
 },
@@ -1525,7 +1543,7 @@
 "docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
 "tab": "t.uc0ggueklf5v",
 "title": "12 勇士之村的第一個朋友",
-"i": 16,
+"i": 17,
 "hash": "173b26f16ca43b965e89ac07d986cf96",
 "before": "17 勇士之村的和平"
 },
@@ -1534,7 +1552,7 @@
 "docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
 "tab": "t.uc0ggueklf5v",
 "title": "12 勇士之村的第一個朋友",
-"i": 17,
+"i": 18,
 "hash": "2473b7b1d9874000c1f8c5ba0ce0111f",
 "before": "18 消除誤會"
 },
@@ -1543,7 +1561,7 @@
 "docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
 "tab": "t.uc0ggueklf5v",
 "title": "12 勇士之村的第一個朋友",
-"i": 18,
+"i": 19,
 "hash": "cf957ac1ac25bc303ec7c1d50ae7ab56",
 "before": "19 心眼多的人 黑肥肥尖牙 x50，黑肥肥 x50、膽小的黑肥肥 x50"
 },
@@ -1552,7 +1570,7 @@
 "docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
 "tab": "t.uc0ggueklf5v",
 "title": "12 勇士之村的第一個朋友",
-"i": 19,
+"i": 20,
 "hash": "61299e561de3f943f7d85420a4b7ebc5",
 "before": "20 心裡穩定 去雜貨店"
 },
@@ -1561,7 +1579,7 @@
 "docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
 "tab": "t.uc0ggueklf5v",
 "title": "12 勇士之村的第一個朋友",
-"i": 20,
+"i": 21,
 "hash": "d4837fef263a722952ebcb90f318e060",
 "before": "21 幫助遺跡發掘團員吉米"
 },
@@ -1570,7 +1588,7 @@
 "docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
 "tab": "t.uc0ggueklf5v",
 "title": "12 勇士之村的第一個朋友",
-"i": 21,
+"i": 22,
 "hash": "b8e2c3163059bb7760055849b07fd756",
 "before": "22 遺失的設計圖 遺跡發掘地設計圖 x1，鋼之肥肥120"
 },
@@ -1579,7 +1597,7 @@
 "docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
 "tab": "t.uc0ggueklf5v",
 "title": "12 勇士之村的第一個朋友",
-"i": 22,
+"i": 23,
 "hash": "a2fe1afdf80266172826b2caf5db397d",
 "before": "23 鐵匠史密斯 鋼之黑肥肥的盔甲 x50、 肥肥盔甲 x50"
 },
@@ -1588,7 +1606,7 @@
 "docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
 "tab": "t.uc0ggueklf5v",
 "title": "12 勇士之村的第一個朋友",
-"i": 23,
+"i": 24,
 "hash": "d517cf39ad4d3ad9e6f779eb31f0b324",
 "before": "24 勇士之村的戰士 往左走一張"
 },
@@ -1597,7 +1615,7 @@
 "docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
 "tab": "t.uc0ggueklf5v",
 "title": "12 勇士之村的第一個朋友",
-"i": 24,
+"i": 25,
 "hash": "7855a0b9040b55d9b9dd372e1f2b1874",
 "before": "25 勇士之村的居民資格證明 鋼之黑肥肥 x150"
 },
@@ -1606,7 +1624,7 @@
 "docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
 "tab": "t.uc0ggueklf5v",
 "title": "12 勇士之村的第一個朋友",
-"i": 25,
+"i": 26,
 "hash": "568e3752495e45182f8dc56996a192df",
 "before": "26 勇士之村居民的義務 火肥肥 x150"
 },
@@ -1615,7 +1633,7 @@
 "docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
 "tab": "t.uc0ggueklf5v",
 "title": "12 勇士之村的第一個朋友",
-"i": 26,
+"i": 27,
 "hash": "1e1b8e01c8f92483de696ce0cccaef5b",
 "before": "27 變異菇菇的血"
 },
@@ -1624,7 +1642,7 @@
 "docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
 "tab": "t.uc0ggueklf5v",
 "title": "12 勇士之村的第一個朋友",
-"i": 27,
+"i": 28,
 "hash": "5a9447f5cb4f560c3a00d48ca4bd8a81",
 "before": "28 變身秘藥 雜貨店"
 },
@@ -1633,7 +1651,7 @@
 "docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
 "tab": "t.uc0ggueklf5v",
 "title": "12 勇士之村的第一個朋友",
-"i": 28,
+"i": 29,
 "hash": "895cea58080c794fb32efd0c2b78ef77",
 "before": "29 煉金術初級者"
 },
@@ -1642,7 +1660,7 @@
 "docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
 "tab": "t.uc0ggueklf5v",
 "title": "12 勇士之村的第一個朋友",
-"i": 29,
+"i": 30,
 "hash": "0c3e38a5d87c3039867fddfadd45b489",
 "before": "30 索非亞的成名之作"
 },
@@ -1651,7 +1669,7 @@
 "docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
 "tab": "t.uc0ggueklf5v",
 "title": "12 勇士之村的第一個朋友",
-"i": 30,
+"i": 31,
 "hash": "492fa4d2bba6fc1905df8d88ca539ebe",
 "before": "31 當做義安的禮物"
 },
@@ -1660,7 +1678,7 @@
 "docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
 "tab": "t.uc0ggueklf5v",
 "title": "12 勇士之村的第一個朋友",
-"i": 31,
+"i": 32,
 "hash": "5c593369c6cd56b9b00e6c2ff1682514",
 "before": "32 義安的憤怒"
 },
@@ -1669,7 +1687,7 @@
 "docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
 "tab": "t.uc0ggueklf5v",
 "title": "12 勇士之村的第一個朋友",
-"i": 32,
+"i": 33,
 "hash": "8edf3a57912aa6c04c229bcfddb9181e",
 "before": "33 遺跡發掘地的怪物"
 },
@@ -1678,7 +1696,7 @@
 "docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
 "tab": "t.uc0ggueklf5v",
 "title": "12 勇士之村的第一個朋友",
-"i": 33,
+"i": 34,
 "hash": "5a264a0d4ebffd41cc277cb658d6fdc8",
 "before": "34 尋找研究材料 木板 x30、石板 x30，木面怪人 x70、石面怪人 x70"
 },
@@ -1687,7 +1705,7 @@
 "docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
 "tab": "t.uc0ggueklf5v",
 "title": "12 勇士之村的第一個朋友",
-"i": 34,
+"i": 35,
 "hash": "f60ad8e1376c48de4a467c63559a7b27",
 "before": "35 消滅遺跡發掘地的怪物1 木面怪人 x150"
 },
@@ -1696,7 +1714,7 @@
 "docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
 "tab": "t.uc0ggueklf5v",
 "title": "12 勇士之村的第一個朋友",
-"i": 35,
+"i": 36,
 "hash": "196562ae3a7f926f441cf666c9740bb2",
 "before": "36 消滅遺跡發掘地的怪物2"
 },
@@ -1705,7 +1723,7 @@
 "docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
 "tab": "t.uc0ggueklf5v",
 "title": "12 勇士之村的第一個朋友",
-"i": 36,
+"i": 37,
 "hash": "867cb2aa0dae0a818be53a9ce8b03e78",
 "before": "37 不明力量"
 },
@@ -1715,7 +1733,7 @@
 "tab": "t.idqkas3htx0i",
 "title": "13 英雄所用過的舊戰劍",
 "i": 0,
-"hash": "97b73369bc8b9aa821ae98ab58eb73bf",
+"hash": "52e5858dc256f22e009aa5d4d18e8c35",
 "before": "13 英雄所用過的舊戰劍｜勇士之村"
 },
 {
@@ -2167,6 +2185,15 @@
 "i": 1,
 "hash": "3edafc7607a735bf9a1f59ec7799b7b1",
 "before": "45 伊卡路斯和飛行藥，骨盆 x50、魔女草葉子 x10"
+},
+{
+"doc": "故事書任務攻略1~6本 by __zann.s",
+"docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
+"tab": "t.xridk8amchnl",
+"title": "02 修咪遺失的硬幣",
+"i": 0,
+"hash": "83089a53a5a0386511fbb700611c21ee",
+"before": "02 休咪遺失的硬幣｜墮落城市"
 },
 {
 "doc": "故事書任務攻略1~6本 by __zann.s",
@@ -2831,7 +2858,7 @@
 "tab": "t.o5cbt3mw9emr",
 "title": "05 奇怪的淨水器",
 "i": 0,
-"hash": "2575c738c919cdd97a935394953896c1",
+"hash": "e250db7d8f6a8fbe8f79d33996b0c564",
 "before": "05 奇怪的淨水器｜墮落城市"
 },
 {
@@ -2876,7 +2903,7 @@
 "tab": "t.8tu2hvpoz9u0",
 "title": "06 漏洞的鯨魚號",
 "i": 0,
-"hash": "fc94fffa0215a7c35ddfdd984e47d0fe",
+"hash": "1bcc3b95386e5b10aaa0ffa15471f67b",
 "before": "06 漏洞的鯨魚號｜墮落城市"
 },
 {
@@ -3245,8 +3272,8 @@
 "tab": "t.34ei66oaiygr",
 "title": "08 騎士的品味",
 "i": 0,
-"hash": "ae7853b8f487429a47b3c9ee8624a7c3",
-"before": "(限定職業皇家) 共計需花1600w💸"
+"hash": "f03524a22bf511182080f2841921e29b",
+"before": "(限定職業皇家120等) 共計需花1600w💸"
 },
 {
 "doc": "故事書任務攻略1~6本 by __zann.s",
@@ -3255,7 +3282,7 @@
 "title": "08 騎士的品味",
 "i": 1,
 "hash": "2faf2de459660b1f8fda87e3f02f92c8",
-"before": "(限定職業皇家) 共計需花1600w💸"
+"before": "(限定職業皇家120等) 共計需花1600w💸"
 },
 {
 "doc": "故事書任務攻略1~6本 by __zann.s",
@@ -3335,6 +3362,15 @@
 "tab": "t.r7ixiuxon93l",
 "title": "09 跟隨騎士的腳步",
 "i": 0,
+"hash": "acf3f2e03dd419e6fdac649907ad8d87",
+"before": "(限定職業皇家120等)"
+},
+{
+"doc": "故事書任務攻略1~6本 by __zann.s",
+"docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
+"tab": "t.r7ixiuxon93l",
+"title": "09 跟隨騎士的腳步",
+"i": 1,
 "hash": "a12020b8b4750f6e45fc43c8dd76b535",
 "before": "1 120等頭上燈泡任務"
 },
@@ -3343,7 +3379,7 @@
 "docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
 "tab": "t.r7ixiuxon93l",
 "title": "09 跟隨騎士的腳步",
-"i": 1,
+"i": 2,
 "hash": "b7eedc6768e0336d13a1d36198e0de63",
 "before": "3 去打殭屍撿黑色鱗片觸發左邊💡任務(身上要有才會觸發)"
 },
@@ -3352,7 +3388,7 @@
 "docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
 "tab": "t.r7ixiuxon93l",
 "title": "09 跟隨騎士的腳步",
-"i": 2,
+"i": 3,
 "hash": "b888fb6b37177f3f84e2ba46ed2af9a3",
 "before": "4 神木村找村長 塔塔曼 接 被驅逐的龍族"
 },
@@ -3361,7 +3397,7 @@
 "docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
 "tab": "t.r7ixiuxon93l",
 "title": "09 跟隨騎士的腳步",
-"i": 3,
+"i": 4,
 "hash": "0aeb6d43f52c60f470b7f53bdd8c8f1e",
 "before": "5 阿爾綁架事件 (選項4) 噴火龍🔥 x1，格瑞芬多🦅 x1"
 },
@@ -3370,7 +3406,7 @@
 "docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
 "tab": "t.r7ixiuxon93l",
 "title": "09 跟隨騎士的腳步",
-"i": 4,
+"i": 5,
 "hash": "fccd5b6f3edeb3ba3cdf5f195eb825b1",
 "before": "6 死龍巢穴右下角進去 接 黑暗魔女洞穴"
 },
@@ -3379,7 +3415,7 @@
 "docId": "1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc",
 "tab": "t.r7ixiuxon93l",
 "title": "09 跟隨騎士的腳步",
-"i": 5,
+"i": 6,
 "hash": "5d717fcfa6c74bb857e1377ee7849a6b",
 "before": "往左跟黑暗魔女講話 選項 否"
 },
@@ -3569,7 +3605,7 @@
 "tab": "t.2i66zcegvrle",
 "title": "05 管家艾瑪的變身I",
 "i": 0,
-"hash": "044aea1a20a063ce64ca1ac213cb7b87",
+"hash": "b46d1dae40d2b7ec3a38ddd5eb4ad972",
 "before": "05 管家艾瑪的變身I｜天空之城"
 },
 {
@@ -3578,7 +3614,7 @@
 "tab": "t.q564cd6ogzg2",
 "title": "06 查理中士的下落",
 "i": 0,
-"hash": "a60e0cd67f494d8b19e7def8811e5972",
+"hash": "54d55bc9c709064adb920ef4aca24890",
 "before": "06 查理中士的下落｜冰原雪域"
 },
 {
@@ -5658,7 +5694,7 @@
 "title": "1 奈咪的便當外送",
 "i": 54,
 "hash": "2d15fdba7fd162d779e0a6023cec84d4",
-"before": "打兔子鼓手會掉，可以拍賣拉或是 66~70 樓 或是 71~90 樓的隱藏地圖打"
+"before": "打兔子鼓手會掉，可以拍賣拉 或是 71~90 樓的隱藏地圖打"
 },
 {
 "doc": "故事書任務攻略1~6本 by __zann.s",
@@ -5667,7 +5703,7 @@
 "title": "1 奈咪的便當外送",
 "i": 55,
 "hash": "46abff62cbba557abd48985cf0017198",
-"before": "打兔子鼓手會掉，可以拍賣拉或是 66~70 樓 或是 71~90 樓的隱藏地圖打"
+"before": "打兔子鼓手會掉，可以拍賣拉 或是 71~90 樓的隱藏地圖打"
 },
 {
 "doc": "故事書任務攻略1~6本 by __zann.s",
@@ -6045,7 +6081,7 @@
 "title": "3 玩具士兵的核桃",
 "i": 18,
 "hash": "770bd518a7bdd2f85758453661bf3c2f",
-"before": "掛鐘對話並要求給 果伸"
+"before": "掛鐘對話並要求給 果伸(100樓玩具士兵)"
 },
 {
 "doc": "故事書任務攻略1~6本 by __zann.s",
@@ -7584,7 +7620,7 @@
 "title": "24 削弱喵怪仙人",
 "i": 7,
 "hash": "e074b5a08a025389be98fbbc61d369cf",
-"before": "找喵怪仙人，選項我回答，2、2、2"
+"before": "找喵怪仙人，選項 我回答，2、2、2"
 },
 {
 "doc": "故事書任務攻略1~6本 by __zann.s",
@@ -7593,7 +7629,7 @@
 "title": "24 削弱喵怪仙人",
 "i": 8,
 "hash": "f0f4394ecca80fc39504695ca0477514",
-"before": "找喵怪仙人，選項我回答，2、2、2"
+"before": "找喵怪仙人，選項 我回答，2、2、2"
 },
 {
 "doc": "故事書任務攻略1~6本 by __zann.s",
@@ -8367,7 +8403,7 @@
 "title": "03 英雄的痕跡",
 "i": 2,
 "hash": "a41d3ad2d1da774dc1d7b5d3e868332c",
-"before": "6 闇黑靈魂"
+"before": "給摩伊拉"
 },
 {
 "doc": "故事書任務攻略7~10本 by __zann.s",
@@ -11508,7 +11544,7 @@
 "title": "18 進入烏魯城",
 "i": 0,
 "hash": "d2ca1890cc50325b335d0961150d52c7",
-"before": "18 進入烏魯城｜新加坡 (等級需求 175) 感謝susu提供💕"
+"before": "18 進入烏魯城｜新加坡 (等級需求 175-180) 感謝susu提供💕"
 },
 {
 "doc": "故事書任務攻略7~10本 by __zann.s",

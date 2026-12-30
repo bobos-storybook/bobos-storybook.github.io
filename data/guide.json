@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T10:37:03.007Z",
+ "updated": "2026-12-30T17:17:00.580Z",
  "sources": [
   {
    "name": "故事書任務攻略1~6本 by __zann.s",
@@ -89,7 +89,7 @@
    "book": "第 1 本 ｜ 冒險的開始",
    "quest": "03 珍的第一個挑戰｜維多利亞港",
    "place": "",
-   "text": "03 珍的第一個挑戰｜維多利亞港\n礦泉水 x1\n月石 x1\n龍皮 x2 (奇幻村 除了魔龍都有)\n暴龍之血 x3 (奇幻村 除了魔龍都有)\n枯木樹液 x3 [1-11可解]\n蘑菇王芽孢 x1 (弓箭手村 蘑菇王)\n怪藥 x130 (墮落城市大幽靈)\n巫婆的青蛙實驗 x50 (魔法森林巫婆)",
+   "text": "03 珍的第一個挑戰｜維多利亞港\n總材料\n礦泉水 x1\n月石 x1\n龍皮 x2 (奇幻村 除了魔龍都有)\n暴龍之血 x3 (奇幻村 除了魔龍都有)\n枯木樹液 x3 [1-11可解]\n蘑菇王芽孢 x1 (弓箭手村 蘑菇王)\n怪藥 x130 (墮落城市大幽靈)\n巫婆的青蛙實驗 x50 (魔法森林巫婆)",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.wuqnfrdjmgnh"
   },
   {
@@ -98,7 +98,7 @@
    "book": "第 1 本 ｜ 冒險的開始",
    "quest": "03 珍的第一個挑戰｜維多利亞港",
    "place": "",
-   "text": "1 總材料珍的第一個挑戰",
+   "text": "1 珍的第一個挑戰",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.wuqnfrdjmgnh"
   },
   {
@@ -125,7 +125,7 @@
    "book": "第 1 本 ｜ 冒險的開始",
    "quest": "04 赫麗娜的料理食譜｜弓箭手村",
    "place": "",
-   "text": "1 赫麗娜的料理食譜(弓箭手培訓中心)給門口卡蜜拉",
+   "text": "1 赫麗娜的料理食譜\n(弓箭手培訓中心)給門口的卡蜜拉",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.rdaizt2l9mfg"
   },
   {
@@ -134,7 +134,7 @@
    "book": "第 1 本 ｜ 冒險的開始",
    "quest": "04 赫麗娜的料理食譜｜弓箭手村",
    "place": "",
-   "text": "2 菇菇寶貝果汁的材料 姑姑寶貝傘 x15(多打50個解後面13任務)",
+   "text": "2 菇菇寶貝果汁的材料\n菇菇寶貝傘 x15(多打50個解後面13任務)",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.rdaizt2l9mfg"
   },
   {
@@ -143,7 +143,7 @@
    "book": "第 1 本 ｜ 冒險的開始",
    "quest": "04 赫麗娜的料理食譜｜弓箭手村",
    "place": "",
-   "text": "3 明明夫人的沙拉料理食譜 回給明明夫人",
+   "text": "3 明明夫人的沙拉料理食譜\n給明明夫人",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.rdaizt2l9mfg"
   },
   {
@@ -152,7 +152,7 @@
    "book": "第 1 本 ｜ 冒險的開始",
    "quest": "04 赫麗娜的料理食譜｜弓箭手村",
    "place": "",
-   "text": "4 綠菇菇 沙拉的料理食譜 給卡蜜拉",
+   "text": "4 綠菇菇 沙拉的料理食譜\n給卡蜜拉",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.rdaizt2l9mfg"
   },
   {
@@ -161,7 +161,7 @@
    "book": "第 1 本 ｜ 冒險的開始",
    "quest": "04 赫麗娜的料理食譜｜弓箭手村",
    "place": "",
-   "text": "5 沙拉的材料 綠菇菇傘 x10",
+   "text": "5 沙拉的材料\n綠菇菇傘 x10",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.rdaizt2l9mfg"
   },
   {
@@ -170,7 +170,7 @@
    "book": "第 1 本 ｜ 冒險的開始",
    "quest": "04 赫麗娜的料理食譜｜弓箭手村",
    "place": "",
-   "text": "6 綠菇菇蛋黃色的菇菇傘 綠菇菇的黃彤彤的菇菇傘 x10(任務道具)",
+   "text": "6 綠菇菇蛋黃色的菇菇傘\n綠菇菇的黃彤彤的菇菇傘 x10(任務道具)",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.rdaizt2l9mfg"
   },
   {
@@ -197,7 +197,7 @@
    "book": "第 1 本 ｜ 冒險的開始",
    "quest": "04 赫麗娜的料理食譜｜弓箭手村",
    "place": "",
-   "text": "9 刺菇菇派的材料\n綠菇菇傘 x5 刺菇菇傘 x5  點心用粉末 x5 點心用蜂蜜 x3 红色刺菇菇傘 x1(刺菇菇掉落任務道具)",
+   "text": "9 刺菇菇派的材料\n綠菇菇傘 x5\n刺菇菇傘 x5\n點心用粉末 x5\n點心用蜂蜜 x3\n红色刺菇菇傘 x1(刺菇菇掉落任務道具)",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.rdaizt2l9mfg"
   },
   {
@@ -233,7 +233,7 @@
    "book": "第 1 本 ｜ 冒險的開始",
    "quest": "05 長老的純情｜弓箭手村",
    "place": "",
-   "text": "1 長老的純情 藍菇菇傘 x10[藍菇菇]",
+   "text": "1 長老的純情\n藍菇菇傘 x10[藍菇菇]",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.kmzdx3tun6il"
   },
   {
@@ -242,7 +242,7 @@
    "book": "第 1 本 ｜ 冒險的開始",
    "quest": "05 長老的純情｜弓箭手村",
    "place": "",
-   "text": "2 書呆子兒子藍菇菇的孢子 x25 (任務道具)[藍菇菇]",
+   "text": "2 書呆子兒子\n藍菇菇的孢子 x25 (任務道具)[藍菇菇]",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.kmzdx3tun6il"
   },
   {
@@ -251,7 +251,7 @@
    "book": "第 1 本 ｜ 冒險的開始",
    "quest": "05 長老的純情｜弓箭手村",
    "place": "",
-   "text": "3 離家出走的弟弟 道符 x18[殭屍菇菇]",
+   "text": "3 離家出走的弟弟\n道符 x18[殭屍菇菇]",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.kmzdx3tun6il"
   },
   {
@@ -260,7 +260,7 @@
    "book": "第 1 本 ｜ 冒險的開始",
    "quest": "05 長老的純情｜弓箭手村",
    "place": "",
-   "text": "4 阿勒斯的金錶 打蘑菇王 後 傑伊的家前面 郵箱 回任務",
+   "text": "4 阿勒斯的金錶\n打蘑菇王 後 傑伊的家前面 郵箱 回任務",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.kmzdx3tun6il"
   },
   {
@@ -269,7 +269,7 @@
    "book": "第 1 本 ｜ 冒險的開始",
    "quest": "06 布魯斯博士的研究｜弓箭手村",
    "place": "",
-   "text": "1 布魯斯博士的研究 石塊 x40\n(多打30個，共70個)寺院入口",
+   "text": "1 布魯斯博士的研究\n石塊 x40\n(多打30個，共70個)寺院入口",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.g2ni8vjentaf"
   },
   {
@@ -278,7 +278,7 @@
    "book": "第 1 本 ｜ 冒險的開始",
    "quest": "06 布魯斯博士的研究｜弓箭手村",
    "place": "",
-   "text": "2 破碎的石塊  石巨人的碎裂石塊 x20 (任務道具)\n寺院入口",
+   "text": "2 破碎的石塊\n石巨人的碎裂石塊 x20 (任務道具)\n寺院入口",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.g2ni8vjentaf"
   },
   {
@@ -287,7 +287,7 @@
    "book": "第 1 本 ｜ 冒險的開始",
    "quest": "06 布魯斯博士的研究｜弓箭手村",
    "place": "",
-   "text": "3 來路不明的藍色物質 黑石塊 x50\n(多打30個，共80個)寺院1",
+   "text": "3 來路不明的藍色物質\n黑石塊 x50(多打30個，共80個)寺院1",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.g2ni8vjentaf"
   },
   {
@@ -296,7 +296,7 @@
    "book": "第 1 本 ｜ 冒險的開始",
    "quest": "06 布魯斯博士的研究｜弓箭手村",
    "place": "",
-   "text": "4 藍色物質的來歷 藍色蘑菇王的孢子粉 x3(任務道具)\n給 皮亞(弓箭手村技術村門右下角)",
+   "text": "4 藍色物質的來歷\n藍色蘑菇王的孢子粉 x3(任務道具)\n給 皮亞(弓箭手村技術村門右下角)",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.g2ni8vjentaf"
   },
   {
@@ -305,7 +305,7 @@
    "book": "第 1 本 ｜ 冒險的開始",
    "quest": "06 布魯斯博士的研究｜弓箭手村",
    "place": "",
-   "text": "5 混種石巨人的威脅\n找皮亞旁屋子裡的麗娜接任務，布魯斯回任務\n混種石巨人 x60 寺院4",
+   "text": "5 混種石巨人的威脅\n找皮亞旁屋子裡的麗娜接任務，布魯斯回任務\n混種石巨人 x60隻 寺院4",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.g2ni8vjentaf"
   },
   {
@@ -332,7 +332,7 @@
    "book": "第 1 本 ｜ 冒險的開始",
    "quest": "06 布魯斯博士的研究｜弓箭手村",
    "place": "",
-   "text": "8 凍結的巨人\n結冰的石頭 x80，混種冰石巨人 x200 寺院2\n(多打30個，共110個)給傑伊(右上屋子裡)",
+   "text": "8 凍結的巨人\n結冰的石頭 x80，混種冰石巨人 x200隻 寺院2\n(多打30個，共110個)給傑伊(右上屋子裡)",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.g2ni8vjentaf"
   },
   {
@@ -341,7 +341,7 @@
    "book": "第 1 本 ｜ 冒險的開始",
    "quest": "06 布魯斯博士的研究｜弓箭手村",
    "place": "",
-   "text": "9 燃燒的巨人(多打30個，共110個)\n燃燒的石頭 x80，混種火焰石巨人 x200",
+   "text": "9 燃燒的巨人(多打30個，共110個)\n燃燒的石頭 x80，混種火焰石巨人 x200隻",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.g2ni8vjentaf"
   },
   {
@@ -386,7 +386,7 @@
    "book": "第 1 本 ｜ 冒險的開始",
    "quest": "07 找回紅色披風｜弓箭手村",
    "place": "",
-   "text": "3 要送給朋友們的禮物\n龍皮 x5、螺絲釘 x10\n影武不專業攻略(更新中...)\n新手任務跑到12等就去弓箭手村打各種菇類+刷菇王\n30等CD，40等月妙，50等鬼怪\n組隊：地鐵，月妙，金字塔，女神\n盜賊LV10~20\n雙重劈10(之後的21點技能點存起來)\n下忍LV20~30\n三重斬10點，精準雙刀5點\n在點極速雙刀6點(練功速率較快)\n每次升級點極速雙刀2點，精準雙刀1點\n30等的時候三重劈10，精準雙刀20，急速雙刀20，詛咒術1\n中忍LV30~55",
+   "text": "3 要送給朋友們的禮物\n龍皮 x5、螺絲釘 x10\n影武不專業攻略\n新手任務跑到12等就去弓箭手村打各種菇類+刷菇王\n30等CD，40等月妙，50等鬼怪\n組隊：地鐵，月妙，金字塔，女神\n盜賊LV10~20\n雙重劈10(之後的21點技能點存起來)\n下忍LV20~30\n三重斬10點，精準雙刀5點\n在點極速雙刀6點(練功速率較快)\n每次升級點極速雙刀2點，精準雙刀1點\n30等的時候三重劈10，精準雙刀20，急速雙刀20，詛咒術1\n中忍LV30~55",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.vkumdf5guks"
   },
   {
@@ -395,7 +395,7 @@
    "book": "第 1 本 ｜ 冒險的開始",
    "quest": "07 找回紅色披風｜弓箭手村",
    "place": "",
-   "text": "狂刃風暴20，影之抵抗20(因為有永久增加%HP所以先點)，\n自我速度激發20，詛咒術3，隱身術10，幻化術4\n第四個任務—雙面間諜 14等\n墮落城市地鐵軌道 轉乘區下層>伊爾斯\n對可疑人物的調查 伊爾斯>鴻亞\n偽造的痕跡 蝙蝠or小幽靈 秘密地圖 x20>伊爾斯>鴻亞\n勸解大幽靈 大幽靈 x10\n要章魚來進補 章魚腳 x10\n熬製補藥 葉子 x10\n第五個任務—偽造\n第六個任務—湮滅證據 三眼章魚的影武者印章 x5(任務道具)\n第六個任務—湮滅證據2 藍水靈的影武者印章 x5\n第六個任務—湮滅證據3 蝙蝠的影武者印章 x5\n第六個任務—湮滅證據4 黑木妖的影武者印章 x5",
+   "text": "狂刃風暴20，影之抵抗20(因為有永久增加%HP所以先點)，\n自我速度激發20，詛咒術3，隱身術10，幻化術4\n任務應該是可解可不解，後面都靠組隊升等\n第四個任務—雙面間諜 14等\n墮落城市地鐵軌道 轉乘區下層>伊爾斯\n對可疑人物的調查 伊爾斯>鴻亞\n偽造的痕跡 蝙蝠or小幽靈 秘密地圖 x20>伊爾斯>鴻亞\n勸解大幽靈 大幽靈 x10\n要章魚來進補 章魚腳 x10\n熬製補藥 葉子 x10\n第五個任務—偽造\n第六個任務—湮滅證據 三眼章魚的影武者印章 x5(任務道具)\n第六個任務—湮滅證據2 藍水靈的影武者印章 x5\n第六個任務—湮滅證據3 蝙蝠的影武者印章 x5",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.vkumdf5guks"
   },
   {
@@ -404,7 +404,7 @@
    "book": "第 1 本 ｜ 冒險的開始",
    "quest": "07 找回紅色披風｜弓箭手村",
    "place": "",
-   "text": "訪問祕密花園 鴻亞左邊光點進入>後街最右邊\n訪問祕密花園 >上樓找妍羽\n影武者—覺醒之時 出來最左邊 珠子之房(普攻)\n包包內混濁的玻璃珠點兩下直到開出慧眼\n二轉完成\n貓頭鷹修里 祕密花園地下\n修理的初級訓練1 影子雙刃使者 x50\n第七個任務—目擊者 >權達開\n拿著鑰匙的目擊者>勇士之村 麥吉",
+   "text": "第六個任務—湮滅證據4 黑木妖的影武者印章 x5\n訪問祕密花園 鴻亞左邊光點進入>後街最右邊\n訪問祕密花園 >上樓找妍羽\n影武者—覺醒之時 出來最左邊 珠子之房(普攻)\n包包內混濁的玻璃珠點兩下直到開出慧眼\n二轉完成\n貓頭鷹修里 祕密花園地下\n修理的初級訓練1 影子雙刃使者 x50\n第七個任務—目擊者 >權達開\n拿著鑰匙的目擊者>勇士之村 麥吉",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.vkumdf5guks"
   },
   {
@@ -5165,7 +5165,7 @@
    "book": "第5本｜時間塔裡的秘密",
    "quest": "1 奈咪的便當外送 ｜玩具城 By 樂樂",
    "place": "",
-   "text": "16 妨礙作業的兔子鼓手\n需要去找不倒翁能手 5，在愛奧斯塔 67 樓，需要 100 個玩具鼓\n打兔子鼓手會掉，可以拍賣拉或是 66~70 樓 或是 71~90 樓的隱藏地圖打\n回愛奧斯塔 67 樓回任務！",
+   "text": "16 妨礙作業的兔子鼓手\n需要去找不倒翁能手 5，在愛奧斯塔 67 樓，需要 100 個玩具鼓\n打兔子鼓手會掉，可以拍賣拉 或是 71~90 樓的隱藏地圖打\n回愛奧斯塔 67 樓回任務！",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.xnoo797cpe43"
   },
   {
@@ -5309,7 +5309,7 @@
    "book": "第5本｜時間塔裡的秘密",
    "quest": "3 玩具士兵的核桃｜玩具城 (感謝shouhua提供/ᐠ｡ꞈ｡ᐟ\\)",
    "place": "",
-   "text": "5 鐘擺遞送完成\n掛鐘對話並要求給 果伸",
+   "text": "5 鐘擺遞送完成\n掛鐘對話並要求給 果伸(100樓玩具士兵)",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.nb9n4pnb7ni"
   },
   {
@@ -6677,7 +6677,7 @@
    "book": "第 6 本 ｜ 山那邊的村莊",
    "quest": "24 削弱喵怪仙人｜桃花仙境",
    "place": "",
-   "text": "4 喵怪仙人的問題\n找喵怪仙人，選項我回答，2、2、2",
+   "text": "4 喵怪仙人的問題\n找喵怪仙人，選項 我回答，2、2、2",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.57hfhdmqlsc7"
   },
   {
@@ -7091,7 +7091,7 @@
    "book": "第 7 本 ｜ 無盡的戰爭",
    "quest": "03 英雄的痕跡｜神木村",
    "place": "",
-   "text": "6 闇黑靈魂",
+   "text": "6 闇黑靈魂\n給摩伊拉",
    "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.b6n84hbzq1br"
   },
   {
@@ -8207,7 +8207,7 @@
    "book": "第 8 本 ｜ 沙漠玫瑰",
    "quest": "04 與仲介商的交易｜瑪迦提亞城",
    "place": "",
-   "text": "10 線索\n穿蒙特鳩披風 影片連結\n12/23回報點擊問題好像修好了\n點擊的時候請點物品的正中央\n人物要很近 判定點還是很小\n如果點很久都沒有請放棄重接/重登\n每次重來判定位置都怪怪的會歪掉，所以需要花點時間點\n書桌，壁(回報也可能在上面蜘蛛網上)，畫框，回任務選 選項4關於墜飾\n圖片僅供參考",
+   "text": "10 線索\n穿蒙特鳩披風 影片連結\n12/23回報點擊問題好像修好了\n點擊的時候請點物品的正中央\n人物要很近 判定點還是很小\n如果點很久都沒有請放棄重接/重登\n每次重來判定位置都怪怪的會歪掉，所以需要花點時間點\n書桌，壁(回報也可能在上面蜘蛛網上)，畫框\n回任務選 選項4關於墜飾\n圖片僅供參考",
    "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.dznuwdyxmh9l"
   },
   {
@@ -11171,7 +11171,7 @@
    "book": "",
    "quest": "04 赫麗娜的料理食譜",
    "place": "",
-   "before": "1 赫麗娜的料理食譜(弓箭手培訓中心)給門口卡蜜拉",
+   "before": "(弓箭手培訓中心)給門口的卡蜜拉",
    "text": "若想要變成弓箭手的人，請來找我\n可進行的任務\n赫麗娜的料理食譜\n赫麗娜",
    "image": "img/ocr/2b593e87168c6986ed20398dce14622f.webp",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.rdaizt2l9mfg"
@@ -11182,7 +11182,7 @@
    "book": "",
    "quest": "04 赫麗娜的料理食譜",
    "place": "",
-   "before": "2 菇菇寶貝果汁的材料 姑姑寶貝傘 x15(多打50個解後面13任務)",
+   "before": "菇菇寶貝傘 x15(多打50個解後面13任務)",
    "text": "你好！我叫卡蜜拉\n可進行的任務\n菇菇寶具果汁的材料\n卡蜜拉",
    "image": "img/ocr/32fabe0b45e448b42a09dae3ef5ba094.webp",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.rdaizt2l9mfg"
@@ -11193,7 +11193,7 @@
    "book": "",
    "quest": "04 赫麗娜的料理食譜",
    "place": "",
-   "before": "2 菇菇寶貝果汁的材料 姑姑寶貝傘 x15(多打50個解後面13任務)",
+   "before": "菇菇寶貝傘 x15(多打50個解後面13任務)",
    "text": "菇菇寶具傘15/15",
    "image": "img/ocr/30015870d9d917bf79cbb0d3d22f7227.webp",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.rdaizt2l9mfg"
@@ -11204,7 +11204,7 @@
    "book": "",
    "quest": "04 赫麗娜的料理食譜",
    "place": "",
-   "before": "3 明明夫人的沙拉料理食譜 回給明明夫人",
+   "before": "給明明夫人",
    "text": "你好！我叫卡蜜拉\n可進行的任務\n卡蜜拉\n明明夫人的沙拉料理食",
    "image": "img/ocr/04cc4843578adce624568b3ee8dc482f.webp",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.rdaizt2l9mfg"
@@ -11215,7 +11215,7 @@
    "book": "",
    "quest": "04 赫麗娜的料理食譜",
    "place": "",
-   "before": "4 綠菇菇 沙拉的料理食譜 給卡蜜拉",
+   "before": "給卡蜜拉",
    "text": "再不久就是村莊的典，可是人妻\n幫忙\n可進行的任務\n綠菇菇沙拉的料理食譜\n明明夫人\n家庭的關懷",
    "image": "img/ocr/54ff4bb93962afc0dce0c5260c1df42a.webp",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.rdaizt2l9mfg"
@@ -11226,7 +11226,7 @@
    "book": "",
    "quest": "04 赫麗娜的料理食譜",
    "place": "",
-   "before": "5 沙拉的材料 綠菇菇傘 x10",
+   "before": "綠菇菇傘 x10",
    "text": "你好！我叫卡蜜拉\n可進行的任務\n沙拉的材料\n卡蜜拉",
    "image": "img/ocr/8d79ec21a342eea3050c2ffd3623cf4c.webp",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.rdaizt2l9mfg"
@@ -11237,7 +11237,7 @@
    "book": "",
    "quest": "04 赫麗娜的料理食譜",
    "place": "",
-   "before": "5 沙拉的材料 綠菇菇傘 x10",
+   "before": "綠菇菇傘 x10",
    "text": "綠菇菇傘15/10",
    "image": "img/ocr/bbd824506fe843c00bf7d21e4e9b1cfe.webp",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.rdaizt2l9mfg"
@@ -11248,7 +11248,7 @@
    "book": "",
    "quest": "04 赫麗娜的料理食譜",
    "place": "",
-   "before": "6 綠菇菇蛋黃色的菇菇傘 綠菇菇的黃彤彤的菇菇傘 x10(任務道具)",
+   "before": "綠菇菇的黃彤彤的菇菇傘 x10(任務道具)",
    "text": "你好！我叫卡蜜拉\n可進行的任務\n卡蜜拉\n菇菇蛋黃色的菇菇傘",
    "image": "img/ocr/10f2ffffcaf41cda52e14167c4bc7728.webp",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.rdaizt2l9mfg"
@@ -11259,7 +11259,7 @@
    "book": "",
    "quest": "04 赫麗娜的料理食譜",
    "place": "",
-   "before": "6 綠菇菇蛋黃色的菇菇傘 綠菇菇的黃彤彤的菇菇傘 x10(任務道具)",
+   "before": "綠菇菇的黃彤彤的菇菇傘 x10(任務道具)",
    "text": "綠菇菇黃彤彤的菇菇傘0/10",
    "image": "img/ocr/3b50a00062e6834948892c640fd60185.webp",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.rdaizt2l9mfg"
@@ -11391,7 +11391,7 @@
    "book": "",
    "quest": "05 長老的純情",
    "place": "",
-   "before": "1 長老的純情 藍菇菇傘 x10[藍菇菇]",
+   "before": "藍菇菇傘 x10[藍菇菇]",
    "text": "那個可惡的毛頭小子我是我兒子啦！他居然不我的話，就給我離家\n出走了真是不可原！我對不他再踏進村莊半步！\n可進行的任務\n長老斯坦\n長老的情\n下調\n停止對話\n楓之谷GM\n確韶",
    "image": "img/ocr/e9f15c2edba4eb1d86d331d996f73c9d.webp",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.kmzdx3tun6il"
@@ -11402,7 +11402,7 @@
    "book": "",
    "quest": "05 長老的純情",
    "place": "",
-   "before": "1 長老的純情 藍菇菇傘 x10[藍菇菇]",
+   "before": "藍菇菇傘 x10[藍菇菇]",
    "text": "藍菇菇傘0/10",
    "image": "img/ocr/040d49bd13fa1d7e5838c8941524bd6e.webp",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.kmzdx3tun6il"
@@ -11413,7 +11413,7 @@
    "book": "",
    "quest": "05 長老的純情",
    "place": "",
-   "before": "1 長老的純情 藍菇菇傘 x10[藍菇菇]",
+   "before": "藍菇菇傘 x10[藍菇菇]",
    "text": "再不久就是村莊的慶典，可是人數有點不足。若是這樣只能請外地人的\n忙··\n可完成的任務\n長老的純情（可完成）\n明明夫人\n可進行的任務\n家庭的關懷\n下調",
    "image": "img/ocr/5c4085cd27b7fac36d6999d221c49840.webp",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.kmzdx3tun6il"
@@ -11424,7 +11424,7 @@
    "book": "",
    "quest": "05 長老的純情",
    "place": "",
-   "before": "2 書呆子兒子藍菇菇的孢子 x25 (任務道具)[藍菇菇]",
+   "before": "藍菇菇的孢子 x25 (任務道具)[藍菇菇]",
    "text": "再不久就是村莊的典，可是人數有點不足。若是這樣只能請外地人的\n幫忙.\n可進行的任務\n書呆子兒子\n明明夫人\n家庭的關懷",
    "image": "img/ocr/73756c2a12aec9787fbe2f1731470f30.webp",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.kmzdx3tun6il"
@@ -11435,7 +11435,7 @@
    "book": "",
    "quest": "05 長老的純情",
    "place": "",
-   "before": "2 書呆子兒子藍菇菇的孢子 x25 (任務道具)[藍菇菇]",
+   "before": "藍菇菇的孢子 x25 (任務道具)[藍菇菇]",
    "text": "藍菇菇的孢子0/25",
    "image": "img/ocr/0f20f68050a94b1e282cb657a554a680.webp",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.kmzdx3tun6il"
@@ -11446,7 +11446,7 @@
    "book": "",
    "quest": "05 長老的純情",
    "place": "",
-   "before": "2 書呆子兒子藍菇菇的孢子 x25 (任務道具)[藍菇菇]",
+   "before": "藍菇菇的孢子 x25 (任務道具)[藍菇菇]",
    "text": "我好喜歡弓箭手村。要把他打造得更適合居住的地方，這就是我的夢想！\n可完成的任務\n書呆子兒子（可完成）\n保伊",
    "image": "img/ocr/104761415b9238b07bbed173bef879ed.webp",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.kmzdx3tun6il"
@@ -11457,7 +11457,7 @@
    "book": "",
    "quest": "05 長老的純情",
    "place": "",
-   "before": "3 離家出走的弟弟 道符 x18[殭屍菇菇]",
+   "before": "道符 x18[殭屍菇菇]",
    "text": "我好喜歡弓箭手村。要把他打造得更適合居住的地方，這就是我的夢想！\n可進行的任務\n離家出走的弟弟\n保伊\n下調",
    "image": "img/ocr/eb6c56ffc9893cb151a69442945f53a9.webp",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.kmzdx3tun6il"
@@ -11468,7 +11468,7 @@
    "book": "",
    "quest": "05 長老的純情",
    "place": "",
-   "before": "3 離家出走的弟弟 道符 x18[殭屍菇菇]",
+   "before": "道符 x18[殭屍菇菇]",
    "text": "道符0/18",
    "image": "img/ocr/fcb0175c5b88435044a1b77580bd65de.webp",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.kmzdx3tun6il"
@@ -11479,7 +11479,7 @@
    "book": "",
    "quest": "05 長老的純情",
    "place": "",
-   "before": "4 阿勒斯的金錶 打蘑菇王 後 傑伊的家前面 郵箱 回任務",
+   "before": "打蘑菇王 後 傑伊的家前面 郵箱 回任務",
    "text": "我好喜歡弓箭手村。要把他打造得更適合居住的地方，這就是我的夢想！\n可進行的任務\n阿勒斯的金\n保伊\n下調\n多利亞島\nt\n阿勒斯的金\n任務道具\n蘑菇王（Lv.19)\n死去的阿勒斯的親生母親留下的遺物\n郵箱",
    "image": "img/ocr/ee6e95af98ccebc2cca4b9634101beb9.webp",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.kmzdx3tun6il"
@@ -11523,7 +11523,7 @@
    "book": "",
    "quest": "06 布魯斯博士的研究",
    "place": "",
-   "before": "(多打30個，共80個)寺院1",
+   "before": "黑石塊 x50(多打30個，共80個)寺院1",
    "text": "活生生的森林\n等級22以上\n來路不明的藍色物質\n布魯斯博士在石巨人的破碎的石塊中發現了可疑的\n藍色物質，想要確一下這物質是不是隻存在石巨人\n，還是其他巨人那裡也有。需要黑石塊50個，叫\n我程緊給他找來。\n進行下一段：等級23以上\n任務簡介\n黑石塊0/50",
    "image": "img/ocr/b19727544beefabd2147f53028b49e6c.webp",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.g2ni8vjentaf"
@@ -11545,7 +11545,7 @@
    "book": "",
    "quest": "06 布魯斯博士的研究",
    "place": "",
-   "before": "混種石巨人 x60 寺院4",
+   "before": "混種石巨人 x60隻 寺院4",
    "text": "活生生的森林\n等級24以上\n混種石巨人的威\n麗娜小姐自己滿月那天去巨人寺院的理由是為了摘\n迎月花。因為香氣好，所以使用於香皂或者茶上\n麗娜小姐明天也正好是滿月，會去巨人寺院，但混\n種石巨人太多可能會造成威，委我撃退混種石巨\n人60。消減混種石巨人之後，回到布魯斯博士那\n裡。\n任務簡介\n混種石巨人0/60",
    "image": "img/ocr/ae397554850947ac0db9c1289d9bc850.webp",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.g2ni8vjentaf"
@@ -11589,7 +11589,7 @@
    "book": "",
    "quest": "06 布魯斯博士的研究",
    "place": "",
-   "before": "燃燒的石頭 x80，混種火焰石巨人 x200",
+   "before": "燃燒的石頭 x80，混種火焰石巨人 x200隻",
    "text": "活生生的森林\n等級28以上\n燃燒的巨人\n伊拿來的石頭中參雜著像燃燒一樣發燙的石頭，\n覺得出現的不僅有凍結的巨人，好像還有燃燒的巨人\n。鑲我再去巨人寺院調查一下調，假如發現燃燒的\n巨人，就撃退之後拿來燃燒的石頭。\n進行下一陪段：等級29以上\n任務簡介\n燃燒的石頭0/80\n混種火焰石巨人8/200",
    "image": "img/ocr/f49d63f1b739b3f86d5006eb728cc09f.webp",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.g2ni8vjentaf"
@@ -11934,6 +11934,17 @@
    "text": "拿著匙的目撃者\n問了權達開有關前代達克魯的事情。他自己不太\n解，但是和英雄崔斯坦開係匪淺，建去找對崔斯坦\n非常瞭解的勇士之村的吉",
    "image": "img/ocr/98764c02e6dcc26e7e4135b72504d2c7.webp",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.vkumdf5guks"
+  },
+  {
+   "doc": "故事書任務攻略1~6本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
+   "book": "",
+   "quest": "08 精靈的村莊魔法森林",
+   "place": "",
+   "before": "會給一堆低等法師裝 注意背包空間",
+   "text": "第1本·魔法森林·Lv.8以上\n故事順序\n精靈的村莊魔法森林\n開讀完的任務\n36/36\n精靈的村莊魔法森林\n精靈羅雯的請\n跟艾溫拜年\n精靈艾溫的請\n向英拜年\n精靈英的請1\nWCLEAR\n精靈維英的請2\n精靈英的請3\n故事摘要\n向瑪魯拜年\n10\n精靈瑪麗的請\n在漢斯的建下，冒家依序與妖精雯、艾\n請跟話的樹好好相處。\n溫、英、瑪麗成為朋友，撃退了欺負話的\n樹的奇怪的黑斧木妖。通過咪潘喜的所有修\n話的樹的請\n與測試後，又在猴子森林協助魯巴爾調查天使\n13\n轉告漢斯\n猴。真相揭曉，原來是巫婆使用易德賣的咒用\n14\n神奇貓咪潘喜\n卸子做出了咒娃娃，冒家也打倒了變得巨大\n15\n潘喜的修1\n返回目錄\n16\n潘喜的測試1",
+   "image": "img/ocr/b27cd85eea1c9b764798c9a9b65dc9ba.webp",
+   "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.rs1jizz1ibju"
   },
   {
    "doc": "故事書任務攻略1~6本 by __zann.s",
@@ -12338,8 +12349,8 @@
    "quest": "09 亥勒夏的疑心病1",
    "place": "",
    "before": "08 亥勒夏的疑心病1｜魔法森林",
-   "text": "1\n亥勒夏的疑心病1\n亥勒夏的疑心病2\n亥勒夏的疑心病3",
-   "image": "img/ocr/30005235837226ab077ae834942533f6.webp",
+   "text": "第1本·魔法森林·Lv.25以上\n故事順序\n亥勒夏的疑心病1\n開讀完的任務\n3/3\n亥勒夏的疑心病1\n該勒夏的疑心病2\n亥勒夏的疑心病3\nCLEAR\n故事摘要\n疑心病很重的亥勒夏要冒家帶來香蕉、咒娃\n娃和巫婆的青蛙實。之後亥勒夏得意洋洋地\n是自己拯救了魔法森林。",
+   "image": "img/ocr/fc15fdaa495b1cc0e789bfb7aa88a107.webp",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.4hqnuglfdc7t"
   },
   {
@@ -12393,8 +12404,8 @@
    "quest": "10 神秘書的線索",
    "place": "",
    "before": "10 神秘書的線索｜奇幻村",
-   "text": "故事順序\n開讀完裡的任務\n5/5\n神秘書的線索\n的洛尼\n3\n特製烤鰻魚的秘密\n新鮮的牛奶\n5\n找回神秘書",
-   "image": "img/ocr/a7fb661fc5002cd86ebd86f0c4fb428a.webp",
+   "text": "第1本·魔法森林·Lv.30以上\n故事順序\n神秘書的線索\n開讀完的任務\n5/5\n神秘書的線索\n的洛尼\n特製烤鰻魚的秘密\n新鮮的牛奶\n找回神秘書\nKECLEAR\n故事摘要\n奇幻村桑拿室的泰實夫大叔請冒家找回兒子洛\n尼帶出去愛惜的書本。冒家在魔法森林的樹木\n通道找到洛尼，他找來食物，拿到神秘的書後\n歸還給了大叔。",
+   "image": "img/ocr/a26e6941b124a59b08b215f5c2465c5c.webp",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.v7a7z0s5mveh"
   },
   {
@@ -12506,6 +12517,17 @@
    "text": "説話的樹的委II\n等級45以上\n由於長不高，話的樹顯得格外夏。之所以自己\n太矮是因為太聰明瞭。要把其他樹也變成很明，不\n鑲它們長高。\n2臂段智能的藥水0/5",
    "image": "img/ocr/84a7bd21be525ecdab19e8b54847ab56.webp",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.ijto5m8w5dvm"
+  },
+  {
+   "doc": "故事書任務攻略1~6本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
+   "book": "",
+   "quest": "12 勇士之村的第一個朋友",
+   "place": "",
+   "before": "看起來也是新手任務都有箭頭指引✍️(◔◡◔)",
+   "text": "第1本·勇士之村·Lv.10以上\n故事順序\n勇士之村的第一個朋友\n開讀完的任務\n37/37\n勇士之村的第一個朋友\n幫助村莊1\n勇士之村雜貨店\n怪人印地安\n自是勇士之村最好的料理師\n助村莊2\nCLEAR\n助發掘現場\n發芽木妖的常行動研究\n故事摘要\n發掘進行情況報告\n10\n10魔精靈\n忙義安理村裡事務的冒家，在遺挖掘現\n場遇見了溫斯頓和十魔精靈。十魔精靈送來\n11\n傳感謝之心\n的禮物裡跳出發芽木妖，是“長’的惡作劇。而\n奇怪的禮物\n義安因變身藥水大發脾氣時，他也在遠處偷笑。\n13\n可疑的信賴關係\n冒家撃退了吸取勇士之村分的樹妖王，獲得\n14\n枯萎的樹木\n與一同站起的可，成為勇士之村的一員。之\n15\n乾枯的樹枝\n16\n怪木樹妖王\n返回目錄",
+   "image": "img/ocr/e29184601d641ac416659dc14e7eb674.webp",
+   "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.uc0ggueklf5v"
   },
   {
    "doc": "故事書任務攻略1~6本 by __zann.s",
@@ -12921,8 +12943,8 @@
    "quest": "13 英雄所用過的舊戰劍",
    "place": "",
    "before": "13 英雄所用過的舊戰劍｜勇士之村",
-   "text": "1\n英雄所用過的售載劍\n2\n吉的委\n3\n巴洛古的封印\n4\n寫給師父的信\n5\n對弟子的咐",
-   "image": "img/ocr/97b73369bc8b9aa821ae98ab58eb73bf.webp",
+   "text": "第1本·勇士之村·Lv.50以上\n故事順序\n英雄所用過的舊劍\n開讀完的任務\n5/5\n英雄所用過的舊劍\n吉的委\n巴洛古的封印\n寫給師父的信\n對弟子的咐\nCLEAR\n故事摘要\n麥吉把代替自已死在巴洛古手下的英雄崔斯坦的\n劍付給冒家。冒家在多利亞中央地\n城的地下神殿找到了聯絡的弟子武英，挺身阻\n正正在彈備復活的巴洛古，但巴洛古消失了。\n冒家轉達吉的叮囑後，武英下定了定的決",
+   "image": "img/ocr/52e5858dc256f22e009aa5d4d18e8c35.webp",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.idqkas3htx0i"
   },
   {
@@ -13474,6 +13496,17 @@
    "text": "伊卡路斯和飛行藥\n等級42以上\n伊卡路斯尋找可以在天空飛翔方法的時候，才知道\n有關可以飛行的藥。為了製作飛翔秘藥需要骨盆50個\n和魔女草葉子10個，只要收集全部的話，就可以製作\n藥了。\n骨盆0/50\n魔女草葉子0/10",
    "image": "img/ocr/3edafc7607a735bf9a1f59ec7799b7b1.webp",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.mqcglhgon3r"
+  },
+  {
+   "doc": "故事書任務攻略1~6本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
+   "book": "",
+   "quest": "02 修咪遺失的硬幣",
+   "place": "",
+   "before": "02 休咪遺失的硬幣｜墮落城市",
+   "text": "第2本·落城市·Lv.30以上\n故事順序\n休咪遺失的硬\n開讀完的任務\n3/3\n休咪遺失的硬\n休咪丟失的鈔票\n休咪遺失的袋\nCLEAR\n故事摘要\n休咪依序弄丟了向朋友借的硬、一疊房租，\n以及後街吉姆交代跑腿的袋。冒家深入地鐵\n深處的工地B1到B3，全部她找了回來。",
+   "image": "img/ocr/83089a53a5a0386511fbb700611c21ee.webp",
+   "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.xridk8amchnl"
   },
   {
    "doc": "故事書任務攻略1~6本 by __zann.s",
@@ -14285,8 +14318,8 @@
    "quest": "05 奇怪的淨水器",
    "place": "",
    "before": "05 奇怪的淨水器｜墮落城市",
-   "text": "1\n奇怪的淨水器\n2\n奇怪的淨水器\n3\n奇怪的淨水器",
-   "image": "img/ocr/2575c738c919cdd97a935394953896c1.webp",
+   "text": "第2本·鯨魚號·Lv.16以上\n故事順序\n奇怪的淨水器\n開讀完的任務\n3/3\n奇怪的凈水器\n奇怪的凈水器\n奇怪的凈水器\nCLEAR\n故事摘要\n鯨魚號寢室裡會話的凈水器口渴，依序要了\n藍色藥水、活力藥水和泉水。淨水器一拿到就\n咕嚕咕吞下，道謝送上回禮。",
+   "image": "img/ocr/e250db7d8f6a8fbe8f79d33996b0c564.webp",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.o5cbt3mw9emr"
   },
   {
@@ -14340,8 +14373,8 @@
    "quest": "06 漏洞的鯨魚號",
    "place": "",
    "before": "06 漏洞的鯨魚號｜墮落城市",
-   "text": "1\n漏洞的鯨魚號\n2\n製作阿膠\n給寶妮帶去阿膠吧\n麗德大的鯨魚號打",
-   "image": "img/ocr/fc94fffa0215a7c35ddfdd984e47d0fe.webp",
+   "text": "第2本·鯨魚號·Lv.23以上\n故事順序\n漏洞的鯨魚號\n開讀完的任務\n4/4\n漏洞的鯨魚號\n製作阿膠\n給寶妮帶去阿膠吧\n麗德大的鯨魚號打\nCLEAR\n故事摘要\n破了洞的鯨魚號只有船員寶妮一個人在堵，冒\n家找來烏殼，化解了船沉沒的危機。接著又\n幫正在打走廊的麗德阿姨找來可以做毛子\n的水母身體。",
+   "image": "img/ocr/1bcc3b95386e5b10aaa0ffa15471f67b.webp",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.8tu2hvpoz9u0"
   },
   {
@@ -14790,9 +14823,9 @@
    "book": "",
    "quest": "08 騎士的品味",
    "place": "",
-   "before": "(限定職業皇家) 共計需花1600w💸",
-   "text": "故事順序\n閱讀完裡的任務\n7/7\n士的品味\n士的騎乘\n3\n飼養提提阿那\n提提阿那乘\n提提阿那的營養劑\n士的品格\n養提提歐",
-   "image": "img/ocr/ae7853b8f487429a47b3c9ee8624a7c3.webp",
+   "before": "(限定職業皇家120等) 共計需花1600w💸",
+   "text": "第2本·耶雷弗·Lv.50以上\n故事順序\n士的品味\n開讀完罪的任務\n7/7\n士的品味\n士的乘\n飼養提提阿那\n提提阿那乘\n提提阿那的營養劑\n士的品格\nCLEAR\n養提提歐\n故事摘要\n在那因哈特的建下，冒家去找乘教官奇裡\n督，烏蛋開始親自養大提提阿那，吃坎\n特昂貴的營養劑，強壯到可以騎乘。之後\n她吃帕姆那裡得來的特製副食品，提提阿那便\n蛻皮成了提提歐。",
+   "image": "img/ocr/f03524a22bf511182080f2841921e29b.webp",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.34ei66oaiygr"
   },
   {
@@ -14801,7 +14834,7 @@
    "book": "",
    "quest": "08 騎士的品味",
    "place": "",
-   "before": "(限定職業皇家) 共計需花1600w💸",
+   "before": "(限定職業皇家120等) 共計需花1600w💸",
    "text": "《維多利亞島\na\n皇后之路：奇裡督王臺\n奇裡督",
    "image": "img/ocr/2faf2de459660b1f8fda87e3f02f92c8.webp",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.34ei66oaiygr"
@@ -14893,6 +14926,17 @@
    "text": "第一臂段濃縮離乳食三橡木甲毒角30個+金屬甲毒角30個+哈維羽毛\n30個+2000000\n第二段濃縮離乳食=血腥哈維的王冠30個+邪惡羊嚼過的草30個\n潘姆\n+惡魔綿羊尾巴30個+3000000楓\n第三臂段濃縮離乳食=裂開的背殼30個+有毒的背殼30個+奇卵\n30個+4000000楓",
    "image": "img/ocr/8fede11e9f11f326c5beb7ff4cf258f5.webp",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.34ei66oaiygr"
+  },
+  {
+   "doc": "故事書任務攻略1~6本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit",
+   "book": "",
+   "quest": "09 跟隨騎士的腳步",
+   "place": "",
+   "before": "(限定職業皇家120等)",
+   "text": "第2本·耶雷弗·Lv.120以上\n故事順序\n跟隨士的步\n開讀完罪的任務\n9/9\n跟隨士的步\n狩疆\n黑色鱗片\n被逐的龍族\n阿爾綁架事件\n黑暗魔女洞穴\nCLEAR\n消失的士\n黑暗魔女的咒\n故事摘要\n女皇的士團長\n接到協助追捕黑色翅膀的高級士優納米斯任務\n的冒家，經過冰原雪域和神木村抵達黑暗魔女\n的洞穴，但優納米斯早已離開。黑暗魔女艾雷諾\n爾利用優納米斯把咒的媒介物送了進去，對整\n個耶雷弗施下咒，冒家撃她解除了咒，\n被任命為新的騎士團長。",
+   "image": "img/ocr/acf3f2e03dd419e6fdac649907ad8d87.webp",
+   "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.r7ixiuxon93l"
   },
   {
    "doc": "故事書任務攻略1~6本 by __zann.s",
@@ -15187,8 +15231,8 @@
    "quest": "05 管家艾瑪的變身I",
    "place": "",
    "before": "05 管家艾瑪的變身I｜天空之城",
-   "text": "管家艾瑪的身！\n2\n管家艾瑪的身\n3\n管家艾瑪的身川",
-   "image": "img/ocr/044aea1a20a063ce64ca1ac213cb7b87.webp",
+   "text": "第3本·天空之城·Lv.35以上\n故事順序\n管家艾瑪的變身！\n開讀完的任務\n3/3\n管家艾瑪的變身！\n管家艾瑪的身Ⅱ\n管家艾瑪的身川\nEAR\n故事摘要\n主人一直沒回來，決定把自己打扮漂亮的管家艾\n瑪請冒家依序找來腰帶、防戒指I和梅花耳\n環，艾瑪似乎完全放下了管家的工作。",
+   "image": "img/ocr/b46d1dae40d2b7ec3a38ddd5eb4ad972.webp",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.2i66zcegvrle"
   },
   {
@@ -15198,8 +15242,8 @@
    "quest": "06 查理中士的下落",
    "place": "",
    "before": "06 查理中士的下落｜冰原雪域",
-   "text": "查裡中士的下落\n2\n查裡中士的請\n3\n巴伯下士的下落\n4\n巴伯下士的請\n伊吉上等兵的下落\n伊吉上等兵的請\n返回珀斯上尉之處",
-   "image": "img/ocr/a60e0cd67f494d8b19e7def8811e5972.webp",
+   "text": "第3本·天空之城·Lv.40以上\n故事順序\n查裡中士的下落\n開讀完的任務\n7/7\n查裡中士的下落\n查裡中士的請\n巴伯下士的下落\n巴伯下士的請\n伊吉上等兵的下落\n伊吉上等兵的請\nCLEAR\n返回珀斯上尉之處\n故事摘要\n應冰原雪域珀斯上尉的請求，依序拜阿爾法小\n除的查裡中士、巴伯下士、伊吉上等兵，答應各\n自的請求收下古代文書碎片。收到碎片的珀斯\n上尉非常高興，拜冒家今後也要多多照顧除\n員們。",
+   "image": "img/ocr/54d55bc9c709064adb920ef4aca24890.webp",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.q564cd6ogzg2"
   },
   {
@@ -17738,7 +17782,7 @@
    "book": "",
    "quest": "1 奈咪的便當外送",
    "place": "",
-   "before": "打兔子鼓手會掉，可以拍賣拉或是 66~70 樓 或是 71~90 樓的隱藏地圖打",
+   "before": "打兔子鼓手會掉，可以拍賣拉 或是 71~90 樓的隱藏地圖打",
    "text": "mInI mAF\nWORLD\n玩具城\nR\n愛奧斯塔71樓~90樓\n®\n任務提醒（5/5)\nAUTO\n作載第1段：回收蛋\n鼬鼠鐘的蛋0/10\n妖魔的蛋0/10\n咕咕鐘的蛋0/10\n束的伽鎖\n束加鎖0/20\n迷你地城：兔子鼓手隱身處\n自由的靈魂\n自由之靈0/80\n不倒翁能手的不滿\n硬的核桃0/5\n黑色發條鼠20/20\n小菖蒲\n菖蒲樂樂\n小葛蒲\n燕花\n妨碌作業的兔子鼓手\n玩具鼓25/100\n怪物對決高手\n全部\n獲得公會經驗值（+300）\n幸運骰子技能發動了[4]號效果。\n還無法使用技能。\n還無法使用技能",
    "image": "img/ocr/2d15fdba7fd162d779e0a6023cec84d4.webp",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.xnoo797cpe43"
@@ -17749,7 +17793,7 @@
    "book": "",
    "quest": "1 奈咪的便當外送",
    "place": "",
-   "before": "打兔子鼓手會掉，可以拍賣拉或是 66~70 樓 或是 71~90 樓的隱藏地圖打",
+   "before": "打兔子鼓手會掉，可以拍賣拉 或是 71~90 樓的隱藏地圖打",
    "text": "WORLD\n迷你地城\n兔子鼓手身處\n電電：\n玩具鼓27/100\n任務提醒（5/5）\nAUTO\nX\n作第1段：回收蛋\nX\n鼠鐘的蛋0/10\n妖魔的蛋\n0/10\n咕咕鐘的蛋\n0/10\n束的咖鎖\n束鎖\n0/20\n自由的靈魂\n自由之靈\n¥0/80\n不倒翁能手的不滿\n硬的核桃0/5\n黑色發條鼠20/20\n菖蒲樂樂\n小菖蒲\n燕花\n妨作業的免子鼓手\n玩具鼓\n27/100\n怪物對決高手\n（+147）\n獲得了其他道具（玩具鼓）\n還無法使用技能\n還無法使用技能\n獲得了其他道具（玩具鼓）\n還無法使用技能\n還無法使用技能",
    "image": "img/ocr/46abff62cbba557abd48985cf0017198.webp",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.xnoo797cpe43"
@@ -18090,7 +18134,7 @@
    "book": "",
    "quest": "3 玩具士兵的核桃",
    "place": "",
-   "before": "掛鐘對話並要求給 果伸",
+   "before": "掛鐘對話並要求給 果伸(100樓玩具士兵)",
    "text": "運送到被道的空周\n等級60以上\n鐘源送完成\n為玩具城鐘塔下面被造空間的排鐘帶來了徵觸鼠\n鐘身上得到的萬能鐘鏡發條。還好能提在它停下來之\n前交給它",
    "image": "img/ocr/770bd518a7bdd2f85758453661bf3c2f.webp",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.nb9n4pnb7ni"
@@ -19971,7 +20015,7 @@
    "book": "",
    "quest": "24 削弱喵怪仙人",
    "place": "",
-   "before": "找喵怪仙人，選項我回答，2、2、2",
+   "before": "找喵怪仙人，選項 我回答，2、2、2",
    "text": "擎敗喵怪仙人\n等級90以上\n喵怪仙人的問題\n都怪我把喵怪仙人所給的紅色珠子拿給了道公，因此\n道公身受中毒！原來這一切都是他的計！再到石臺\n虛找喵怪仙人問個清楚！",
    "image": "img/ocr/e074b5a08a025389be98fbbc61d369cf.webp",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.57hfhdmqlsc7"
@@ -19982,7 +20026,7 @@
    "book": "",
    "quest": "24 削弱喵怪仙人",
    "place": "",
-   "before": "找喵怪仙人，選項我回答，2、2、2",
+   "before": "找喵怪仙人，選項 我回答，2、2、2",
    "text": "擎敗喵怪仙人\n等極90以上\n喵怪仙人的問題\n喵怪仙人要我答對他三個問題會給我解毒珠，但他\n所提出的問題沒有一個有正確的答案。他根本就不\n想給我解藥！這該怎度瓣呢？再去回去道公那裡吧！",
    "image": "img/ocr/f0f4394ecca80fc39504695ca0477514.webp",
    "link": "https://docs.google.com/document/d/1rRLlud8iHd8nHgWbZ0VncM8RcWIO1Kv3Hl5Wvh9GrYc/edit?tab=t.57hfhdmqlsc7"
@@ -20917,7 +20961,7 @@
    "book": "",
    "quest": "03 英雄的痕跡",
    "place": "",
-   "before": "6 闇黑靈魂",
+   "before": "給摩伊拉",
    "text": "周黑震魂\n等級130以上\n騎士拉烏爾希望打倒因被黑龍王的邪惡力量，而受\n到感染的怪物的靈魂後，再將這些東西交給囚禁在監\n內的摩伊拉，請他進行分析。集染成深黑色的怪\n物的靈魂後，再將這些東西交給位在生命之穴入口的\n摩伊拉吧！\n黑暗萊西的問黑靈魂0/1\n惠魔錦羊的間黑靈魂0/1\n雙刀龍載士的間黑靈魂0/1\n黑翼龍的間黑靈魂0/1",
    "image": "img/ocr/a41d3ad2d1da774dc1d7b5d3e868332c.webp",
    "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.b6n84hbzq1br"
@@ -24734,7 +24778,7 @@
    "book": "",
    "quest": "18 進入烏魯城",
    "place": "",
-   "before": "18 進入烏魯城｜新加坡 (等級需求 175) 感謝susu提供💕",
+   "before": "18 進入烏魯城｜新加坡 (等級需求 175-180) 感謝susu提供💕",
    "text": "1\n進入烏魯城\n2\n在烏魯城的前進\n3\n烏魯城能量小偷\n烏魯城的救世主",
    "image": "img/ocr/d2ca1890cc50325b335d0961150d52c7.webp",
    "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.cbum0qfwa4a3"
