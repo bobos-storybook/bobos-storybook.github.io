@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T14:08:07.616Z",
+ "updated": "2027-01-01T17:40:20.385Z",
  "sources": [
   {
    "name": "故事書任務攻略1~6本 by __zann.s",
@@ -26967,7 +26967,18 @@
    "book": "",
    "quest": "番外68 古董交易/兌換30天圖騰",
    "place": "",
-   "before": "歡迎提供其他圖騰數值圖片",
+   "before": "可以給沒圖騰的號去解 使用期限30天 每周只能做一次",
+   "text": "期限制回騰·30天←\n收集5個上海近郊·南京路·外的怪物身上獲得的同一種文物，即可在豫園的古董交易每任務（Lv.155）中\n允換同名圖。真品透過任務「[古董交易]珍貴的文物」換，仿製品透過任務「[古董交易]文物仿製品」換。\n區分\n國膦\n允換材料\n全屬性\n攻撃力·魔法攻撃力\n最大HP\n物理·魔法防力\n真品\n馬俑圖騰\n古董馬俑×5\n+5\n+3\n真品\n玉壺圖騰\n古董玉壺×5\n+200, +2%\n+100\n真品\n青銅香爐圖\n古董青銅香爐×5\n+3\n+1\n+100\n+50\n仿製品\n仿製馬俑圖\n古董馬俑仿製品×5\n+3\n+2\n仿製品\n仿製玉壺圖\n古董玉壺仿製品×5\n+150, +1%\n+70\n仿製品\n仿製青銅香爐圖\n古董青銅香爐仿製品×5\n+1\n+100\n+30\n圖無法交易，僮能裝備1個，且無裝備等級限制。\n·全屬性為STR·DEX·INT·LUK皆增加相同數值·\n?玉壺圖與青銅香爐圖增加最大HP，不會增加最大MP。",
+   "image": "img/ocr/4569212c4d85fdf64f14359207da548c.webp",
+   "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.2ea104g5mqld"
+  },
+  {
+   "doc": "故事書任務攻略7~10本 by __zann.s",
+   "url": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit",
+   "book": "",
+   "quest": "番外68 古董交易/兌換30天圖騰",
+   "place": "",
+   "before": "可以給沒圖騰的號去解 使用期限30天 每周只能做一次",
    "text": "可進行的任務\n[古董交易】珍貴的文物\n許冠\n[古董交易]文物仿製品",
    "image": "img/ocr/8a96449189d458b2db16767a69262222.webp",
    "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.2ea104g5mqld"
@@ -26978,7 +26989,7 @@
    "book": "",
    "quest": "番外68 古董交易/兌換30天圖騰",
    "place": "",
-   "before": "歡迎提供其他圖騰數值圖片",
+   "before": "可以給沒圖騰的號去解 使用期限30天 每周只能做一次",
    "text": "古董馬俑、古董玉壺、古董青銅香\n只要帶來其中同一種文物5件\n我就你做成跟那件文物同樣造型的圓騰\n許冠\n1之前\n下調",
    "image": "img/ocr/b40311194ebdeeefbbf2fd7e2c7ad0fe.webp",
    "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.2ea104g5mqld"
@@ -26989,7 +27000,7 @@
    "book": "",
    "quest": "番外68 古董交易/兌換30天圖騰",
    "place": "",
-   "before": "歡迎提供其他圖騰數值圖片",
+   "before": "可以給沒圖騰的號去解 使用期限30天 每周只能做一次",
    "text": "古董馬俑仿製品、古董玉壺仿製品、古董青銅香仿製品\n只要帶來\n其中同一種仿製品5件，我就你做成同樣造型的仿裂圖\n許冠\n之前\n下固",
    "image": "img/ocr/43088fda31d7a67ad01b0c4dc0894ff6.webp",
    "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.2ea104g5mqld"
@@ -27000,7 +27011,7 @@
    "book": "",
    "quest": "番外68 古董交易/兌換30天圖騰",
    "place": "",
-   "before": "歡迎提供其他圖騰數值圖片",
+   "before": "可以給沒圖騰的號去解 使用期限30天 每周只能做一次",
    "text": "不過圓騰的力量過了30天就會消失，這筆交易則每隻做一次。要試試看\n？\n許冠",
    "image": "img/ocr/f5be663db7fba75c7384f893264de486.webp",
    "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.2ea104g5mqld"
@@ -27011,7 +27022,7 @@
    "book": "",
    "quest": "番外68 古董交易/兌換30天圖騰",
    "place": "",
-   "before": "歡迎提供其他圖騰數值圖片",
+   "before": "可以給沒圖騰的號去解 使用期限30天 每周只能做一次",
    "text": "失去了道具（古董玉壺仿製品5個）\n獲得了裝備道具（仿製玉壺圖）",
    "image": "img/ocr/80d5731036e793f4bfceb29417f7aa43.webp",
    "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.2ea104g5mqld"
@@ -27022,7 +27033,7 @@
    "book": "",
    "quest": "番外68 古董交易/兌換30天圖騰",
    "place": "",
-   "before": "歡迎提供其他圖騰數值圖片",
+   "before": "可以給沒圖騰的號去解 使用期限30天 每周只能做一次",
    "text": "仿製玉壺圖騰\n無法交易\n固有裝備道具\n可使用至2027年1月17日21點54分\nREQLEV:0\nREQSTR:0\nREQDEX:0\nREQINT:0\nREQLUK:0\nREQPOP\nITEMLEV\nITEMEXP\n初心者\n劍士\n法師\n弓箭手\n盜賊\n海盜\n裝偏分類：圓騰\nMaxHP:+150\nMaxHP:+1%\n用智力換\n物理防力：+70\n魔法防力：+70\n象園的古董商人用古董玉壺仿品做成的圖。力量比\n月真品做成的圖騰弱，含的力量過了30天就會消失，",
    "image": "img/ocr/2eaba43e01a375ad61d621289a4c21db.webp",
    "link": "https://docs.google.com/document/d/1d6eIA_5bX_N9P175Qd-yL1jiS1qTxEaYd8YRH1Cl4Iw/edit?tab=t.2ea104g5mqld"
